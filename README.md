@@ -68,6 +68,24 @@ bin/wp --user=intella-admin eval-file bin/import/import.php settings shared menu
 ```
 Run it as an administrator (`--user`), or SVG logos are refused. It updates what's there; it never deletes.
 
+## Case studies
+The case studies (`/case-studies/<slug>/`) are `case-study` posts built from the prototype pages
+`Code/frontend/pages/case-study-*.html`. Unlike other pages they need **no import step on the server**:
+`mu-plugins/intella-core/case-studies.php` installs or updates them on the first page load after a deploy,
+whenever `mu-plugins/intella-core/case-studies/manifest.json` changes.
+
+- A case study edited in wp-admin is never overwritten by a later deploy. To get the shipped version back,
+  delete the post (or its `_intella_seed_hash` custom field) and load any page.
+- Layout: `theme/intella/single-case-study.php` (full width, like pages) and `archive-case-study.php` (the
+  card grid at `/case-studies/`). Sections are Custom section blocks styled by `assets/css/custom/case-study.css`
+  plus the shared Get in touch block; animations in `assets/js/modules/case-study.js`; media in
+  `assets/images/case-studies/` (referenced as `{{theme}}/…`, so no Media Library upload is needed).
+- After changing a prototype case study page, regenerate everything, then commit:
+  ```bash
+  cd bin/import && python3 extract_case_studies.py && cd ../..
+  ```
+  To add a new case study, add its file and slug to `CASES` in `bin/import/extract_case_studies.py`.
+
 ## Deploying (git push → git pull on the VPS)
 Design changes are theme files, so deploying is just moving code. Content (pages, posts, settings, uploads) lives
 in the live database and is never touched by a deploy.

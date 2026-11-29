@@ -1,0 +1,141 @@
+{
+ "title": "Orca Towing: a website that answers at 3 a.m.",
+ "card": "assets/images/case-studies/orca-towing/scroll-desktop-poster.jpg",
+ "h1": "Orca Towing: a website that answers at 3 a.m.",
+ "client": "Orca Towing",
+ "slug": "orca-towing",
+ "excerpt": "How Intella Digital built a phone-first website for Orca Towing in Winnipeg: one-tap call and location sharing, clear prices and 80 pages of local content.",
+ "seo": {
+  "title": "Orca Towing: a website that answers at 3 a.m. | Case study | Intella Digital",
+  "description": "How Intella Digital built a phone-first website for Orca Towing in Winnipeg: one-tap call and location sharing, clear prices and 80 pages of local content."
+ },
+ "blocks": [
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "Case study hero: the live site on desktop and phone",
+    "html": "<section class=\"csx-hero csx-hero--navy\" aria-labelledby=\"page-title\">\n\t\t<div class=\"csx-hero__glow\" aria-hidden=\"true\"></div>\n\t\t<div class=\"container csx-hero__inner\">\n\t\t\t<div class=\"csx-hero__text\">\n\t\t\t\t<nav class=\"breadcrumb\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/\">Home</a></li><li><a href=\"/case-studies/\">Case studies</a></li><li aria-current=\"page\">Orca Towing</li></ol></nav>\n\t\t\t\t<ul class=\"post-tags post-tags--light\" role=\"list\"><li>Website</li><li>Local SEO</li><li>Emergency services</li></ul>\n\t\t\t\t<h1 class=\"csx-hero__title\" id=\"page-title\">Orca Towing: a website that <span class=\"accent accent--light\">answers at 3 a.m.</span></h1>\n\t\t\t\t<p class=\"csx-hero__lead\">We built a phone-first website for a 24/7 towing company in Winnipeg: one tap to call, one tap to share your location, clear prices, and a library of local guides that brings in drivers who need help right now.</p>\n\t\t\t\t<dl class=\"csx-meta\">\n\t\t\t\t\t<div><dt>Client</dt><dd>Orca Towing LTD, Winnipeg</dd></div>\n\t\t\t\t\t<div><dt>Industry</dt><dd>Towing and roadside assistance</dd></div>\n\t\t\t\t\t<div><dt>Services</dt><dd>Web design, development, local SEO content</dd></div>\n\t\t\t\t\t<div><dt>Platform</dt><dd>WordPress</dd></div>\n\t\t\t\t</dl>\n\t\t\t</div>\n\n\t\t\t<figure class=\"csx-hero__visual csx-devices\" data-csx-media>\n\t\t\t\t<div class=\"csx-browser csx-browser--hero\">\n\t\t\t\t\t<div class=\"csx-browser__bar\" aria-hidden=\"true\"><span class=\"csx-browser__dots\"><i></i><i></i><i></i></span><span class=\"csx-browser__url\">orcatowing.ca</span></div>\n\t\t\t\t\t<div class=\"csx-browser__screen\">\n\t\t\t\t\t\t<video class=\"csx-video\" data-csx-video autoplay muted loop playsinline preload=\"metadata\" poster=\"{{theme}}/assets/images/case-studies/orca-towing/scroll-desktop-poster.jpg\" width=\"1280\" height=\"800\" aria-label=\"Scrolling through the Orca Towing home page on a desktop screen\">\n\t\t\t\t\t\t\t<source src=\"{{theme}}/assets/images/case-studies/orca-towing/scroll-desktop.mp4\" type=\"video/mp4\">\n\t\t\t\t\t\t</video>\n\t\t\t\t\t\t<button class=\"csx-video__toggle\" type=\"button\" data-csx-video-toggle aria-pressed=\"false\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-play\"/></svg><span data-csx-video-label>Pause video</span></button>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"csx-phone csx-devices__phone\">\n\t\t\t\t\t<video class=\"csx-video\" data-csx-video autoplay muted loop playsinline preload=\"metadata\" poster=\"{{theme}}/assets/images/case-studies/orca-towing/scroll-mobile-poster.jpg\" width=\"780\" height=\"1688\" aria-label=\"The same page on a phone, with Call Now and Share Location buttons fixed at the bottom\">\n\t\t\t\t\t\t<source src=\"{{theme}}/assets/images/case-studies/orca-towing/scroll-mobile.mp4\" type=\"video/mp4\">\n\t\t\t\t\t</video>\n\t\t\t\t</div>\n\t\t\t\t<p class=\"csx-chip csx-chip--rec\" aria-hidden=\"true\"><i></i>Open 24/7</p>\n\t\t\t\t<p class=\"csx-chip csx-chip--live\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><use href=\"#i-check\"/></svg>Live at orcatowing.ca</p>\n\t\t\t\t<figcaption class=\"visually-hidden\">Screen recordings of the live website on desktop and on a phone.</figcaption>\n\t\t\t</figure>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": [
+     "@intella/case-study"
+    ]
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "At a glance",
+    "html": "<section class=\"csx-results\" aria-label=\"The website at a glance\">\n\t\t<div class=\"container\">\n\t\t\t<ul class=\"csx-results__list csx-results__list--four\" role=\"list\">\n\t\t\t\t<li class=\"csx-result\">\n\t\t\t\t\t<p class=\"csx-result__num\"><span data-csx-count=\"80\">80</span></p>\n\t\t\t\t\t<p class=\"csx-result__label\">pages live, from service pages to neighbourhood guides</p>\n\t\t\t\t</li>\n\t\t\t\t<li class=\"csx-result\">\n\t\t\t\t\t<p class=\"csx-result__num\"><span data-csx-count=\"41\">41</span></p>\n\t\t\t\t\t<p class=\"csx-result__label\">local articles answering what Winnipeg drivers search for</p>\n\t\t\t\t</li>\n\t\t\t\t<li class=\"csx-result\">\n\t\t\t\t\t<p class=\"csx-result__num\"><span data-csx-count=\"79\">79</span></p>\n\t\t\t\t\t<p class=\"csx-result__label\">five-star Google reviews, shown live on the site</p>\n\t\t\t\t</li>\n\t\t\t\t<li class=\"csx-result\">\n\t\t\t\t\t<p class=\"csx-result__num\">1<small> tap</small></p>\n\t\t\t\t\t<p class=\"csx-result__label\">to call or share your location, on every page</p>\n\t\t\t\t</li>\n\t\t\t</ul>\n\t\t\t<p class=\"csx-results__source\">From the live website, 28 November 2026.</p>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": [
+     "@intella/case-study"
+    ]
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "The client",
+    "html": "<section class=\"section section--white\" aria-labelledby=\"client-title\">\n\t\t<div class=\"container csx-split\">\n\t\t\t<div>\n\t\t\t\t<span class=\"kicker\">The client</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"client-title\">Winnipeg’s <span class=\"accent\">local tow truck</span></h2>\n\t\t\t</div>\n\t\t\t<div class=\"csx-prose\">\n\t\t\t\t<p>Orca Towing is a locally owned and operated towing and roadside assistance company serving Winnipeg and the surrounding communities, “rain or snowstorm”. Its trucks tow cars, motorcycles and heavy vehicles, and its operators boost batteries, change tires, unlock cars and winch drivers out of snowbanks.</p>\n\t\t\t\t<p>The company promises what a stranded driver wants to hear: “No delays, no excuses, no hidden charges.” The website had to make that promise feel true in the first five seconds.</p>\n\t\t\t\t<ul class=\"csx-facts\" role=\"list\">\n\t\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-pin\"/></svg><span><b>Based in</b>Winnipeg, Manitoba</span></li>\n\t\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-zap\"/></svg><span><b>Hours</b>24 hours a day, 7 days a week, holidays included</span></li>\n\t\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span><b>Credentials</b>Fully licensed, insured and bonded</span></li>\n\t\t\t\t</ul>\n\t\t\t</div>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "The challenge",
+    "html": "<section class=\"section section--cream\" aria-labelledby=\"challenge-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head\">\n\t\t\t\t<span class=\"kicker\">The challenge</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"challenge-title\">Nobody browses <span class=\"accent\">when they’re stranded</span></h2>\n\t\t\t\t<p class=\"section-lead\">People land on a towing website on the side of a road, often at night, in the cold, on a phone with low battery.</p>\n\t\t\t</div>\n\t\t\t<ol class=\"csx-problems\" role=\"list\">\n\t\t\t\t<li class=\"csx-problem\"><span class=\"csx-problem__num\" aria-hidden=\"true\">01</span><h3>Seconds, not minutes</h3><p>A driver in trouble calls the first company that looks trustworthy. Every extra tap loses the job.</p></li>\n\t\t\t\t<li class=\"csx-problem\"><span class=\"csx-problem__num\" aria-hidden=\"true\">02</span><h3>Where am I?</h3><p>Stranded drivers often can’t describe where they are. The tow truck still has to find them.</p></li>\n\t\t\t\t<li class=\"csx-problem\"><span class=\"csx-problem__num\" aria-hidden=\"true\">03</span><h3>Fear of the bill</h3><p>Towing has a reputation for surprise charges. Prices had to be clear before anyone picks up the phone.</p></li>\n\t\t\t\t<li class=\"csx-problem\"><span class=\"csx-problem__num\" aria-hidden=\"true\">04</span><h3>A crowded search page</h3><p>“Tow truck Winnipeg” is fought over by bigger companies. A new name needed a way to be found.</p></li>\n\t\t\t</ol>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "What we built 1: phone first",
+    "html": "<section class=\"section csx-dark\" aria-labelledby=\"mobile-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head csx-head--center\">\n\t\t\t\t<span class=\"kicker kicker--light\">What we built</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"mobile-title\">Designed for a phone <span class=\"accent accent--light\">on the side of the road</span></h2>\n\t\t\t\t<p class=\"section-lead\">Big type, high contrast and two buttons that never leave the screen: <b>Call Now</b> and <b>Share Location</b>, which sends the driver’s position so the truck can find them.</p>\n\t\t\t</div>\n\t\t\t<ul class=\"csx-phones\" role=\"list\">\n\t\t\t\t<li class=\"csx-phone\"><img src=\"{{theme}}/assets/images/case-studies/orca-towing/mobile-home.jpg\" width=\"780\" height=\"1688\" alt=\"The Orca Towing home page on a phone: Fast Towing In Winnipeg, a Call button, and Call Now and Share Location buttons fixed at the bottom\" loading=\"lazy\"></li>\n\t\t\t\t<li class=\"csx-phone csx-phone--lift\"><img src=\"{{theme}}/assets/images/case-studies/orca-towing/mobile-trust.jpg\" width=\"780\" height=\"1688\" alt=\"Trust Your Tow To Us: 24/7 Towing Service and Satisfaction Guaranteed cards on a phone\" loading=\"lazy\"></li>\n\t\t\t\t<li class=\"csx-phone\"><img src=\"{{theme}}/assets/images/case-studies/orca-towing/mobile-content.jpg\" width=\"780\" height=\"1688\" alt=\"Professional Towing In Winnipeg: copy about breakdowns and Winnipeg winters on a phone\" loading=\"lazy\"></li>\n\t\t\t</ul>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "What we built 2: services and prices",
+    "html": "<section class=\"section section--white\" aria-labelledby=\"services-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head\">\n\t\t\t\t<span class=\"kicker\">What we built</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"services-title\">Every service, <span class=\"accent\">every price, up front</span></h2>\n\t\t\t\t<p class=\"section-lead\">Ten services, each with its own page and photo, and a services page that lists the prices plainly. No “call for a quote” on the basics.</p>\n\t\t\t</div>\n\t\t\t<div class=\"csx-gallery\">\n\t\t\t\t<figure class=\"csx-gallery__item csx-gallery__item--wide\">\n\t\t\t\t\t<img src=\"{{theme}}/assets/images/case-studies/orca-towing/services-grid.jpg\" width=\"1440\" height=\"900\" alt=\"A grid of service cards with photos: Dollies, Battery Boost, Vehicle Lockout, Winch Out, Flat Tire Service and Heavy Duty Towing\" loading=\"lazy\">\n\t\t\t\t\t<figcaption>Service cards on the home page, each with a real photo from the crew</figcaption>\n\t\t\t\t</figure>\n\t\t\t\t<figure class=\"csx-gallery__item\">\n\t\t\t\t\t<img src=\"{{theme}}/assets/images/case-studies/orca-towing/services-page.jpg\" width=\"1440\" height=\"900\" alt=\"The Towing and Roadside Assistance page with service cards\" loading=\"lazy\">\n\t\t\t\t\t<figcaption>The services page</figcaption>\n\t\t\t\t</figure>\n\t\t\t\t<figure class=\"csx-gallery__item\">\n\t\t\t\t\t<img src=\"{{theme}}/assets/images/case-studies/orca-towing/trust.jpg\" width=\"1440\" height=\"900\" alt=\"Trust Your Tow To Us section with 24/7 Towing Service, Satisfaction Guaranteed and Professional Services\" loading=\"lazy\">\n\t\t\t\t\t<figcaption>Trust signals right under the first screen</figcaption>\n\t\t\t\t</figure>\n\t\t\t</div>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "What we built 3: local content engine",
+    "html": "<section class=\"section section--cream\" aria-labelledby=\"content-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head\">\n\t\t\t\t<span class=\"kicker\">What we built</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"content-title\">Found where Winnipeg <span class=\"accent\">gets stuck</span></h2>\n\t\t\t\t<p class=\"section-lead\">A library of local pages and guides, written for the searches people make when something goes wrong: a dead battery in January, a car in a snowbank, a flat on the Perimeter, a tow from the airport.</p>\n\t\t\t</div>\n\t\t\t<div class=\"csx-gallery\">\n\t\t\t\t<figure class=\"csx-gallery__item\">\n\t\t\t\t\t<img src=\"{{theme}}/assets/images/case-studies/orca-towing/service-areas.jpg\" width=\"1440\" height=\"900\" alt=\"Serving All Of Winnipeg: Downtown and Exchange District, Suburban Areas and Perimeter Highway\" loading=\"lazy\">\n\t\t\t\t\t<figcaption>Service areas across the city</figcaption>\n\t\t\t\t</figure>\n\t\t\t\t<figure class=\"csx-gallery__item\">\n\t\t\t\t\t<img src=\"{{theme}}/assets/images/case-studies/orca-towing/articles.jpg\" width=\"1440\" height=\"900\" alt=\"Towing tips, guides and news: articles about the winter parking ban, dead batteries and snowbank recovery\" loading=\"lazy\">\n\t\t\t\t\t<figcaption>Towing tips, guides and news</figcaption>\n\t\t\t\t</figure>\n\t\t\t</div>\n\t\t\t<ul class=\"csx-stack csx-stack--light\" role=\"list\" aria-label=\"Neighbourhood and landmark pages\">\n\t\t\t\t<li>Downtown Winnipeg</li><li>St. Vital</li><li>Waverley</li><li>Perimeter Highway</li><li>Kenaston</li><li>Winnipeg Airport (YWG)</li><li>University of Manitoba</li>\n\t\t\t</ul>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "Results with charts",
+    "html": "<section class=\"section section--white\" aria-labelledby=\"results-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head\">\n\t\t\t\t<span class=\"kicker\">The results</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"results-title\">A small company with <span class=\"accent\">a big footprint</span></h2>\n\t\t\t\t<p class=\"section-lead\">What the site holds today, counted from its sitemaps and pages.</p>\n\t\t\t</div>\n\t\t\t<ul class=\"csx-kpis\" role=\"list\">\n\t\t\t\t<li><b>80</b><span>pages found by our crawler</span></li>\n\t\t\t\t<li><b>41</b><span>articles and local guides</span></li>\n\t\t\t\t<li><b>5.0</b><span>stars across 79 Google reviews</span></li>\n\t\t\t\t<li><b>24/7</b><span>call and location buttons</span></li>\n\t\t\t</ul>\n\t\t\t<div class=\"csx-charts csx-charts--three\" data-csx-charts>\n\t\t\t\t<figure class=\"csx-chart\">\n\t\t\t\t\t<figcaption><b>Prices on the site</b><span>Starting prices, in Canadian dollars</span></figcaption>\n\t\t\t\t\t<ul class=\"csx-blist csx-blist--wide\" role=\"list\" aria-label=\"Service prices\">\n\t\t\t\t\t\t<li><span>Winch-out</span><i style=\"--to: 100%\"></i><b>$90</b></li>\n\t\t\t\t\t\t<li><span>Standard tow</span><i style=\"--to: 89%\"></i><b>$80</b></li>\n\t\t\t\t\t\t<li><span>Battery boost</span><i style=\"--to: 89%\"></i><b>$80</b></li>\n\t\t\t\t\t\t<li><span>Lockout</span><i style=\"--to: 89%\"></i><b>$80</b></li>\n\t\t\t\t\t\t<li><span>Tire service</span><i style=\"--to: 89%\"></i><b>$80</b></li>\n\t\t\t\t\t\t<li><span>Dollies</span><i style=\"--to: 33%\"></i><b>$30</b></li>\n\t\t\t\t\t</ul>\n\t\t\t\t\t<p class=\"csx-chart__note\">Clear prices answer the first question before the phone rings.</p>\n\t\t\t\t</figure>\n\t\t\t\t<figure class=\"csx-chart\">\n\t\t\t\t\t<figcaption><b>What the site is made of</b><span>From the XML sitemaps</span></figcaption>\n\t\t\t\t\t<div class=\"csx-rings\" role=\"img\" aria-label=\"41 articles and 21 pages\">\n\t\t\t\t\t\t<svg viewBox=\"0 0 120 120\" aria-hidden=\"true\"><circle class=\"csx-rings__track\" cx=\"60\" cy=\"60\" r=\"50\"/><circle class=\"csx-donut__a\" cx=\"60\" cy=\"60\" r=\"50\" pathLength=\"100\" style=\"--pct: 66\"/><circle class=\"csx-donut__b\" cx=\"60\" cy=\"60\" r=\"50\" pathLength=\"100\" style=\"--pct: 34; --start: 66\"/></svg>\n\t\t\t\t\t\t<p><b>62</b><span>in the sitemaps</span></p>\n\t\t\t\t\t</div>\n\t\t\t\t\t<ul class=\"csx-legend\" role=\"list\"><li class=\"csx-legend__after\">Articles: 41</li><li class=\"csx-legend__pink\">Pages: 21</li></ul>\n\t\t\t\t</figure>\n\t\t\t\t<figure class=\"csx-chart\">\n\t\t\t\t\t<figcaption><b>Local pages by topic</b><span>Grouped from the page addresses</span></figcaption>\n\t\t\t\t\t<ul class=\"csx-blist csx-blist--wide\" role=\"list\" aria-label=\"Pages by topic\">\n\t\t\t\t\t\t<li><span>Towing guides</span><i style=\"--to: 100%\"></i><b>16</b></li>\n\t\t\t\t\t\t<li><span>Weather and roads</span><i style=\"--to: 50%\"></i><b>8</b></li>\n\t\t\t\t\t\t<li><span>Batteries</span><i style=\"--to: 31%\"></i><b>5</b></li>\n\t\t\t\t\t\t<li><span>Tires</span><i style=\"--to: 31%\"></i><b>5</b></li>\n\t\t\t\t\t\t<li><span>Neighbourhoods</span><i style=\"--to: 31%\"></i><b>5</b></li>\n\t\t\t\t\t\t<li><span>Lockouts</span><i style=\"--to: 19%\"></i><b>3</b></li>\n\t\t\t\t\t</ul>\n\t\t\t\t</figure>\n\t\t\t</div>\n\t\t\t<p class=\"csx-results__source csx-results__source--dark\">Crawl of orcatowing.ca with WebQA URL discovery and prices from orcatowing.ca/our-services, 28 November 2026.</p>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": [
+     "@intella/case-study"
+    ]
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "How we worked",
+    "html": "<section class=\"section section--cream\" aria-labelledby=\"process-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head\">\n\t\t\t\t<span class=\"kicker\">How we worked</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"process-title\">Built around <span class=\"accent\">the call</span></h2>\n\t\t\t</div>\n\t\t\t<ol class=\"csx-process\" role=\"list\">\n\t\t\t\t<li><span class=\"csx-process__icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-phone\"/></svg></span><h3>Start with the call</h3><p>Every page was designed backwards from one action: phoning Orca. The call button comes first, then everything else.</p></li>\n\t\t\t\t<li><span class=\"csx-process__icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-target\"/></svg></span><h3>Map the searches</h3><p>We listed the problems Winnipeg drivers search for, by season and by neighbourhood, and gave each one a page.</p></li>\n\t\t\t\t<li><span class=\"csx-process__icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-pen\"/></svg></span><h3>Write it locally</h3><p>Parking bans, snowbanks, the Perimeter, the airport: content that only a Winnipeg towing company would write.</p></li>\n\t\t\t\t<li><span class=\"csx-process__icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-heart\"/></svg></span><h3>Show real proof</h3><p>Real photos of the crew and trucks, and live Google reviews, instead of stock images.</p></li>\n\t\t\t</ol>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "Client",
+    "html": "<section class=\"section csx-dark csx-testimonial\" aria-labelledby=\"quote-title\">\n\t\t<div class=\"container csx-testimonial__inner\">\n\t\t\t<div class=\"csx-testimonial__photo csx-testimonial__photo--logo\"><img src=\"{{theme}}/assets/images/case-studies/orca-towing/logo.jpg\" width=\"95\" height=\"95\" alt=\"Orca Towing logo\"></div>\n\t\t\t<figure class=\"csx-testimonial__quote\">\n\t\t\t\t<h2 class=\"csx-testimonial__lead\" id=\"quote-title\">Rated <span class=\"accent accent--light\">5.0 stars</span> across 79 Google reviews, shown live on the website.</h2>\n\t\t\t\t<figcaption><b>Orca Towing LTD</b><span>Locally owned and operated, Winnipeg, Manitoba</span></figcaption>\n\t\t\t</figure>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "What we delivered",
+    "html": "<section class=\"section section--white\" aria-labelledby=\"delivered-title\">\n\t\t<div class=\"container csx-split\">\n\t\t\t<div>\n\t\t\t\t<span class=\"kicker\">What we delivered</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"delivered-title\">A website that <span class=\"accent\">works the night shift</span></h2>\n\t\t\t</div>\n\t\t\t<ul class=\"csx-delivered\" role=\"list\">\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-palette\"/></svg>Phone-first web design</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-browser\"/></svg>WordPress development</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-phone\"/></svg>Call Now and Share Location buttons</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-layers\"/></svg>Ten service pages with prices</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-pin\"/></svg>Neighbourhood and landmark pages</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-pen\"/></svg>Local articles and guides</li>\n\t\t\t</ul>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "Next case study",
+    "html": "<section class=\"section section--cream\" aria-labelledby=\"next-title\">\n\t\t<div class=\"container\">\n\t\t\t<a class=\"next-case\" href=\"/case-studies/la-belle-baguette/\">\n\t\t\t\t<span class=\"next-case__title\" id=\"next-title\">La Belle Baguette: a bakery website you can almost smell</span>\n\t\t\t\t<span class=\"next-case__more\">Read the case study <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-arrow-right\"/></svg></span>\n\t\t\t</a>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/get-in-touch",
+   "attrs": {
+    "title": "Let’s build something <em>like this for you</em>",
+    "lead": "Tell us about your project. We’ll reply with ideas and a proposal.",
+    "people": [
+     "post:testimonial:David Clarke",
+     "post:testimonial:Andra-Simina Mocanu"
+    ],
+    "messageHint": "What would you like to build or improve? *",
+    "service": "case-study-orca-towing"
+   }
+  }
+ ]
+}

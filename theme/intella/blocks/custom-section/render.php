@@ -17,7 +17,8 @@ foreach ( intella_lines( $attributes['modules'] ) as $module ) {
 	}
 }
 
-$html = (string) $attributes['html'];
+// {{theme}} stands for the theme's URL, for files shipped with the theme (e.g. the case study screenshots).
+$html = str_replace( '{{theme}}', INTELLA_URI, (string) $attributes['html'] );
 
 // Lead forms: send them to the form handler with its hidden fields. Search and filter forms are left alone.
 if ( function_exists( 'intella_form_action' ) ) {

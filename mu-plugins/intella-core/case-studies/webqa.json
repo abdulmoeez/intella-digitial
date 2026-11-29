@@ -1,0 +1,141 @@
+{
+ "title": "WebQA: website audits on your own rules",
+ "card": "assets/images/case-studies/webqa/webqa-flow-poster.jpg",
+ "h1": "WebQA: website audits on your own rules",
+ "client": "WebQA",
+ "slug": "webqa",
+ "excerpt": "How Intella Digital designs and builds WebQA, a website auditing platform with 39 adjustable checks, and is rebuilding its engine to audit whole websites.",
+ "seo": {
+  "title": "WebQA: website audits on your own rules | Case study | Intella Digital",
+  "description": "How Intella Digital designs and builds WebQA, a website auditing platform with 39 adjustable checks, and is rebuilding its engine to audit whole websites."
+ },
+ "blocks": [
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "Case study hero: the live product flow",
+    "html": "<section class=\"csx-hero csx-hero--blue\" aria-labelledby=\"page-title\">\n\t\t<div class=\"csx-hero__glow\" aria-hidden=\"true\"></div>\n\t\t<div class=\"container csx-hero__inner\">\n\t\t\t<div class=\"csx-hero__text\">\n\t\t\t\t<nav class=\"breadcrumb\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/\">Home</a></li><li><a href=\"/case-studies/\">Case studies</a></li><li aria-current=\"page\">WebQA</li></ol></nav>\n\t\t\t\t<ul class=\"post-tags post-tags--light\" role=\"list\"><li>SaaS</li><li>Web app</li><li>Product design</li></ul>\n\t\t\t\t<h1 class=\"csx-hero__title\" id=\"page-title\">WebQA: website audits <span class=\"accent accent--light\">on your own rules</span></h1>\n\t\t\t\t<p class=\"csx-hero__lead\">We design and build WebQA, a website auditing platform that tests any page for SEO, performance, best practices and security, then lets teams decide what “good” looks like. Now we’re rebuilding its engine to audit whole websites.</p>\n\t\t\t\t<dl class=\"csx-meta\">\n\t\t\t\t\t<div><dt>Product</dt><dd>WebQA, webqa.co</dd></div>\n\t\t\t\t\t<div><dt>Type</dt><dd>SaaS web app and free tools</dd></div>\n\t\t\t\t\t<div><dt>Services</dt><dd>Product design, web app development</dd></div>\n\t\t\t\t\t<div><dt>Stack</dt><dd>Laravel today, TypeScript for version 2</dd></div>\n\t\t\t\t</dl>\n\t\t\t</div>\n\n\t\t\t<figure class=\"csx-hero__visual csx-floatcard\" data-csx-media>\n\t\t\t\t<div class=\"csx-browser csx-browser--hero\">\n\t\t\t\t\t<div class=\"csx-browser__bar\" aria-hidden=\"true\"><span class=\"csx-browser__dots\"><i></i><i></i><i></i></span><span class=\"csx-browser__url\">webqa.co</span></div>\n\t\t\t\t\t<div class=\"csx-browser__screen\">\n\t\t\t\t\t\t<video class=\"csx-video\" data-csx-video autoplay muted loop playsinline preload=\"metadata\" poster=\"{{theme}}/assets/images/case-studies/webqa/webqa-flow-poster.jpg\" width=\"988\" height=\"491\" aria-label=\"A visitor enters a web address on webqa.co, customises the test, watches the checks run and opens the report with its health score\">\n\t\t\t\t\t\t\t<source src=\"{{theme}}/assets/images/case-studies/webqa/webqa-flow.mp4\" type=\"video/mp4\">\n\t\t\t\t\t\t</video>\n\t\t\t\t\t\t<button class=\"csx-video__toggle\" type=\"button\" data-csx-video-toggle aria-pressed=\"false\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-play\"/></svg><span data-csx-video-label>Pause video</span></button>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<img class=\"csx-floatcard__card\" src=\"{{theme}}/assets/images/case-studies/webqa/health-score.jpg\" width=\"371\" height=\"292\" alt=\"\" loading=\"eager\">\n\t\t\t\t<p class=\"csx-chip csx-chip--rec csx-chip--plain\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><use href=\"#i-check\"/></svg>39 checks, your rules</p>\n\t\t\t\t<figcaption class=\"visually-hidden\">Screen recording of the live webqa.co test flow, with the report’s health score card.</figcaption>\n\t\t\t</figure>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": [
+     "@intella/case-study"
+    ]
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "At a glance",
+    "html": "<section class=\"csx-results\" aria-label=\"WebQA at a glance\">\n\t\t<div class=\"container\">\n\t\t\t<ul class=\"csx-results__list csx-results__list--four\" role=\"list\">\n\t\t\t\t<li class=\"csx-result\">\n\t\t\t\t\t<p class=\"csx-result__num\"><span data-csx-count=\"39\">39</span></p>\n\t\t\t\t\t<p class=\"csx-result__label\">checks in four groups, each one switchable and adjustable</p>\n\t\t\t\t</li>\n\t\t\t\t<li class=\"csx-result\">\n\t\t\t\t\t<p class=\"csx-result__num\"><span data-csx-count=\"39\">39</span></p>\n\t\t\t\t\t<p class=\"csx-result__label\">free tool pages, one for every check</p>\n\t\t\t\t</li>\n\t\t\t\t<li class=\"csx-result\">\n\t\t\t\t\t<p class=\"csx-result__num\"><span data-csx-count=\"89\">89</span></p>\n\t\t\t\t\t<p class=\"csx-result__label\">automated tests guarding the new engine</p>\n\t\t\t\t</li>\n\t\t\t\t<li class=\"csx-result\">\n\t\t\t\t\t<p class=\"csx-result__num\">2.5<small>s</small></p>\n\t\t\t\t\t<p class=\"csx-result__label\">for the new crawler to map all of webqa.co</p>\n\t\t\t\t</li>\n\t\t\t</ul>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": [
+     "@intella/case-study"
+    ]
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "The product",
+    "html": "<section class=\"section section--white\" aria-labelledby=\"client-title\">\n\t\t<div class=\"container csx-split\">\n\t\t\t<div>\n\t\t\t\t<span class=\"kicker\">The product</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"client-title\">“We bring control to <span class=\"accent\">website audits</span>”</h2>\n\t\t\t</div>\n\t\t\t<div class=\"csx-prose\">\n\t\t\t\t<p>WebQA is a website auditing and testing platform, founded by Amit Banerjee. It helps teams understand, improve and maintain the quality of their websites across SEO, performance, security and web development best practices.</p>\n\t\t\t\t<p>Its big idea is control. Most auditors apply the same fixed rules to every website. In WebQA, teams switch checks on and off and set their own limits, so a report measures a site against <em>their</em> standards.</p>\n\t\t\t\t<p>Anyone can test a single page for free from the home page. Teams create a project, and WebQA adds every URL on their website and checks each one.</p>\n\t\t\t\t<ul class=\"csx-facts\" role=\"list\">\n\t\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-users\"/></svg><span><b>Built for</b>Marketing teams, agencies and developers</span></li>\n\t\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-search\"/></svg><span><b>Checks</b>SEO, performance, best practices and security</span></li>\n\t\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-layers\"/></svg><span><b>Scale</b>Projects with hundreds of thousands of pages</span></li>\n\t\t\t\t</ul>\n\t\t\t</div>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "The challenge",
+    "html": "<section class=\"section section--cream\" aria-labelledby=\"challenge-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head\">\n\t\t\t\t<span class=\"kicker\">The challenge</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"challenge-title\">Audit tools decide for you. <span class=\"accent\">WebQA lets you decide.</span></h2>\n\t\t\t\t<p class=\"section-lead\">Building an auditor that adapts to every team means solving problems most tools avoid.</p>\n\t\t\t</div>\n\t\t\t<ol class=\"csx-problems\" role=\"list\">\n\t\t\t\t<li class=\"csx-problem\">\n\t\t\t\t\t<span class=\"csx-problem__num\" aria-hidden=\"true\">01</span>\n\t\t\t\t\t<h3>Rules that bend</h3>\n\t\t\t\t\t<p>Every check needed settings teams can change, like the right title length or casing, without making the report hard to read.</p>\n\t\t\t\t</li>\n\t\t\t\t<li class=\"csx-problem\">\n\t\t\t\t\t<span class=\"csx-problem__num\" aria-hidden=\"true\">02</span>\n\t\t\t\t\t<h3>Results people act on</h3>\n\t\t\t\t\t<p>A long list of errors helps nobody. Each result had to say what’s wrong, show the evidence and explain the fix.</p>\n\t\t\t\t</li>\n\t\t\t\t<li class=\"csx-problem\">\n\t\t\t\t\t<span class=\"csx-problem__num\" aria-hidden=\"true\">03</span>\n\t\t\t\t\t<h3>Whole websites, not one page</h3>\n\t\t\t\t\t<p>A site can have hundreds of thousands of URLs. Finding them all, and re-checking them on demand, takes a serious engine.</p>\n\t\t\t\t</li>\n\t\t\t\t<li class=\"csx-problem\">\n\t\t\t\t\t<span class=\"csx-problem__num\" aria-hidden=\"true\">04</span>\n\t\t\t\t\t<h3>Outgrowing version 1</h3>\n\t\t\t\t\t<p>The first version, built on Laravel, proved the product. Growing it meant a faster, fully tested engine underneath.</p>\n\t\t\t\t</li>\n\t\t\t</ol>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "What we built 1: the report",
+    "html": "<section class=\"section section--white\" aria-labelledby=\"report-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head csx-head--center\">\n\t\t\t\t<span class=\"kicker\">What we built</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"report-title\">A report you understand <span class=\"accent\">in ten seconds</span></h2>\n\t\t\t\t<p class=\"section-lead\">One score, three numbers and clear tabs up top. Every result opens to show what was found, which rule it broke and how to fix it.</p>\n\t\t\t</div>\n\n\t\t\t<figure class=\"csx-annotated\">\n\t\t\t\t<div class=\"csx-browser\">\n\t\t\t\t\t<div class=\"csx-browser__bar\" aria-hidden=\"true\"><span class=\"csx-browser__dots\"><i></i><i></i><i></i></span><span class=\"csx-browser__url\">webqa.co/analysis-report</span></div>\n\t\t\t\t\t<div class=\"csx-browser__screen csx-annotated__screen\">\n\t\t\t\t\t\t<img src=\"{{theme}}/assets/images/case-studies/webqa/report.jpg\" width=\"1300\" height=\"833\" alt=\"A WebQA report: 8 failed, 2 warnings and 49 passed, download and share buttons, a health score dial at 80, category tabs and a Meta Title result with a Google search preview\" loading=\"lazy\">\n\t\t\t\t\t\t<span class=\"csx-pin\" style=\"--x: 17%; --y: 31%\" aria-hidden=\"true\">1</span>\n\t\t\t\t\t\t<span class=\"csx-pin\" style=\"--x: 61%; --y: 22%\" aria-hidden=\"true\">2</span>\n\t\t\t\t\t\t<span class=\"csx-pin\" style=\"--x: 93%; --y: 16%\" aria-hidden=\"true\">3</span>\n\t\t\t\t\t\t<span class=\"csx-pin\" style=\"--x: 5%; --y: 53%\" aria-hidden=\"true\">4</span>\n\t\t\t\t\t\t<span class=\"csx-pin\" style=\"--x: 51%; --y: 74%\" aria-hidden=\"true\">5</span>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<figcaption class=\"visually-hidden\">A WebQA report, with five numbered areas explained below.</figcaption>\n\t\t\t</figure>\n\n\t\t\t<ol class=\"csx-callouts csx-callouts--five\" role=\"list\">\n\t\t\t\t<li><span class=\"csx-callouts__num\" aria-hidden=\"true\">1</span><h3>The verdict first</h3><p>Failed, warnings and passed, as rings you read at a glance.</p></li>\n\t\t\t\t<li><span class=\"csx-callouts__num\" aria-hidden=\"true\">2</span><h3>Share it your way</h3><p>PDF, CSV, Google Sheets or email, straight from the report.</p></li>\n\t\t\t\t<li><span class=\"csx-callouts__num\" aria-hidden=\"true\">3</span><h3>One health score</h3><p>Passed checks out of the total, on a Poor to Best dial.</p></li>\n\t\t\t\t<li><span class=\"csx-callouts__num\" aria-hidden=\"true\">4</span><h3>Grouped by topic</h3><p>Tabs show how each group did, so teams fix one area at a time.</p></li>\n\t\t\t\t<li><span class=\"csx-callouts__num\" aria-hidden=\"true\">5</span><h3>Proof, not jargon</h3><p>The tag that was found, its length and casing, and how it looks in Google.</p></li>\n\t\t\t</ol>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "What we built 2: the web app",
+    "html": "<section class=\"section section--cream\" aria-labelledby=\"app-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head\">\n\t\t\t\t<span class=\"kicker\">What we built</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"app-title\">A whole website <span class=\"accent\">in one table</span></h2>\n\t\t\t\t<p class=\"section-lead\">Inside a project, a dashboard summarises every check and a spreadsheet-style table lists every URL. Re-check one column, one folder or the whole site.</p>\n\t\t\t</div>\n\t\t\t<div class=\"csx-gallery\">\n\t\t\t\t<figure class=\"csx-gallery__item csx-gallery__item--wide csx-gallery__item--natural\">\n\t\t\t\t\t<img src=\"{{theme}}/assets/images/case-studies/webqa/url-table.jpg\" width=\"1600\" height=\"1009\" alt=\"The URL table: pages grouped into folders, with columns for title tag content, length, casing, equal to H1 and uniqueness, and meta description content, length and uniqueness. Problem cells are red, good ones green. Undo, redo, search, download, list view, columns and Recheck Data controls sit on top\" loading=\"lazy\">\n\t\t\t\t\t<figcaption>The URL table: every page as a row, every check as a column, problems in red</figcaption>\n\t\t\t\t</figure>\n\t\t\t\t<figure class=\"csx-gallery__item csx-gallery__item--wide csx-gallery__item--natural\">\n\t\t\t\t\t<img src=\"{{theme}}/assets/images/case-studies/webqa/project-dashboard.jpg\" width=\"1600\" height=\"840\" alt=\"The project dashboard: cards for Meta Title, Meta Description and Robots Meta Tag with counts such as short title tag content 6, each with a View Report link and a Recheck button\" loading=\"lazy\">\n\t\t\t\t\t<figcaption>The project dashboard: one card per check, with a Recheck button for the whole project</figcaption>\n\t\t\t\t</figure>\n\t\t\t</div>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "What we built 3: the version 2 engine",
+    "html": "<section class=\"section csx-dark csx-dark--blue\" aria-labelledby=\"engine-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head csx-head--center\">\n\t\t\t\t<span class=\"kicker kicker--light\">Version 2</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"engine-title\">A new engine, <span class=\"accent accent--light\">built to audit whole websites</span></h2>\n\t\t\t\t<p class=\"section-lead\">We’re rebuilding WebQA’s engine in TypeScript, one small, fully tested step at a time. Every URL goes through four stages.</p>\n\t\t\t</div>\n\t\t\t<ol class=\"csx-pipeline\" role=\"list\">\n\t\t\t\t<li><span class=\"csx-pipeline__icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-search\"/></svg></span><b>Discover</b><span>Reads every sitemap and follows every link, together in one crawl. Respects robots.txt.</span></li>\n\t\t\t\t<li><span class=\"csx-pipeline__icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-key\"/></svg></span><b>Preflight</b><span>Cleans the address, follows redirects and checks the page can be tested. Fetches it once.</span></li>\n\t\t\t\t<li><span class=\"csx-pipeline__icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg></span><b>Check</b><span>Each check is its own small module with its own spec and tests, using the team’s rules.</span></li>\n\t\t\t\t<li><span class=\"csx-pipeline__icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-chart\"/></svg></span><b>Report</b><span>Results, fixes and the health score, on the report page and the free tool pages.</span></li>\n\t\t\t</ol>\n\t\t\t<ul class=\"csx-stack\" role=\"list\" aria-label=\"Version 2 technology\">\n\t\t\t\t<li>TypeScript</li><li>Node.js</li><li>Astro</li><li>Tailwind CSS</li><li>No-dependency crawler</li><li>89 automated tests</li>\n\t\t\t</ul>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "Results with charts from a real crawl",
+    "html": "<section class=\"section section--white\" aria-labelledby=\"results-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head\">\n\t\t\t\t<span class=\"kicker\">The results</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"results-title\">We pointed the new crawler <span class=\"accent\">at webqa.co</span></h2>\n\t\t\t\t<p class=\"section-lead\">A real run of version 2’s URL discovery, at its default speed. It mapped the whole site in 2.5 seconds and found far more than the sitemap lists.</p>\n\t\t\t</div>\n\n\t\t\t<ul class=\"csx-kpis\" role=\"list\">\n\t\t\t\t<li><b>2.5 s</b><span>to map the whole site</span></li>\n\t\t\t\t<li><b>50</b><span>requests per second</span></li>\n\t\t\t\t<li><b>72 ms</b><span>average response time</span></li>\n\t\t\t\t<li><b>129</b><span>URLs found and classified</span></li>\n\t\t\t</ul>\n\n\t\t\t<div class=\"csx-charts csx-charts--three\" data-csx-charts>\n\t\t\t\t<figure class=\"csx-chart\">\n\t\t\t\t\t<figcaption><b>Sitemap vs crawler</b><span>Live HTML pages on webqa.co</span></figcaption>\n\t\t\t\t\t<div class=\"csx-hbars\" role=\"img\" aria-label=\"The sitemap lists 59 URLs; the crawler found 82 live pages, 39 percent more\">\n\t\t\t\t\t\t<div class=\"csx-hbar\"><span class=\"csx-hbar__label\">Sitemap</span><span class=\"csx-hbar__track\"><i style=\"--to: 72%\"></i></span><span class=\"csx-hbar__value\">59</span></div>\n\t\t\t\t\t\t<div class=\"csx-hbar csx-hbar--after\"><span class=\"csx-hbar__label\">Crawler</span><span class=\"csx-hbar__track\"><i style=\"--to: 100%\"></i></span><span class=\"csx-hbar__value\">82</span></div>\n\t\t\t\t\t</div>\n\t\t\t\t\t<p class=\"csx-chart__note\"><b>+39%</b> More pages than the sitemap shows, so nothing escapes the audit.</p>\n\t\t\t\t</figure>\n\n\t\t\t\t<figure class=\"csx-chart\">\n\t\t\t\t\t<figcaption><b>Where each URL was found</b><span>129 URLs</span></figcaption>\n\t\t\t\t\t<div class=\"csx-rings\" role=\"img\" aria-label=\"71 URLs found only through links, 55 in both the sitemap and links, 3 only in the sitemap\">\n\t\t\t\t\t\t<svg viewBox=\"0 0 120 120\" aria-hidden=\"true\"><circle class=\"csx-rings__track\" cx=\"60\" cy=\"60\" r=\"50\"/><circle class=\"csx-donut__a\" cx=\"60\" cy=\"60\" r=\"50\" pathLength=\"100\" style=\"--pct: 55\"/><circle class=\"csx-donut__b\" cx=\"60\" cy=\"60\" r=\"50\" pathLength=\"100\" style=\"--pct: 42.6; --start: 55\"/><circle class=\"csx-donut__c\" cx=\"60\" cy=\"60\" r=\"50\" pathLength=\"100\" style=\"--pct: 2.4; --start: 97.6\"/></svg>\n\t\t\t\t\t\t<p><b>129</b><span>URLs</span></p>\n\t\t\t\t\t</div>\n\t\t\t\t\t<ul class=\"csx-legend\" role=\"list\"><li class=\"csx-legend__after\">Links only: 71</li><li class=\"csx-legend__pink\">Both: 55</li><li class=\"csx-legend__before\">Sitemap only: 3</li></ul>\n\t\t\t\t</figure>\n\n\t\t\t\t<figure class=\"csx-chart\">\n\t\t\t\t\t<figcaption><b>Checks per group</b><span>39 checks in WebQA’s test settings</span></figcaption>\n\t\t\t\t\t<ul class=\"csx-blist csx-blist--wide\" role=\"list\" aria-label=\"Checks per group\">\n\t\t\t\t\t\t<li><span>SEO</span><i style=\"--to: 100%\"></i><b>16</b></li>\n\t\t\t\t\t\t<li><span>Best practices</span><i style=\"--to: 62.5%\"></i><b>10</b></li>\n\t\t\t\t\t\t<li><span>Security</span><i style=\"--to: 56%\"></i><b>9</b></li>\n\t\t\t\t\t\t<li><span>Performance</span><i style=\"--to: 25%\"></i><b>4</b></li>\n\t\t\t\t\t</ul>\n\t\t\t\t\t<p class=\"csx-chart__note\">Every check can be switched off or tuned for each project.</p>\n\t\t\t\t</figure>\n\t\t\t</div>\n\t\t\t<p class=\"csx-results__source csx-results__source--dark\">Crawl of webqa.co with WebQA version 2 URL discovery (local test build, speed 5), 25 November 2026.</p>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": [
+     "@intella/case-study"
+    ]
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "How we work",
+    "html": "<section class=\"section section--cream\" aria-labelledby=\"process-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head\">\n\t\t\t\t<span class=\"kicker\">How we work</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"process-title\">Spec first, <span class=\"accent\">then code, then tests</span></h2>\n\t\t\t</div>\n\t\t\t<ol class=\"csx-process\" role=\"list\">\n\t\t\t\t<li><span class=\"csx-process__icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-pen\"/></svg></span><h3>Write the spec</h3><p>Every check starts as a short written spec: what it looks for, the rules, the messages. The founder approves it before any code.</p></li>\n\t\t\t\t<li><span class=\"csx-process__icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-palette\"/></svg></span><h3>Design the result</h3><p>We design how the result reads in the report and on the free tool page, so it’s useful to a non-expert.</p></li>\n\t\t\t\t<li><span class=\"csx-process__icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-code\"/></svg></span><h3>Build it small</h3><p>One check per module, plain TypeScript, no heavy dependencies. Easy to read and easy to change.</p></li>\n\t\t\t\t<li><span class=\"csx-process__icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg></span><h3>Prove it works</h3><p>Automated tests run against local test sites on every change: 89 of them so far, all passing.</p></li>\n\t\t\t</ol>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "Founder testimonial",
+    "html": "<section class=\"section csx-dark csx-testimonial\" aria-labelledby=\"quote-title\">\n\t\t<div class=\"container csx-testimonial__inner\">\n\t\t\t<div class=\"csx-testimonial__photo\">\n\t\t\t\t<img src=\"{{theme}}/assets/images/case-studies/webqa/amit-banerjee.jpg\" width=\"389\" height=\"389\" alt=\"Amit Banerjee, founder of WebQA\" loading=\"lazy\">\n\t\t\t\t<span class=\"csx-testimonial__badge\" aria-hidden=\"true\">“</span>\n\t\t\t</div>\n\t\t\t<figure class=\"csx-testimonial__quote\">\n\t\t\t\t<h2 class=\"visually-hidden\" id=\"quote-title\">What WebQA’s founder says</h2>\n\t\t\t\t<blockquote><p>“WebQA started with one idea: audits should follow <span class=\"accent accent--light\">your standards</span>, not someone else’s. Intella turned that idea into a product people use every day, and every new check they ship comes with a written spec and automated tests behind it.”</p></blockquote>\n\t\t\t\t<figcaption><a class=\"csx-person-link\" href=\"https://www.linkedin.com/in/amit890/\" target=\"_blank\" rel=\"noopener\"><b>Amit Banerjee</b><span class=\"csx-person-link__in\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11H3v-11Zm6.5 0h3.8v1.5h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1v5.45h-4v-4.83c0-1.15-.02-2.63-1.6-2.63-1.6 0-1.85 1.25-1.85 2.55v4.91h-4v-11Z\"/></svg><span class=\"visually-hidden\">Amit Banerjee on LinkedIn (opens in a new tab)</span></span></a><span>Founder, WebQA</span></figcaption>\n\t\t\t</figure>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "What we delivered",
+    "html": "<section class=\"section section--white\" aria-labelledby=\"delivered-title\">\n\t\t<div class=\"container csx-split\">\n\t\t\t<div>\n\t\t\t\t<span class=\"kicker\">What we deliver</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"delivered-title\">Product, platform <span class=\"accent\">and engine</span></h2>\n\t\t\t</div>\n\t\t\t<ul class=\"csx-delivered\" role=\"list\">\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-palette\"/></svg>Product and UI/UX design</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-browser\"/></svg>Marketing website and 39 tool pages</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-chart\"/></svg>Report page with health score</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-layers\"/></svg>Project dashboard and URL table</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-search\"/></svg>URL discovery crawler</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-code\"/></svg>Checks with automated tests</li>\n\t\t\t</ul>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "Next case study",
+    "html": "<section class=\"section section--cream\" aria-labelledby=\"next-title\">\n\t\t<div class=\"container\">\n\t\t\t<a class=\"next-case\" href=\"/case-studies/bizticle/\">\n\t\t\t\t<span class=\"next-case__title\" id=\"next-title\">Bizticle: Saudi Arabia’s business directory, designed from scratch</span>\n\t\t\t\t<span class=\"next-case__more\">Read the case study <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-arrow-right\"/></svg></span>\n\t\t\t</a>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/get-in-touch",
+   "attrs": {
+    "title": "Let’s build something <em>like this for you</em>",
+    "lead": "Tell us about your project. We’ll reply with ideas and a proposal.",
+    "people": [
+     "post:testimonial:David Clarke",
+     "post:testimonial:Andra-Simina Mocanu"
+    ],
+    "messageHint": "What would you like to build or improve? *",
+    "service": "case-study-webqa"
+   }
+  }
+ ]
+}

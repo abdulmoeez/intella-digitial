@@ -1,0 +1,112 @@
+{
+ "title": "Incupoint: a bilingual website for Tokyo and New York",
+ "card": "assets/images/case-studies/incupoint/site-scroll-desktop-poster.jpg",
+ "h1": "Incupoint: one website for Tokyo and New York",
+ "client": "Incupoint",
+ "slug": "incupoint",
+ "excerpt": "How Intella Digital designed and built a bilingual English and Japanese website for Incupoint, the consultancy that helps B2B technology startups win their first customer.",
+ "seo": {
+  "title": "Incupoint: a bilingual website for Tokyo and New York | Case study | Intella Digital",
+  "description": "How Intella Digital designed and built a bilingual English and Japanese website for Incupoint, the consultancy that helps B2B technology startups win their first customer."
+ },
+ "blocks": [
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "Case study hero: the live site on desktop and phone",
+    "html": "<section class=\"csx-hero\" aria-labelledby=\"page-title\">\n\t\t<div class=\"csx-hero__glow\" aria-hidden=\"true\"></div>\n\t\t<div class=\"container csx-hero__inner\">\n\t\t\t<div class=\"csx-hero__text\">\n\t\t\t\t<nav class=\"breadcrumb\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/\">Home</a></li><li><a href=\"/case-studies/\">Case studies</a></li><li aria-current=\"page\">Incupoint</li></ol></nav>\n\t\t\t\t<ul class=\"post-tags post-tags--light\" role=\"list\"><li>Website</li><li>Web design</li><li>Bilingual</li></ul>\n\t\t\t\t<h1 class=\"csx-hero__title\" id=\"page-title\">Incupoint: one website for <span class=\"accent accent--light\">Tokyo and New York</span></h1>\n\t\t\t\t<p class=\"csx-hero__lead\">We designed and built a bilingual English and Japanese website for Incupoint, the consultancy that helps B2B technology startups find and secure their first customer.</p>\n\t\t\t\t<dl class=\"csx-meta\">\n\t\t\t\t\t<div><dt>Client</dt><dd>Incupoint LLC</dd></div>\n\t\t\t\t\t<div><dt>Offices</dt><dd>Tokyo and New York</dd></div>\n\t\t\t\t\t<div><dt>Services</dt><dd>Web design, website development</dd></div>\n\t\t\t\t\t<div><dt>Languages</dt><dd>English and Japanese</dd></div>\n\t\t\t\t</dl>\n\t\t\t</div>\n\n\t\t\t<figure class=\"csx-hero__visual csx-devices\" data-csx-media>\n\t\t\t\t<div class=\"csx-browser csx-browser--hero\">\n\t\t\t\t\t<div class=\"csx-browser__bar\" aria-hidden=\"true\"><span class=\"csx-browser__dots\"><i></i><i></i><i></i></span><span class=\"csx-browser__url\">incupoint.com</span></div>\n\t\t\t\t\t<div class=\"csx-browser__screen\">\n\t\t\t\t\t\t<video class=\"csx-video\" data-csx-video autoplay muted loop playsinline preload=\"metadata\" poster=\"{{theme}}/assets/images/case-studies/incupoint/site-scroll-desktop-poster.jpg\" width=\"1280\" height=\"800\" aria-label=\"Scrolling through the Incupoint home page on a desktop screen\">\n\t\t\t\t\t\t\t<source src=\"{{theme}}/assets/images/case-studies/incupoint/site-scroll-desktop.mp4\" type=\"video/mp4\">\n\t\t\t\t\t\t</video>\n\t\t\t\t\t\t<button class=\"csx-video__toggle\" type=\"button\" data-csx-video-toggle aria-pressed=\"false\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-play\"/></svg><span data-csx-video-label>Pause video</span></button>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"csx-phone csx-devices__phone\">\n\t\t\t\t\t<video class=\"csx-video\" data-csx-video autoplay muted loop playsinline preload=\"metadata\" poster=\"{{theme}}/assets/images/case-studies/incupoint/site-scroll-mobile-poster.jpg\" width=\"780\" height=\"1688\" aria-label=\"The same home page scrolling on a phone\">\n\t\t\t\t\t\t<source src=\"{{theme}}/assets/images/case-studies/incupoint/site-scroll-mobile.mp4\" type=\"video/mp4\">\n\t\t\t\t\t</video>\n\t\t\t\t</div>\n\t\t\t\t<p class=\"csx-chip csx-chip--rec csx-chip--plain\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><use href=\"#i-swap\"/></svg>English · 日本語</p>\n\t\t\t\t<p class=\"csx-chip csx-chip--live\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><use href=\"#i-check\"/></svg>Live at incupoint.com</p>\n\t\t\t\t<figcaption class=\"visually-hidden\">Screen recordings of the live website on desktop and on a phone.</figcaption>\n\t\t\t</figure>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": [
+     "@intella/case-study"
+    ]
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "At a glance",
+    "html": "<section class=\"csx-results\" aria-label=\"The website at a glance\">\n\t\t<div class=\"container\">\n\t\t\t<ul class=\"csx-results__list\" role=\"list\">\n\t\t\t\t<li class=\"csx-result\">\n\t\t\t\t\t<p class=\"csx-result__num\"><span data-csx-count=\"2\">2</span></p>\n\t\t\t\t\t<p class=\"csx-result__label\">full languages, English and Japanese, switched in one click</p>\n\t\t\t\t</li>\n\t\t\t\t<li class=\"csx-result\">\n\t\t\t\t\t<p class=\"csx-result__num\"><span data-csx-count=\"2\">2</span></p>\n\t\t\t\t\t<p class=\"csx-result__label\">offices presented side by side: Tokyo and New York</p>\n\t\t\t\t</li>\n\t\t\t\t<li class=\"csx-result\">\n\t\t\t\t\t<p class=\"csx-result__num\"><span data-csx-count=\"4\">4</span></p>\n\t\t\t\t\t<p class=\"csx-result__label\">client stories on the Our Work page, plus a column for insights</p>\n\t\t\t\t</li>\n\t\t\t</ul>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": [
+     "@intella/case-study"
+    ]
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "The client",
+    "html": "<section class=\"section section--white\" aria-labelledby=\"client-title\">\n\t\t<div class=\"container csx-split\">\n\t\t\t<div>\n\t\t\t\t<span class=\"kicker\">The client</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"client-title\">Getting startups their <span class=\"accent\">first customer</span></h2>\n\t\t\t</div>\n\t\t\t<div class=\"csx-prose\">\n\t\t\t\t<p>Incupoint is an independent consulting partner for business-to-business technology startups. Its promise is clear: “Our job is not complete until our client secures their first customer.”</p>\n\t\t\t\t<p>The team works across Japan and the United States, helping startups find the right market for a new technology and guiding them “from product inception to purchase order”.</p>\n\t\t\t\t<p>Its buyers are founders and investors on both sides of the Pacific, so the website had to speak to both, in their own language.</p>\n\t\t\t\t<ul class=\"csx-facts\" role=\"list\">\n\t\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-pin\"/></svg><span><b>Offices</b>Shibuya, Tokyo and Broad Street, New York</span></li>\n\t\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-target\"/></svg><span><b>Clients</b>B2B technology startups and venture investors</span></li>\n\t\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-chat\"/></svg><span><b>Languages</b>English and Japanese</span></li>\n\t\t\t\t</ul>\n\t\t\t</div>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "What we built: bilingual",
+    "html": "<section class=\"section section--cream\" aria-labelledby=\"lang-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head csx-head--center\">\n\t\t\t\t<span class=\"kicker\">What we built</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"lang-title\">Every page in <span class=\"accent\">two languages</span></h2>\n\t\t\t\t<p class=\"section-lead\">The English and Japanese sites share one design, so a visitor in Tokyo and a visitor in New York get the same experience. A single link in the header switches language.</p>\n\t\t\t</div>\n\t\t\t<div class=\"csx-gallery\">\n\t\t\t\t<figure class=\"csx-gallery__item\">\n\t\t\t\t\t<img src=\"{{theme}}/assets/images/case-studies/incupoint/home-hero.jpg\" width=\"1440\" height=\"900\" alt=\"The English home page: a jigsaw puzzle with one purple piece under the headline Welcome to Incupoint\" loading=\"lazy\">\n\t\t\t\t\t<figcaption>English: “Welcome to Incupoint”</figcaption>\n\t\t\t\t</figure>\n\t\t\t\t<figure class=\"csx-gallery__item\">\n\t\t\t\t\t<img src=\"{{theme}}/assets/images/case-studies/incupoint/home-japanese.jpg\" width=\"1440\" height=\"900\" alt=\"The Japanese home page with the same jigsaw design and the headline ようこそ INCUPOINTへ\" loading=\"lazy\">\n\t\t\t\t\t<figcaption>Japanese: “ようこそ INCUPOINTへ”</figcaption>\n\t\t\t\t</figure>\n\t\t\t</div>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "What we built: work and contact",
+    "html": "<section class=\"section section--white\" aria-labelledby=\"pages-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head\">\n\t\t\t\t<span class=\"kicker\">What we built</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"pages-title\">Proof up front, <span class=\"accent\">contact one click away</span></h2>\n\t\t\t\t<p class=\"section-lead\">Client stories sit on the home page and on their own Our Work page. Every page ends with “Connect with Incupoint.” and a contact page lists both offices above a simple form.</p>\n\t\t\t</div>\n\t\t\t<div class=\"csx-gallery\">\n\t\t\t\t<figure class=\"csx-gallery__item csx-gallery__item--wide\">\n\t\t\t\t\t<img src=\"{{theme}}/assets/images/case-studies/incupoint/our-work.jpg\" width=\"1440\" height=\"900\" alt=\"The Our Work page: four illustrated client stories, from an autonomous vehicle software company to a small startup approved by a national oil and gas company\" loading=\"lazy\">\n\t\t\t\t\t<figcaption>Our Work: four client stories with illustrations</figcaption>\n\t\t\t\t</figure>\n\t\t\t\t<figure class=\"csx-gallery__item\">\n\t\t\t\t\t<img src=\"{{theme}}/assets/images/case-studies/incupoint/work-hero.jpg\" width=\"1440\" height=\"900\" alt=\"The Our Work page header: Pinpointing Opportunity\" loading=\"lazy\">\n\t\t\t\t\t<figcaption>Page headers that set the tone: “Pinpointing Opportunity”</figcaption>\n\t\t\t\t</figure>\n\t\t\t\t<figure class=\"csx-gallery__item\">\n\t\t\t\t\t<img src=\"{{theme}}/assets/images/case-studies/incupoint/contact-form.jpg\" width=\"1440\" height=\"900\" alt=\"The contact form with fields for name, email, company name, subject and message\" loading=\"lazy\">\n\t\t\t\t\t<figcaption>A five-field contact form</figcaption>\n\t\t\t\t</figure>\n\t\t\t</div>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "Mobile",
+    "html": "<section class=\"section csx-dark\" aria-labelledby=\"mobile-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head csx-head--center\">\n\t\t\t\t<span class=\"kicker kicker--light\">Mobile</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"mobile-title\">Clear on <span class=\"accent accent--light\">every screen</span></h2>\n\t\t\t\t<p class=\"section-lead\">A full-screen opening, readable text and client stories stacked into one easy scroll.</p>\n\t\t\t</div>\n\t\t\t<ul class=\"csx-phones\" role=\"list\">\n\t\t\t\t<li class=\"csx-phone\"><img src=\"{{theme}}/assets/images/case-studies/incupoint/mobile-home.jpg\" width=\"780\" height=\"1688\" alt=\"The home page on a phone: Welcome To Incupoint over the jigsaw image\" loading=\"lazy\"></li>\n\t\t\t\t<li class=\"csx-phone csx-phone--lift\"><img src=\"{{theme}}/assets/images/case-studies/incupoint/mobile-about.jpg\" width=\"780\" height=\"1688\" alt=\"The introduction text and a photo of two business people on a phone\" loading=\"lazy\"></li>\n\t\t\t\t<li class=\"csx-phone\"><img src=\"{{theme}}/assets/images/case-studies/incupoint/mobile-work.jpg\" width=\"780\" height=\"1688\" alt=\"The Our Work section on a phone, starting with the autonomous vehicle story\" loading=\"lazy\"></li>\n\t\t\t</ul>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "The client contact",
+    "html": "<section class=\"section csx-dark csx-testimonial\" aria-labelledby=\"quote-title\">\n\t\t<div class=\"container csx-testimonial__inner\">\n\t\t\t<div class=\"csx-testimonial__photo\">\n\t\t\t\t<img src=\"{{theme}}/assets/images/case-studies/incupoint/sergei-orel.jpg\" width=\"500\" height=\"500\" alt=\"Sergei Orel, Managing Partner at Incupoint\" loading=\"lazy\">\n\t\t\t</div>\n\t\t\t<figure class=\"csx-testimonial__quote\">\n\t\t\t\t<h2 class=\"csx-testimonial__lead\" id=\"quote-title\">We built the new Incupoint website with <span class=\"accent accent--light\">Sergei Orel</span>, Managing Partner.</h2>\n\t\t\t\t<figcaption><a class=\"csx-person-link\" href=\"https://www.linkedin.com/in/sergeiorel/\" target=\"_blank\" rel=\"noopener\"><b>Sergei Orel</b><span class=\"csx-person-link__in\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11H3v-11Zm6.5 0h3.8v1.5h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1v5.45h-4v-4.83c0-1.15-.02-2.63-1.6-2.63-1.6 0-1.85 1.25-1.85 2.55v4.91h-4v-11Z\"/></svg><span class=\"visually-hidden\">Sergei Orel on LinkedIn (opens in a new tab)</span></span></a><span>Managing Partner, Incupoint</span></figcaption>\n\t\t\t</figure>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "What we delivered",
+    "html": "<section class=\"section section--white\" aria-labelledby=\"delivered-title\">\n\t\t<div class=\"container csx-split\">\n\t\t\t<div>\n\t\t\t\t<span class=\"kicker\">What we delivered</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"delivered-title\">A complete website, <span class=\"accent\">in two languages</span></h2>\n\t\t\t</div>\n\t\t\t<ul class=\"csx-delivered\" role=\"list\">\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-palette\"/></svg>Web design and page layouts</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-swap\"/></svg>English and Japanese versions</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-layers\"/></svg>Our Work and Column sections</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-mail\"/></svg>Contact form and office details</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-phone\"/></svg>Responsive design for phones</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-code\"/></svg>Website development and launch</li>\n\t\t\t</ul>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "Next case study",
+    "html": "<section class=\"section section--cream\" aria-labelledby=\"next-title\">\n\t\t<div class=\"container\">\n\t\t\t<a class=\"next-case\" href=\"/case-studies/webqa/\">\n\t\t\t\t<span class=\"next-case__title\" id=\"next-title\">WebQA: website audits on your own rules</span>\n\t\t\t\t<span class=\"next-case__more\">Read the case study <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-arrow-right\"/></svg></span>\n\t\t\t</a>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/get-in-touch",
+   "attrs": {
+    "title": "Let’s build something <em>like this for you</em>",
+    "lead": "Tell us about your project. We’ll reply with ideas and a proposal.",
+    "people": [
+     "post:testimonial:David Clarke",
+     "post:testimonial:Andra-Simina Mocanu"
+    ],
+    "messageHint": "What would you like to build or improve? *",
+    "service": "case-study-incupoint"
+   }
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "title": "Cupello: from static diagrams to animated drills",
+ "card": "assets/images/case-studies/cupello/animated-drill-poster.jpg",
+ "h1": "Cupello: from static diagrams to animated drills",
+ "client": "Cupello",
+ "slug": "cupello-modernizing-football-coaching-technology",
+ "excerpt": "How Intella Digital redesigned and rebuilt the Cupello Hub coaching app: a drag-and-drop tactics board, frame-by-frame animated drills and a faster, mobile-ready training planner.",
+ "seo": {
+  "title": "Cupello: from static diagrams to animated drills | Case study | Intella Digital",
+  "description": "How Intella Digital redesigned and rebuilt the Cupello Hub coaching app: a drag-and-drop tactics board, frame-by-frame animated drills and a faster, mobile-ready training planner."
+ },
+ "blocks": [
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "Case study hero: live product video in a browser frame",
+    "html": "<section class=\"csx-hero\" aria-labelledby=\"page-title\">\n\t\t<div class=\"csx-hero__glow\" aria-hidden=\"true\"></div>\n\t\t<div class=\"container csx-hero__inner\">\n\t\t\t<div class=\"csx-hero__text\">\n\t\t\t\t<nav class=\"breadcrumb\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/\">Home</a></li><li><a href=\"/case-studies/\">Case studies</a></li><li aria-current=\"page\">Cupello</li></ol></nav>\n\t\t\t\t<ul class=\"post-tags post-tags--light\" role=\"list\"><li>Web app</li><li>UI/UX design</li><li>Sports technology</li></ul>\n\t\t\t\t<h1 class=\"csx-hero__title\" id=\"page-title\">Cupello: from static diagrams to <span class=\"accent accent--light\">animated drills</span></h1>\n\t\t\t\t<p class=\"csx-hero__lead\">We redesigned and rebuilt the heart of the Cupello Hub, the football coaching app founded by David Clarke: a drag-and-drop tactics board, frame-by-frame animated drills and a faster planner that works on any screen.</p>\n\t\t\t\t<dl class=\"csx-meta\">\n\t\t\t\t\t<div><dt>Client</dt><dd>Cupello, United Kingdom</dd></div>\n\t\t\t\t\t<div><dt>Product</dt><dd>Cupello Hub (web app)</dd></div>\n\t\t\t\t\t<div><dt>Services</dt><dd>UI/UX design, web app development</dd></div>\n\t\t\t\t\t<div><dt>Users</dt><dd>Coaches, academies and clubs</dd></div>\n\t\t\t\t</dl>\n\t\t\t</div>\n\n\t\t\t<figure class=\"csx-hero__visual\">\n\t\t\t\t<div class=\"csx-browser csx-browser--hero\">\n\t\t\t\t\t<div class=\"csx-browser__bar\" aria-hidden=\"true\"><span class=\"csx-browser__dots\"><i></i><i></i><i></i></span><span class=\"csx-browser__url\">Cupello Hub · Training Planner</span></div>\n\t\t\t\t\t<div class=\"csx-browser__screen\">\n\t\t\t\t\t\t<video class=\"csx-video\" data-csx-video autoplay muted loop playsinline preload=\"metadata\" poster=\"{{theme}}/assets/images/case-studies/cupello/animated-drill-poster.jpg\" width=\"1000\" height=\"750\" aria-label=\"A coach records a six-frame drill on the Cupello tactics board, then plays it back\">\n\t\t\t\t\t\t\t<source src=\"{{theme}}/assets/images/case-studies/cupello/animated-drill.mp4\" type=\"video/mp4\">\n\t\t\t\t\t\t</video>\n\t\t\t\t\t\t<button class=\"csx-video__toggle\" type=\"button\" data-csx-video-toggle aria-pressed=\"false\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-play\"/></svg><span data-csx-video-label>Pause video</span></button>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<p class=\"csx-chip csx-chip--rec\" aria-hidden=\"true\"><i></i>Recording a drill</p>\n\t\t\t\t<p class=\"csx-chip csx-chip--live\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><use href=\"#i-check\"/></svg>Live in the Cupello Hub</p>\n\t\t\t\t<figcaption class=\"visually-hidden\">Screen recording from the live Cupello Hub.</figcaption>\n\t\t\t</figure>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": [
+     "@intella/case-study"
+    ]
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "Headline results",
+    "html": "<section class=\"csx-results\" aria-label=\"Headline results\">\n\t\t<div class=\"container\">\n\t\t\t<ul class=\"csx-results__list\" role=\"list\">\n\t\t\t\t<li class=\"csx-result\">\n\t\t\t\t\t<p class=\"csx-result__num\"><span data-csx-count=\"35\">35</span>%</p>\n\t\t\t\t\t<p class=\"csx-result__label\">more engagement after the interface redesign</p>\n\t\t\t\t\t<span class=\"csx-result__bar\" aria-hidden=\"true\"><i style=\"--to: 74%\"></i></span>\n\t\t\t\t</li>\n\t\t\t\t<li class=\"csx-result\">\n\t\t\t\t\t<p class=\"csx-result__num\"><span data-csx-count=\"50\">50</span>%</p>\n\t\t\t\t\t<p class=\"csx-result__label\">less time to build a training session</p>\n\t\t\t\t\t<span class=\"csx-result__bar\" aria-hidden=\"true\"><i style=\"--to: 50%\"></i></span>\n\t\t\t\t</li>\n\t\t\t\t<li class=\"csx-result\">\n\t\t\t\t\t<p class=\"csx-result__num\"><span data-csx-count=\"2\">2</span>×</p>\n\t\t\t\t\t<p class=\"csx-result__label\">more coaches using Cupello on mobile</p>\n\t\t\t\t\t<span class=\"csx-result__bar\" aria-hidden=\"true\"><i style=\"--to: 100%\"></i></span>\n\t\t\t\t</li>\n\t\t\t</ul>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": [
+     "@intella/case-study"
+    ]
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "The client",
+    "html": "<section class=\"section section--white csx-client\" aria-labelledby=\"client-title\">\n\t\t<div class=\"container csx-split\">\n\t\t\t<div>\n\t\t\t\t<span class=\"kicker\">The client</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"client-title\">A coaching platform built by <span class=\"accent\">people who coach</span></h2>\n\t\t\t</div>\n\t\t\t<div class=\"csx-prose\">\n\t\t\t\t<p>Cupello is an online coaching platform for football coaches, directors of coaching, clubs and players. Coaches use the Cupello Hub to manage their teams, plan a season, and design the drills and sessions they run on the pitch.</p>\n\t\t\t\t<p>It was founded by David Clarke, a UEFA B and FA Level 3 coach, published author and sports journalist for the Sunday Mirror. Former Rangers and Scotland manager Alex McLeish is the brand ambassador, and the coaching library is written by working coaches.</p>\n\t\t\t\t<p>The tactics board and training planner sit in Cupello’s Premier plan, so they aren’t a side feature: they are a big part of what coaches pay for.</p>\n\t\t\t\t<ul class=\"csx-facts\" role=\"list\">\n\t\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-users\"/></svg><span><b>Built for</b>Coaches, directors of coaching, clubs and players</span></li>\n\t\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-layers\"/></svg><span><b>Inside the Hub</b>Team Management, Season Planner, Training Planner</span></li>\n\t\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-target\"/></svg><span><b>Our brief</b>The training planner and its tactics board</span></li>\n\t\t\t\t</ul>\n\t\t\t</div>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "The challenge",
+    "html": "<section class=\"section section--cream\" aria-labelledby=\"challenge-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head\">\n\t\t\t\t<span class=\"kicker\">The challenge</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"challenge-title\">Coaches think in movement. <span class=\"accent\">The tools didn’t.</span></h2>\n\t\t\t\t<p class=\"section-lead\">As Cupello grew, the planner that coaches relied on every week started to hold them back.</p>\n\t\t\t</div>\n\t\t\t<ol class=\"csx-problems\" role=\"list\">\n\t\t\t\t<li class=\"csx-problem\">\n\t\t\t\t\t<span class=\"csx-problem__num\" aria-hidden=\"true\">01</span>\n\t\t\t\t\t<h3>Diagrams showed positions, not movement</h3>\n\t\t\t\t\t<p>A drill is a sequence: a pass, a run, a shot. Coaches needed to show players how it moves, not just where everyone stands.</p>\n\t\t\t\t</li>\n\t\t\t\t<li class=\"csx-problem\">\n\t\t\t\t\t<span class=\"csx-problem__num\" aria-hidden=\"true\">02</span>\n\t\t\t\t\t<h3>Planning a session took too long</h3>\n\t\t\t\t\t<p>Building and saving drills meant too many steps. Coaches plan in the evenings and between matches, so every extra click counted.</p>\n\t\t\t\t</li>\n\t\t\t\t<li class=\"csx-problem\">\n\t\t\t\t\t<span class=\"csx-problem__num\" aria-hidden=\"true\">03</span>\n\t\t\t\t\t<h3>It didn’t travel to the pitch</h3>\n\t\t\t\t\t<p>Coaches open their plans on a phone or tablet at training. Layouts built for a desk made that hard.</p>\n\t\t\t\t</li>\n\t\t\t\t<li class=\"csx-problem\">\n\t\t\t\t\t<span class=\"csx-problem__num\" aria-hidden=\"true\">04</span>\n\t\t\t\t\t<h3>Growth was slowing the app down</h3>\n\t\t\t\t\t<p>More coaches and more saved drills meant slower pages. The interface also needed a cleaner, more professional finish.</p>\n\t\t\t\t</li>\n\t\t\t</ol>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "What we built 1: the tactics board",
+    "html": "<section class=\"section section--white\" aria-labelledby=\"board-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head csx-head--center\">\n\t\t\t\t<span class=\"kicker\">What we built</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"board-title\">A tactics board that feels like <span class=\"accent\">a whiteboard</span></h2>\n\t\t\t\t<p class=\"section-lead\">Drag a player onto the pitch, draw the run, label the move. Everything a coach needs is one click away, on a desk or a tablet.</p>\n\t\t\t</div>\n\n\t\t\t<figure class=\"csx-annotated\">\n\t\t\t\t<div class=\"csx-browser\">\n\t\t\t\t\t<div class=\"csx-browser__bar\" aria-hidden=\"true\"><span class=\"csx-browser__dots\"><i></i><i></i><i></i></span><span class=\"csx-browser__url\">Cupello Hub · Training Planner · Tactics board</span></div>\n\t\t\t\t\t<div class=\"csx-browser__screen csx-annotated__screen\">\n\t\t\t\t\t\t<img src=\"{{theme}}/assets/images/case-studies/cupello/tactics-board.png\" width=\"1000\" height=\"750\" alt=\"The Cupello tactics board: a toolbox on the left, a football pitch with players, a ball and passing lines in the middle, and undo and delete buttons on the right\" loading=\"lazy\">\n\t\t\t\t\t\t<span class=\"csx-pin\" style=\"--x: 14.5%; --y: 38%\" aria-hidden=\"true\">1</span>\n\t\t\t\t\t\t<span class=\"csx-pin\" style=\"--x: 45%; --y: 30.5%\" aria-hidden=\"true\">2</span>\n\t\t\t\t\t\t<span class=\"csx-pin\" style=\"--x: 50%; --y: 58%\" aria-hidden=\"true\">3</span>\n\t\t\t\t\t\t<span class=\"csx-pin\" style=\"--x: 91.5%; --y: 55%\" aria-hidden=\"true\">4</span>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<figcaption class=\"visually-hidden\">The tactics board in the live Cupello Hub, with four numbered areas explained below.</figcaption>\n\t\t\t</figure>\n\n\t\t\t<ol class=\"csx-callouts\" role=\"list\">\n\t\t\t\t<li><span class=\"csx-callouts__num\" aria-hidden=\"true\">1</span><h3>A toolbox coaches understand</h3><p>Text, colours, shapes, equipment, players and lines, each with a clear icon and label.</p></li>\n\t\t\t\t<li><span class=\"csx-callouts__num\" aria-hidden=\"true\">2</span><h3>Save, export and record</h3><p>Full screen, download, save to the file manager, open a saved drill or start recording an animation.</p></li>\n\t\t\t\t<li><span class=\"csx-callouts__num\" aria-hidden=\"true\">3</span><h3>Drag-and-drop pitch</h3><p>Place players, cones and the ball anywhere, then draw passes, runs and shots between them.</p></li>\n\t\t\t\t<li><span class=\"csx-callouts__num\" aria-hidden=\"true\">4</span><h3>Undo without fear</h3><p>Step back a move or clear the board, so trying an idea costs nothing.</p></li>\n\t\t\t</ol>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "What we built 2: animated drills, frame by frame",
+    "html": "<section class=\"section csx-dark\" aria-labelledby=\"drill-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head csx-head--center\">\n\t\t\t\t<span class=\"kicker kicker--light\">What we built</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"drill-title\">Animated drills, <span class=\"accent accent--light\">one frame at a time</span></h2>\n\t\t\t\t<p class=\"section-lead\">Coaches record a drill the way they’d explain it at training: place the players, move them, record the next frame. Press play and the whole drill runs.</p>\n\t\t\t</div>\n\n\t\t\t<ol class=\"csx-frames\" role=\"list\" data-csx-frames>\n\t\t\t\t<li class=\"csx-frame\"><img src=\"{{theme}}/assets/images/case-studies/cupello/drill-step-1.jpg\" width=\"480\" height=\"317\" alt=\"Frame 1: player 1 and player 2 start near the left penalty area\" loading=\"lazy\"><span>Frame 1 · Set up</span></li>\n\t\t\t\t<li class=\"csx-frame\"><img src=\"{{theme}}/assets/images/case-studies/cupello/drill-step-2.jpg\" width=\"480\" height=\"317\" alt=\"Frame 2: both players move towards the centre\" loading=\"lazy\"><span>Frame 2 · Move</span></li>\n\t\t\t\t<li class=\"csx-frame\"><img src=\"{{theme}}/assets/images/case-studies/cupello/drill-step-3.jpg\" width=\"480\" height=\"317\" alt=\"Frame 3: the ball reaches the centre circle\" loading=\"lazy\"><span>Frame 3 · Pass</span></li>\n\t\t\t\t<li class=\"csx-frame\"><img src=\"{{theme}}/assets/images/case-studies/cupello/drill-step-4.jpg\" width=\"480\" height=\"317\" alt=\"Frame 4: the players carry the ball into the opposition half\" loading=\"lazy\"><span>Frame 4 · Carry</span></li>\n\t\t\t\t<li class=\"csx-frame\"><img src=\"{{theme}}/assets/images/case-studies/cupello/drill-step-5.jpg\" width=\"480\" height=\"317\" alt=\"Frame 5: the players arrive at the edge of the box\" loading=\"lazy\"><span>Frame 5 · Attack</span></li>\n\t\t\t\t<li class=\"csx-frame\"><img src=\"{{theme}}/assets/images/case-studies/cupello/drill-step-6.jpg\" width=\"480\" height=\"317\" alt=\"Frame 6: the ball goes towards the goal\" loading=\"lazy\"><span>Frame 6 · Shoot</span></li>\n\t\t\t</ol>\n\n\t\t\t<ul class=\"csx-steps\" role=\"list\">\n\t\t\t\t<li><b>Record</b><span>Each press of record saves the pitch as a new frame on the timeline.</span></li>\n\t\t\t\t<li><b>Edit</b><span>Jump to any frame on the numbered timeline and adjust it.</span></li>\n\t\t\t\t<li><b>Play</b><span>Playback moves every player and the ball smoothly between frames.</span></li>\n\t\t\t\t<li><b>Share</b><span>Save the drill to a session and show it to players before they train.</span></li>\n\t\t\t</ul>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": [
+     "@intella/case-study"
+    ]
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "Results with charts",
+    "html": "<section class=\"section section--cream\" aria-labelledby=\"results-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head\">\n\t\t\t\t<span class=\"kicker\">The results</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"results-title\">Faster planning, <span class=\"accent\">more coaches coming back</span></h2>\n\t\t\t\t<p class=\"section-lead\">Measured in the Cupello Hub before and after the new planner went live.</p>\n\t\t\t</div>\n\n\t\t\t<div class=\"csx-charts\" data-csx-charts>\n\t\t\t\t<figure class=\"csx-chart csx-chart--wide\">\n\t\t\t\t\t<figcaption><b>Time to build a training session</b><span>Before the redesign = 100</span></figcaption>\n\t\t\t\t\t<div class=\"csx-hbars\" role=\"img\" aria-label=\"Time to build a training session: 100 before the redesign, 50 after, half the time\">\n\t\t\t\t\t\t<div class=\"csx-hbar\"><span class=\"csx-hbar__label\">Before</span><span class=\"csx-hbar__track\"><i style=\"--to: 100%\"></i></span><span class=\"csx-hbar__value\">100</span></div>\n\t\t\t\t\t\t<div class=\"csx-hbar csx-hbar--after\"><span class=\"csx-hbar__label\">After</span><span class=\"csx-hbar__track\"><i style=\"--to: 50%\"></i></span><span class=\"csx-hbar__value\">50</span></div>\n\t\t\t\t\t</div>\n\t\t\t\t\t<p class=\"csx-chart__note\"><b>−50%</b> Half the time, from a blank pitch to a saved session.</p>\n\t\t\t\t</figure>\n\n\t\t\t\t<figure class=\"csx-chart\">\n\t\t\t\t\t<figcaption><b>User engagement</b><span>Before the redesign = 100</span></figcaption>\n\t\t\t\t\t<div class=\"csx-vbars\" role=\"img\" aria-label=\"User engagement: 100 before the redesign, 135 after, 35 percent higher\">\n\t\t\t\t\t\t<div class=\"csx-vbar\"><i style=\"--to: 74%\"></i><span class=\"csx-vbar__value\">100</span><span class=\"csx-vbar__label\">Before</span></div>\n\t\t\t\t\t\t<div class=\"csx-vbar csx-vbar--after\"><i style=\"--to: 100%\"></i><span class=\"csx-vbar__value\">135</span><span class=\"csx-vbar__label\">After</span></div>\n\t\t\t\t\t</div>\n\t\t\t\t\t<p class=\"csx-chart__note\"><b>+35%</b> More coaches active in the Hub.</p>\n\t\t\t\t</figure>\n\n\t\t\t\t<figure class=\"csx-chart\">\n\t\t\t\t\t<figcaption><b>Mobile usage</b><span>Before the redesign = 1×</span></figcaption>\n\t\t\t\t\t<div class=\"csx-rings\" role=\"img\" aria-label=\"Mobile usage doubled: 1 times before the redesign, 2 times after\">\n\t\t\t\t\t\t<svg viewBox=\"0 0 120 120\" aria-hidden=\"true\"><circle class=\"csx-rings__track\" cx=\"60\" cy=\"60\" r=\"50\"/><circle class=\"csx-rings__before\" cx=\"60\" cy=\"60\" r=\"50\" pathLength=\"100\"/><circle class=\"csx-rings__track\" cx=\"60\" cy=\"60\" r=\"36\"/><circle class=\"csx-rings__after\" cx=\"60\" cy=\"60\" r=\"36\" pathLength=\"100\"/></svg>\n\t\t\t\t\t\t<p><b>2×</b><span>mobile use</span></p>\n\t\t\t\t\t</div>\n\t\t\t\t\t<ul class=\"csx-legend\" role=\"list\"><li class=\"csx-legend__before\">Before: 1×</li><li class=\"csx-legend__after\">After: 2×</li></ul>\n\t\t\t\t</figure>\n\t\t\t</div>\n\n\t\t\t<ul class=\"csx-outcomes\" role=\"list\">\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg>Drills that show movement, not just positions</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg>Fewer steps from idea to saved session</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg>A planner that works on the touchline</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg>Faster pages as the library grows</li>\n\t\t\t</ul>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": [
+     "@intella/case-study"
+    ]
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "How we worked",
+    "html": "<section class=\"section section--white\" aria-labelledby=\"process-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head\">\n\t\t\t\t<span class=\"kicker\">How we worked</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"process-title\">Coaches first, <span class=\"accent\">code second</span></h2>\n\t\t\t</div>\n\t\t\t<ol class=\"csx-process\" role=\"list\">\n\t\t\t\t<li><span class=\"csx-process__icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-search\"/></svg></span><h3>Discover</h3><p>We sat with Cupello’s team to map how coaches plan a week: which screens they open, where they get stuck, what they do on a phone.</p></li>\n\t\t\t\t<li><span class=\"csx-process__icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-palette\"/></svg></span><h3>Design</h3><p>We simplified the navigation and redesigned the training planner and tactics board around the jobs coaches do most.</p></li>\n\t\t\t\t<li><span class=\"csx-process__icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-code\"/></svg></span><h3>Build</h3><p>We built the drag-and-drop board and the frame-by-frame animation recorder, for mouse and touch.</p></li>\n\t\t\t\t<li><span class=\"csx-process__icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-zap\"/></svg></span><h3>Speed up</h3><p>We cut unnecessary requests and tuned the front end so the Hub stays quick as coaches save more drills.</p></li>\n\t\t\t</ol>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "Client testimonial",
+    "html": "<section class=\"section csx-dark csx-testimonial\" aria-labelledby=\"quote-title\">\n\t\t<div class=\"container csx-testimonial__inner\">\n\t\t\t<div class=\"csx-testimonial__photo\">\n\t\t\t\t<img src=\"{{theme}}/assets/images/case-studies/cupello/david-clarke.jpg\" width=\"400\" height=\"400\" alt=\"David Clarke, founder of Cupello\" loading=\"lazy\">\n\t\t\t\t<span class=\"csx-testimonial__badge\" aria-hidden=\"true\">“</span>\n\t\t\t</div>\n\t\t\t<figure class=\"csx-testimonial__quote\">\n\t\t\t\t<h2 class=\"visually-hidden\" id=\"quote-title\">What Cupello says</h2>\n\t\t\t\t<blockquote><p>“The team <span class=\"accent accent--light\">exceeded our expectations</span> from start to finish. They built a modern, high-performing platform that has helped us better engage our customers and confidently showcase our product.”</p></blockquote>\n\t\t\t\t<figcaption><a class=\"csx-person-link\" href=\"https://www.linkedin.com/in/david2clarke/\" target=\"_blank\" rel=\"noopener\"><b>David Clarke</b><span class=\"csx-person-link__in\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11H3v-11Zm6.5 0h3.8v1.5h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1v5.45h-4v-4.83c0-1.15-.02-2.63-1.6-2.63-1.6 0-1.85 1.25-1.85 2.55v4.91h-4v-11Z\"/></svg><span class=\"visually-hidden\">David Clarke on LinkedIn (opens in a new tab)</span></span></a><span>Founder &amp; Director of Coaching, Cupello</span></figcaption>\n\t\t\t</figure>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "What we delivered",
+    "html": "<section class=\"section section--white\" aria-labelledby=\"delivered-title\">\n\t\t<div class=\"container csx-split\">\n\t\t\t<div>\n\t\t\t\t<span class=\"kicker\">What we delivered</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"delivered-title\">Everything coaches touch <span class=\"accent\">every week</span></h2>\n\t\t\t</div>\n\t\t\t<ul class=\"csx-delivered\" role=\"list\">\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-palette\"/></svg>UI/UX redesign of the training planner</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-target\"/></svg>Drag-and-drop tactics board</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-play\"/></svg>Frame-by-frame animated drills</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-phone\"/></svg>Responsive layouts for phone and tablet</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-zap\"/></svg>Front-end performance work</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-layers\"/></svg>Simpler navigation across the Hub</li>\n\t\t\t</ul>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "Next case study",
+    "html": "<section class=\"section section--cream\" aria-labelledby=\"next-title\">\n\t\t<div class=\"container\">\n\t\t\t<a class=\"next-case\" href=\"/case-studies/the-other-glasses-luxury-eyewear-e-commerce-experience-intella-digital/\">\n\t\t\t\t<span class=\"next-case__title\" id=\"next-title\">The Other Glasses: an online store as rare as the frames</span>\n\t\t\t\t<span class=\"next-case__more\">Read the case study <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-arrow-right\"/></svg></span>\n\t\t\t</a>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/get-in-touch",
+   "attrs": {
+    "title": "Let’s build something <em>like this for you</em>",
+    "lead": "Tell us about your project. We’ll reply with ideas and a proposal.",
+    "people": [
+     "post:testimonial:David Clarke",
+     "post:testimonial:Andra-Simina Mocanu"
+    ],
+    "messageHint": "What would you like to build or improve? *",
+    "service": "case-study-cupello-modernizing-football-coaching-technology"
+   }
+  }
+ ]
+}

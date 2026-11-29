@@ -1,0 +1,150 @@
+{
+ "title": "Bizticle: Saudi Arabia’s business directory, designed from scratch",
+ "card": "assets/images/case-studies/bizticle/homepage-scroll-poster.jpg",
+ "h1": "Bizticle: Saudi Arabia’s business directory, designed from scratch",
+ "client": "Bizticle",
+ "slug": "bizticle",
+ "excerpt": "How Intella Digital designed and is building Bizticle, a business directory for Saudi Arabia: a new logo and design system, 35 approved screens, seven-step onboarding and a business dashboard.",
+ "seo": {
+  "title": "Bizticle: Saudi Arabia’s business directory, designed from scratch | Case study | Intella Digital",
+  "description": "How Intella Digital designed and is building Bizticle, a business directory for Saudi Arabia: a new logo and design system, 35 approved screens, seven-step onboarding and a business dashboard."
+ },
+ "blocks": [
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "Case study hero: the approved homepage design",
+    "html": "<section class=\"csx-hero\" aria-labelledby=\"page-title\">\n\t\t<div class=\"csx-hero__glow\" aria-hidden=\"true\"></div>\n\t\t<div class=\"container csx-hero__inner\">\n\t\t\t<div class=\"csx-hero__text\">\n\t\t\t\t<nav class=\"breadcrumb\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/\">Home</a></li><li><a href=\"/case-studies/\">Case studies</a></li><li aria-current=\"page\">Bizticle</li></ol></nav>\n\t\t\t\t<ul class=\"post-tags post-tags--light\" role=\"list\"><li>Platform</li><li>Product design</li><li>Saudi Arabia</li></ul>\n\t\t\t\t<h1 class=\"csx-hero__title\" id=\"page-title\">Bizticle: Saudi Arabia’s business directory, <span class=\"accent accent--light\">designed from scratch</span></h1>\n\t\t\t\t<p class=\"csx-hero__lead\">We’re designing and building Bizticle, a platform where people across the Kingdom discover businesses, products and services, and where business owners list themselves on their own “Purple Page”.</p>\n\t\t\t\t<dl class=\"csx-meta\">\n\t\t\t\t\t<div><dt>Client</dt><dd>Bizticle, Saudi Arabia</dd></div>\n\t\t\t\t\t<div><dt>Product</dt><dd>Website, business dashboard, admin</dd></div>\n\t\t\t\t\t<div><dt>Services</dt><dd>Brand, UI/UX design, Laravel development</dd></div>\n\t\t\t\t\t<div><dt>Status</dt><dd>Designs approved, platform in development</dd></div>\n\t\t\t\t</dl>\n\t\t\t</div>\n\n\t\t\t<figure class=\"csx-hero__visual\" data-csx-media>\n\t\t\t\t<div class=\"csx-browser csx-browser--hero\">\n\t\t\t\t\t<div class=\"csx-browser__bar\" aria-hidden=\"true\"><span class=\"csx-browser__dots\"><i></i><i></i><i></i></span><span class=\"csx-browser__url\">bizticle.com</span></div>\n\t\t\t\t\t<div class=\"csx-browser__screen\">\n\t\t\t\t\t\t<video class=\"csx-video\" data-csx-video autoplay muted loop playsinline preload=\"metadata\" poster=\"{{theme}}/assets/images/case-studies/bizticle/homepage-scroll-poster.jpg\" width=\"1280\" height=\"800\" aria-label=\"Scrolling through the approved Bizticle homepage design: the hero with search, categories, listings, the magazine and the footer\">\n\t\t\t\t\t\t\t<source src=\"{{theme}}/assets/images/case-studies/bizticle/homepage-scroll.mp4\" type=\"video/mp4\">\n\t\t\t\t\t\t</video>\n\t\t\t\t\t\t<button class=\"csx-video__toggle\" type=\"button\" data-csx-video-toggle aria-pressed=\"false\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-play\"/></svg><span data-csx-video-label>Pause video</span></button>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<p class=\"csx-chip csx-chip--rec csx-chip--plain\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><use href=\"#i-check\"/></svg>Client-approved design</p>\n\t\t\t\t<p class=\"csx-chip csx-chip--live\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><use href=\"#i-sparkle\"/></svg>English · العربية</p>\n\t\t\t\t<figcaption class=\"visually-hidden\">The approved homepage design, shown as a scroll.</figcaption>\n\t\t\t</figure>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": [
+     "@intella/case-study"
+    ]
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "At a glance",
+    "html": "<section class=\"csx-results\" aria-label=\"The project at a glance\">\n\t\t<div class=\"container\">\n\t\t\t<ul class=\"csx-results__list csx-results__list--four\" role=\"list\">\n\t\t\t\t<li class=\"csx-result\">\n\t\t\t\t\t<p class=\"csx-result__num\"><span data-csx-count=\"35\">35</span></p>\n\t\t\t\t\t<p class=\"csx-result__label\">screens designed, from homepage to dashboard</p>\n\t\t\t\t</li>\n\t\t\t\t<li class=\"csx-result\">\n\t\t\t\t\t<p class=\"csx-result__num\"><span data-csx-count=\"7\">7</span></p>\n\t\t\t\t\t<p class=\"csx-result__label\">onboarding steps to list a business</p>\n\t\t\t\t</li>\n\t\t\t\t<li class=\"csx-result\">\n\t\t\t\t\t<p class=\"csx-result__num\"><span data-csx-count=\"3\">3</span></p>\n\t\t\t\t\t<p class=\"csx-result__label\">listing types: businesses, products and services</p>\n\t\t\t\t</li>\n\t\t\t\t<li class=\"csx-result\">\n\t\t\t\t\t<p class=\"csx-result__num\"><span data-csx-count=\"21\">21</span></p>\n\t\t\t\t\t<p class=\"csx-result__label\">ISIC4 sections behind the category system</p>\n\t\t\t\t</li>\n\t\t\t</ul>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": [
+     "@intella/case-study"
+    ]
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "The client",
+    "html": "<section class=\"section section--white\" aria-labelledby=\"client-title\">\n\t\t<div class=\"container csx-split\">\n\t\t\t<div>\n\t\t\t\t<span class=\"kicker\">The client</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"client-title\">Yellow Pages, reimagined <span class=\"accent\">as Purple Pages</span></h2>\n\t\t\t</div>\n\t\t\t<div class=\"csx-prose\">\n\t\t\t\t<p>Bizticle is a business discovery platform for Saudi Arabia. Customers search for local businesses, products and services; business owners, sellers, freelancers and SMEs list themselves and receive enquiries.</p>\n\t\t\t\t<p>Every business gets a public profile, its Purple Page. Individuals can list a product or service without a business, and every listing is checked by Bizticle’s moderators before it goes live.</p>\n\t\t\t\t<p>Categories follow ISIC4, Saudi Arabia’s national classification of economic activities, so a bakery in Jeddah and a law firm in Riyadh sit exactly where people expect them.</p>\n\t\t\t\t<ul class=\"csx-facts\" role=\"list\">\n\t\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-pin\"/></svg><span><b>Market</b>Saudi Arabia, from Riyadh and Jeddah to Dammam and Abha</span></li>\n\t\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-users\"/></svg><span><b>Built for</b>Customers, business owners, sellers and SMEs</span></li>\n\t\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-chat\"/></svg><span><b>Languages</b>English and Arabic, right to left</span></li>\n\t\t\t\t</ul>\n\t\t\t</div>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "The challenge",
+    "html": "<section class=\"section section--cream\" aria-labelledby=\"challenge-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head\">\n\t\t\t\t<span class=\"kicker\">The challenge</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"challenge-title\">Premium, but <span class=\"accent\">for everyone</span></h2>\n\t\t\t\t<p class=\"section-lead\">A directory has two audiences who want different things, in two languages, in a market that expects polish.</p>\n\t\t\t</div>\n\t\t\t<ol class=\"csx-problems\" role=\"list\">\n\t\t\t\t<li class=\"csx-problem\"><span class=\"csx-problem__num\" aria-hidden=\"true\">01</span><h3>Two sides of the market</h3><p>Customers want to find things fast. Business owners want to be listed without paperwork headaches.</p></li>\n\t\t\t\t<li class=\"csx-problem\"><span class=\"csx-problem__num\" aria-hidden=\"true\">02</span><h3>Elegant, never cluttered</h3><p>The client wanted premium and minimal: no loud effects, no “bootstrappy” buttons, not too much purple.</p></li>\n\t\t\t\t<li class=\"csx-problem\"><span class=\"csx-problem__num\" aria-hidden=\"true\">03</span><h3>Trust in every listing</h3><p>Commercial registration numbers, moderation and clear statuses, so customers can rely on what they find.</p></li>\n\t\t\t\t<li class=\"csx-problem\"><span class=\"csx-problem__num\" aria-hidden=\"true\">04</span><h3>Arabic first-class</h3><p>Fonts, layouts and buttons had to work just as well right to left as left to right.</p></li>\n\t\t\t</ol>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "What we built 1: brand and design system",
+    "html": "<section class=\"section section--white\" aria-labelledby=\"system-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head\">\n\t\t\t\t<span class=\"kicker\">What we built</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"system-title\">A new logo and <span class=\"accent\">a design system</span></h2>\n\t\t\t\t<p class=\"section-lead\">A rounded purple “b” with a turquoise dot, a colour for each listing type, and three typefaces, each chosen for a job.</p>\n\t\t\t</div>\n\t\t\t<ul class=\"csx-swatches\" role=\"list\" aria-label=\"Colour palette\">\n\t\t\t\t<li><i style=\"--sw: #5b1a9e\"></i><span><b>Bizticle purple</b>#5B1A9E · buttons, Products</span></li>\n\t\t\t\t<li><i style=\"--sw: #1d0b33\"></i><span><b>Deep night</b>#1D0B33 · dark sections</span></li>\n\t\t\t\t<li><i style=\"--sw: #2dd4bf\"></i><span><b>Turquoise</b>#2DD4BF · highlights, Services</span></li>\n\t\t\t\t<li><i style=\"--sw: #2f6b4f\"></i><span><b>Green</b>#2F6B4F · Businesses, Live</span></li>\n\t\t\t\t<li><i style=\"--sw: #a55418\"></i><span><b>Amber</b>#A55418 · Needs changes</span></li>\n\t\t\t\t<li><i style=\"--sw: #faf8fc\"></i><span><b>Page ground</b>#FAF8FC · backgrounds</span></li>\n\t\t\t</ul>\n\t\t\t<ul class=\"csx-type\" role=\"list\" aria-label=\"Typefaces\">\n\t\t\t\t<li><b>Readex Pro</b><span>The website, with a matching Arabic design</span></li>\n\t\t\t\t<li><b>Bricolage Grotesque</b><span>Big editorial headlines in the magazine</span></li>\n\t\t\t\t<li><b>Plus Jakarta Sans</b><span>Onboarding and the business dashboard</span></li>\n\t\t\t</ul>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "What we built 2: the homepage, version by version",
+    "html": "<section class=\"section section--cream\" aria-labelledby=\"versions-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head\">\n\t\t\t\t<span class=\"kicker\">What we built</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"versions-title\">Six homepages to <span class=\"accent\">get it right</span></h2>\n\t\t\t\t<p class=\"section-lead\">We refined the homepage with the client version by version until V11 was approved: a Riyadh-at-night hero, a search bar that takes centre stage, photo categories and the Bizticle Magazine.</p>\n\t\t\t</div>\n\t\t\t<ol class=\"csx-versions\" role=\"list\">\n\t\t\t\t<li><img src=\"{{theme}}/assets/images/case-studies/bizticle/homepage-v6.jpg\" width=\"720\" height=\"2338\" alt=\"Homepage version 6\" loading=\"lazy\"><span>V6</span></li>\n\t\t\t\t<li><img src=\"{{theme}}/assets/images/case-studies/bizticle/homepage-v7.jpg\" width=\"720\" height=\"2392\" alt=\"Homepage version 7\" loading=\"lazy\"><span>V7</span></li>\n\t\t\t\t<li><img src=\"{{theme}}/assets/images/case-studies/bizticle/homepage-v8.jpg\" width=\"720\" height=\"2792\" alt=\"Homepage version 8\" loading=\"lazy\"><span>V8</span></li>\n\t\t\t\t<li><img src=\"{{theme}}/assets/images/case-studies/bizticle/homepage-v9.jpg\" width=\"720\" height=\"2762\" alt=\"Homepage version 9\" loading=\"lazy\"><span>V9</span></li>\n\t\t\t\t<li><img src=\"{{theme}}/assets/images/case-studies/bizticle/homepage-v10.jpg\" width=\"720\" height=\"2738\" alt=\"Homepage version 10\" loading=\"lazy\"><span>V10</span></li>\n\t\t\t\t<li class=\"is-final\"><img src=\"{{theme}}/assets/images/case-studies/bizticle/homepage-v11.jpg\" width=\"720\" height=\"2780\" alt=\"Homepage version 11, the approved design\" loading=\"lazy\"><span>V11 · approved</span></li>\n\t\t\t</ol>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "What we built 3: onboarding",
+    "html": "<section class=\"section section--white\" aria-labelledby=\"onboarding-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head\">\n\t\t\t\t<span class=\"kicker\">What we built</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"onboarding-title\">List your business <span class=\"accent\">in seven calm steps</span></h2>\n\t\t\t\t<p class=\"section-lead\">A hairline progress bar, one topic per screen and a reassuring note where it matters. Owners can save and finish later.</p>\n\t\t\t</div>\n\t\t\t<ol class=\"csx-screens\" role=\"list\">\n\t\t\t\t<li><img src=\"{{theme}}/assets/images/case-studies/bizticle/onboarding-1.jpg\" width=\"1200\" height=\"1202\" alt=\"Step 1: Add your business details, with business name, ISIC4 activity category, CR number, legal entity type and description\" loading=\"lazy\"><span>1. Business details</span></li>\n\t\t\t\t<li><img src=\"{{theme}}/assets/images/case-studies/bizticle/onboarding-2.jpg\" width=\"1200\" height=\"1101\" alt=\"Step 2: Business location with country, city, address and service area\" loading=\"lazy\"><span>2. Location</span></li>\n\t\t\t\t<li><img src=\"{{theme}}/assets/images/case-studies/bizticle/onboarding-3.jpg\" width=\"1200\" height=\"1134\" alt=\"Step 3: Contact details with phone numbers, emails and websites\" loading=\"lazy\"><span>3. Contact details</span></li>\n\t\t\t\t<li><img src=\"{{theme}}/assets/images/case-studies/bizticle/onboarding-4.jpg\" width=\"1200\" height=\"1012\" alt=\"Step 4: What do you offer? Products, services, or both\" loading=\"lazy\"><span>4. What you offer</span></li>\n\t\t\t\t<li><img src=\"{{theme}}/assets/images/case-studies/bizticle/onboarding-5.jpg\" width=\"1200\" height=\"1150\" alt=\"Step 5: Add your business media, with logo and image uploads\" loading=\"lazy\"><span>5. Logo and photos</span></li>\n\t\t\t\t<li><img src=\"{{theme}}/assets/images/case-studies/bizticle/onboarding-6.jpg\" width=\"1200\" height=\"1604\" alt=\"Step 6: Review and submit, with a summary of every step and the listing declaration\" loading=\"lazy\"><span>6. Review and submit</span></li>\n\t\t\t\t<li><img src=\"{{theme}}/assets/images/case-studies/bizticle/onboarding-7.jpg\" width=\"1200\" height=\"928\" alt=\"Step 7: Your business details have been submitted, with what happens next\" loading=\"lazy\"><span>7. Submitted</span></li>\n\t\t\t\t<li><img src=\"{{theme}}/assets/images/case-studies/bizticle/login.jpg\" width=\"1440\" height=\"1374\" alt=\"The log in page with a photo on the left and the form on the right\" loading=\"lazy\"><span>Log in</span></li>\n\t\t\t</ol>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "What we built 4: the business dashboard",
+    "html": "<section class=\"section section--cream\" aria-labelledby=\"app-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head\">\n\t\t\t\t<span class=\"kicker\">What we built</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"app-title\">A dashboard that <span class=\"accent\">says what’s next</span></h2>\n\t\t\t\t<p class=\"section-lead\">Owners see every listing and its status at a glance, new enquiries beside them, and plain messages from Bizticle: what was approved, what needs changes and why.</p>\n\t\t\t</div>\n\t\t\t<figure class=\"csx-annotated csx-annotated--shop\">\n\t\t\t\t<div class=\"csx-browser\">\n\t\t\t\t\t<div class=\"csx-browser__bar\" aria-hidden=\"true\"><span class=\"csx-browser__dots\"><i></i><i></i><i></i></span><span class=\"csx-browser__url\">bizticle.com/dashboard</span></div>\n\t\t\t\t\t<div class=\"csx-browser__screen csx-annotated__screen\">\n\t\t\t\t\t\t<img src=\"{{theme}}/assets/images/case-studies/bizticle/app-1.jpg\" width=\"1440\" height=\"1560\" alt=\"The business dashboard: Good morning, Faisal; at-a-glance cards for businesses, products and services with created, in review and approved counts; a listings table with statuses; recent enquiries; and messages from Bizticle\" loading=\"lazy\">\n\t\t\t\t\t\t<span class=\"csx-pin\" style=\"--x: 50%; --y: 17%\" aria-hidden=\"true\">1</span>\n\t\t\t\t\t\t<span class=\"csx-pin\" style=\"--x: 50%; --y: 33%\" aria-hidden=\"true\">2</span>\n\t\t\t\t\t\t<span class=\"csx-pin\" style=\"--x: 82%; --y: 30%\" aria-hidden=\"true\">3</span>\n\t\t\t\t\t\t<span class=\"csx-pin\" style=\"--x: 60%; --y: 64%\" aria-hidden=\"true\">4</span>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t</figure>\n\t\t\t<ol class=\"csx-callouts\" role=\"list\">\n\t\t\t\t<li><span class=\"csx-callouts__num\" aria-hidden=\"true\">1</span><h3>At a glance</h3><p>Businesses, products and services, each split into created, in review and approved.</p></li>\n\t\t\t\t<li><span class=\"csx-callouts__num\" aria-hidden=\"true\">2</span><h3>Status you can read</h3><p>Live, In review, Needs changes and Draft, each with its own colour.</p></li>\n\t\t\t\t<li><span class=\"csx-callouts__num\" aria-hidden=\"true\">3</span><h3>Enquiries beside listings</h3><p>Customer questions sit next to the listings they’re about.</p></li>\n\t\t\t\t<li><span class=\"csx-callouts__num\" aria-hidden=\"true\">4</span><h3>Messages with a next step</h3><p>Every update from Bizticle says what happened and what to do, with one button.</p></li>\n\t\t\t</ol>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "What we built 5: the magazine",
+    "html": "<section class=\"section section--white\" aria-labelledby=\"magazine-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head\">\n\t\t\t\t<span class=\"kicker\">What we built</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"magazine-title\">A magazine about <span class=\"accent\">the businesses around you</span></h2>\n\t\t\t\t<p class=\"section-lead\">Bizticle Magazine brings founder stories, guides and trends, designed with the confidence of a fashion title.</p>\n\t\t\t</div>\n\t\t\t<div class=\"csx-gallery\">\n\t\t\t\t<figure class=\"csx-gallery__item csx-tall-wrap\"><div class=\"csx-tall\"><img src=\"{{theme}}/assets/images/case-studies/bizticle/magazine-1.jpg\" width=\"1440\" height=\"3379\" alt=\"The Bizticle Magazine home: a big masthead, section navigation and featured stories\" loading=\"lazy\"></div><figcaption>Magazine home (hover to scroll)</figcaption></figure>\n\t\t\t\t<figure class=\"csx-gallery__item csx-tall-wrap\"><div class=\"csx-tall\"><img src=\"{{theme}}/assets/images/case-studies/bizticle/magazine-3.jpg\" width=\"1440\" height=\"5135\" alt=\"A magazine article with a centred header, wide hero image, drop cap and pull quote\" loading=\"lazy\"></div><figcaption>An article (hover to scroll)</figcaption></figure>\n\t\t\t</div>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "Results with charts",
+    "html": "<section class=\"section section--cream\" aria-labelledby=\"results-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head\">\n\t\t\t\t<span class=\"kicker\">The results</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"results-title\">A complete product, <span class=\"accent\">designed and approved</span></h2>\n\t\t\t\t<p class=\"section-lead\">The full design set the client signed off, now being built into the live platform.</p>\n\t\t\t</div>\n\t\t\t<div class=\"csx-charts\" data-csx-charts>\n\t\t\t\t<figure class=\"csx-chart csx-chart--wide\">\n\t\t\t\t\t<figcaption><b>Screens designed</b><span>Approved designs by area</span></figcaption>\n\t\t\t\t\t<ul class=\"csx-blist csx-blist--wide\" role=\"list\" aria-label=\"Screens designed by area\">\n\t\t\t\t\t\t<li><span>Onboarding</span><i style=\"--to: 100%\"></i><b>10</b></li>\n\t\t\t\t\t\t<li><span>Website pages</span><i style=\"--to: 80%\"></i><b>8</b></li>\n\t\t\t\t\t\t<li><span>Homepage versions</span><i style=\"--to: 60%\"></i><b>6</b></li>\n\t\t\t\t\t\t<li><span>Business dashboard</span><i style=\"--to: 60%\"></i><b>6</b></li>\n\t\t\t\t\t\t<li><span>Magazine</span><i style=\"--to: 30%\"></i><b>3</b></li>\n\t\t\t\t\t\t<li><span>Registration</span><i style=\"--to: 20%\"></i><b>2</b></li>\n\t\t\t\t\t</ul>\n\t\t\t\t\t<p class=\"csx-chart__note\"><b>35</b> screens, each designed at 1,440 pixels for desktop.</p>\n\t\t\t\t</figure>\n\t\t\t\t<figure class=\"csx-chart\">\n\t\t\t\t\t<figcaption><b>Listing statuses</b><span>The colour system owners see on every listing</span></figcaption>\n\t\t\t\t\t<ul class=\"csx-pills\" role=\"list\">\n\t\t\t\t\t\t<li style=\"--fg: #2f6b4f; --bg: #e6f1eb\">Live</li>\n\t\t\t\t\t\t<li style=\"--fg: #5b1a9e; --bg: #efe6fa\">In review</li>\n\t\t\t\t\t\t<li style=\"--fg: #a55418; --bg: #fdf1e7\">Needs changes</li>\n\t\t\t\t\t\t<li style=\"--fg: #5e5670; --bg: #efedf2\">Draft</li>\n\t\t\t\t\t\t<li style=\"--fg: #a4453f; --bg: #fbedec\">Rejected</li>\n\t\t\t\t\t</ul>\n\t\t\t\t\t<p class=\"csx-chart__note\">Every listing is checked by a moderator, and owners always see where it stands.</p>\n\t\t\t\t\t<ul class=\"csx-pills csx-pills--types\" role=\"list\" aria-label=\"Listing type colours\">\n\t\t\t\t\t\t<li style=\"--fg: #fff; --bg: #5b1a9e\">Product</li>\n\t\t\t\t\t\t<li style=\"--fg: #0b6f68; --bg: #2dd4bf\">Service</li>\n\t\t\t\t\t\t<li style=\"--fg: #fff; --bg: #2f6b4f\">Business</li>\n\t\t\t\t\t</ul>\n\t\t\t\t</figure>\n\t\t\t</div>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": [
+     "@intella/case-study"
+    ]
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "Client",
+    "html": "<section class=\"section csx-dark csx-testimonial\" aria-labelledby=\"quote-title\">\n\t\t<div class=\"container csx-testimonial__inner\">\n\t\t\t<div class=\"csx-testimonial__photo csx-testimonial__photo--initials\" aria-hidden=\"true\"><span>b</span></div>\n\t\t\t<figure class=\"csx-testimonial__quote\">\n\t\t\t\t<h2 class=\"csx-testimonial__lead\" id=\"quote-title\">Designed screen by screen with the Bizticle team, and <span class=\"accent accent--light\">approved by the client</span> before a line of code.</h2>\n\t\t\t\t<figcaption><b>Bizticle</b><span>Business directory for Saudi Arabia</span></figcaption>\n\t\t\t</figure>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "What we delivered",
+    "html": "<section class=\"section section--white\" aria-labelledby=\"delivered-title\">\n\t\t<div class=\"container csx-split\">\n\t\t\t<div>\n\t\t\t\t<span class=\"kicker\">What we deliver</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"delivered-title\">Brand, product <span class=\"accent\">and platform</span></h2>\n\t\t\t</div>\n\t\t\t<ul class=\"csx-delivered\" role=\"list\">\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-sparkle\"/></svg>Logo and design system</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-palette\"/></svg>35 approved screen designs</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-users\"/></svg>Registration and onboarding</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-layers\"/></svg>Business dashboard and admin</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-pen\"/></svg>Bizticle Magazine</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-code\"/></svg>Laravel platform development</li>\n\t\t\t</ul>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "Next case study",
+    "html": "<section class=\"section section--cream\" aria-labelledby=\"next-title\">\n\t\t<div class=\"container\">\n\t\t\t<a class=\"next-case\" href=\"/case-studies/compliancequest/\">\n\t\t\t\t<span class=\"next-case__title\" id=\"next-title\">ComplianceQuest: a website for quality-obsessed buyers</span>\n\t\t\t\t<span class=\"next-case__more\">Read the case study <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-arrow-right\"/></svg></span>\n\t\t\t</a>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/get-in-touch",
+   "attrs": {
+    "title": "Let’s build something <em>like this for you</em>",
+    "lead": "Tell us about your project. We’ll reply with ideas and a proposal.",
+    "people": [
+     "post:testimonial:David Clarke",
+     "post:testimonial:Andra-Simina Mocanu"
+    ],
+    "messageHint": "What would you like to build or improve? *",
+    "service": "case-study-bizticle"
+   }
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "title": "ComplianceQuest: a website for quality-obsessed buyers",
+ "card": "",
+ "h1": "ComplianceQuest: a website for quality-obsessed buyers",
+ "client": "ComplianceQuest",
+ "slug": "compliancequest",
+ "excerpt": "How Intella Digital worked on the website of ComplianceQuest, the quality management software company built on Salesforce.",
+ "seo": {
+  "title": "ComplianceQuest: a website for quality-obsessed buyers | Case study | Intella Digital",
+  "description": "How Intella Digital worked on the website of ComplianceQuest, the quality management software company built on Salesforce."
+ },
+ "blocks": [
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "Case study hero",
+    "html": "<section class=\"csx-hero csx-hero--teal\" aria-labelledby=\"page-title\">\n\t\t<div class=\"csx-hero__glow\" aria-hidden=\"true\"></div>\n\t\t<div class=\"container csx-hero__inner\">\n\t\t\t<div class=\"csx-hero__text\">\n\t\t\t\t<nav class=\"breadcrumb\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/\">Home</a></li><li><a href=\"/case-studies/\">Case studies</a></li><li aria-current=\"page\">ComplianceQuest</li></ol></nav>\n\t\t\t\t<ul class=\"post-tags post-tags--light\" role=\"list\"><li>B2B SaaS</li><li>Website</li><li>Regulated industries</li></ul>\n\t\t\t\t<h1 class=\"csx-hero__title\" id=\"page-title\">ComplianceQuest: a website for <span class=\"accent accent--light\">quality-obsessed buyers</span></h1>\n\t\t\t\t<p class=\"csx-hero__lead\">We worked on the website of ComplianceQuest, the quality management software company built on Salesforce, helping it speak clearly to the quality and compliance leaders who buy it.</p>\n\t\t\t\t<dl class=\"csx-meta\">\n\t\t\t\t\t<div><dt>Client</dt><dd>ComplianceQuest</dd></div>\n\t\t\t\t\t<div><dt>Industry</dt><dd>Quality management software</dd></div>\n\t\t\t\t\t<div><dt>Services</dt><dd>Website design and development</dd></div>\n\t\t\t\t\t<div><dt>Audience</dt><dd>Quality, compliance and operations leaders</dd></div>\n\t\t\t\t</dl>\n\t\t\t</div>\n\n\t\t\t<figure class=\"csx-hero__visual\">\n\t\t\t\t<div class=\"csx-illus\" role=\"img\" aria-label=\"Illustration of a quality management overview with open CAPAs, audits and documents\">\n\t\t\t\t\t<span class=\"csx-illus__tag\">Illustration</span>\n\t\t\t\t\t<p class=\"csx-illus__title\">Quality overview</p>\n\t\t\t\t\t<div class=\"csx-illus__grid\">\n\t\t\t\t\t\t<div><b>CAPA</b><span>Corrective actions</span></div>\n\t\t\t\t\t\t<div><b>Audits</b><span>Plans and findings</span></div>\n\t\t\t\t\t\t<div><b>Docs</b><span>Controlled documents</span></div>\n\t\t\t\t\t</div>\n\t\t\t\t\t<ul class=\"csx-illus__rows\">\n\t\t\t\t\t\t<li><span>Supplier quality review</span><em>In progress</em></li>\n\t\t\t\t\t\t<li><span>Training record update</span><em>Due this week</em></li>\n\t\t\t\t\t\t<li><span>Complaint investigation</span><em>Assigned</em></li>\n\t\t\t\t\t\t<li><span>Change request approval</span><em>In review</em></li>\n\t\t\t\t\t</ul>\n\t\t\t\t</div>\n\t\t\t\t<p class=\"csx-chip csx-chip--live\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><use href=\"#i-check\"/></svg>compliancequest.com</p>\n\t\t\t\t<figcaption class=\"visually-hidden\">An illustration of the kind of work ComplianceQuest’s software manages. Not a screenshot of the product.</figcaption>\n\t\t\t</figure>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "The client",
+    "html": "<section class=\"section section--white\" aria-labelledby=\"client-title\">\n\t\t<div class=\"container csx-split\">\n\t\t\t<div>\n\t\t\t\t<span class=\"kicker\">The client</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"client-title\">Quality management, <span class=\"accent\">built on Salesforce</span></h2>\n\t\t\t</div>\n\t\t\t<div class=\"csx-prose\">\n\t\t\t\t<p>ComplianceQuest makes quality management software that runs on the Salesforce platform. Its customers are companies where quality is regulated, audited and never optional.</p>\n\t\t\t\t<p>In a sign of how seriously its software is taken, the U.S. Food and Drug Administration selected ComplianceQuest’s QRC system to modernise its enterprise quality management system.</p>\n\t\t\t\t<p>The company is led by CEO Prashanth Rajendran, a co-founder of Pilgrim Software who has spent more than two decades in quality software.</p>\n\t\t\t\t<ul class=\"csx-facts\" role=\"list\">\n\t\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-layers\"/></svg><span><b>Platform</b>Built on Salesforce</span></li>\n\t\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span><b>Trusted by</b>Regulated companies, and selected by the U.S. FDA</span></li>\n\t\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-users\"/></svg><span><b>Buyers</b>Quality, compliance and operations leaders</span></li>\n\t\t\t\t</ul>\n\t\t\t</div>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "The challenge",
+    "html": "<section class=\"section section--cream\" aria-labelledby=\"challenge-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head\">\n\t\t\t\t<span class=\"kicker\">The challenge</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"challenge-title\">Enterprise buyers <span class=\"accent\">read everything</span></h2>\n\t\t\t\t<p class=\"section-lead\">People who buy quality software are careful by profession. The website had to be as precise as the product.</p>\n\t\t\t</div>\n\t\t\t<ol class=\"csx-problems\" role=\"list\">\n\t\t\t\t<li class=\"csx-problem\"><span class=\"csx-problem__num\" aria-hidden=\"true\">01</span><h3>Many buyers, one decision</h3><p>Quality, IT, operations and finance all visit the site before a demo, each with different questions.</p></li>\n\t\t\t\t<li class=\"csx-problem\"><span class=\"csx-problem__num\" aria-hidden=\"true\">02</span><h3>A broad product</h3><p>Quality management covers many processes. Visitors need to find their own problem quickly.</p></li>\n\t\t\t\t<li class=\"csx-problem\"><span class=\"csx-problem__num\" aria-hidden=\"true\">03</span><h3>Proof before promises</h3><p>In regulated industries, credibility comes from evidence: customers, validation and expertise.</p></li>\n\t\t\t\t<li class=\"csx-problem\"><span class=\"csx-problem__num\" aria-hidden=\"true\">04</span><h3>From reading to a demo</h3><p>Every page has to lead somewhere: a demo, a resource or a conversation with the team.</p></li>\n\t\t\t</ol>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "What we focused on",
+    "html": "<section class=\"section csx-dark csx-dark--teal\" aria-labelledby=\"focus-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head csx-head--center\">\n\t\t\t\t<span class=\"kicker kicker--light\">What we focused on</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"focus-title\">Clarity, credibility <span class=\"accent accent--light\">and conversion</span></h2>\n\t\t\t</div>\n\t\t\t<ol class=\"csx-pipeline\" role=\"list\">\n\t\t\t\t<li><span class=\"csx-pipeline__icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-target\"/></svg></span><b>Clear paths</b><span>Routes by role and by problem, so each buyer finds their page in a click or two.</span></li>\n\t\t\t\t<li><span class=\"csx-pipeline__icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-layers\"/></svg></span><b>Consistent pages</b><span>Reusable page sections, so new solution and industry pages look and work the same.</span></li>\n\t\t\t\t<li><span class=\"csx-pipeline__icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg></span><b>Visible proof</b><span>Customer logos, news and expertise placed where buyers look for reassurance.</span></li>\n\t\t\t\t<li><span class=\"csx-pipeline__icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-mail\"/></svg></span><b>Demo-ready</b><span>Calls to action and forms that turn research into a booked conversation.</span></li>\n\t\t\t</ol>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "Client",
+    "html": "<section class=\"section csx-dark csx-testimonial\" aria-labelledby=\"quote-title\">\n\t\t<div class=\"container csx-testimonial__inner\">\n\t\t\t<div class=\"csx-testimonial__photo csx-testimonial__photo--initials\" aria-hidden=\"true\"><span>PR</span></div>\n\t\t\t<figure class=\"csx-testimonial__quote\">\n\t\t\t\t<h2 class=\"csx-testimonial__lead\" id=\"quote-title\">ComplianceQuest is led by CEO <span class=\"accent accent--light\">Prashanth Rajendran</span>.</h2>\n\t\t\t\t<figcaption><a class=\"csx-person-link\" href=\"https://www.compliancequest.com/leadership-team/\" target=\"_blank\" rel=\"noopener\"><b>Prashanth Rajendran</b><span class=\"visually-hidden\"> (ComplianceQuest leadership page, opens in a new tab)</span></a><span>Chief Executive Officer, ComplianceQuest</span></figcaption>\n\t\t\t</figure>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "What we delivered",
+    "html": "<section class=\"section section--white\" aria-labelledby=\"delivered-title\">\n\t\t<div class=\"container csx-split\">\n\t\t\t<div>\n\t\t\t\t<span class=\"kicker\">What we delivered</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"delivered-title\">A website as <span class=\"accent\">rigorous as the product</span></h2>\n\t\t\t</div>\n\t\t\t<ul class=\"csx-delivered\" role=\"list\">\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-palette\"/></svg>Website design</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-browser\"/></svg>Website development</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-layers\"/></svg>Reusable page sections</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-mail\"/></svg>Demo and contact journeys</li>\n\t\t\t</ul>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "Next case study",
+    "html": "<section class=\"section section--cream\" aria-labelledby=\"next-title\">\n\t\t<div class=\"container\">\n\t\t\t<a class=\"next-case\" href=\"/case-studies/orca-towing/\">\n\t\t\t\t<span class=\"next-case__title\" id=\"next-title\">Orca Towing: a website that answers at 3 a.m.</span>\n\t\t\t\t<span class=\"next-case__more\">Read the case study <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-arrow-right\"/></svg></span>\n\t\t\t</a>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/get-in-touch",
+   "attrs": {
+    "title": "Let’s build something <em>like this for you</em>",
+    "lead": "Tell us about your project. We’ll reply with ideas and a proposal.",
+    "people": [
+     "post:testimonial:David Clarke",
+     "post:testimonial:Andra-Simina Mocanu"
+    ],
+    "messageHint": "What would you like to build or improve? *",
+    "service": "case-study-compliancequest"
+   }
+  }
+ ]
+}

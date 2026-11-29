@@ -1,0 +1,141 @@
+{
+ "title": "La Belle Baguette: a bakery website you can almost smell",
+ "card": "assets/images/case-studies/la-belle-baguette/scroll-desktop-poster.jpg",
+ "h1": "La Belle Baguette: a bakery website you can almost smell",
+ "client": "La Belle Baguette",
+ "slug": "la-belle-baguette",
+ "excerpt": "How Intella Digital designed and built the website for La Belle Baguette, a French bakery in Saint Boniface, Winnipeg: photo menu, 20 café locations and a French version.",
+ "seo": {
+  "title": "La Belle Baguette: a bakery website you can almost smell | Case study | Intella Digital",
+  "description": "How Intella Digital designed and built the website for La Belle Baguette, a French bakery in Saint Boniface, Winnipeg: photo menu, 20 café locations and a French version."
+ },
+ "blocks": [
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "Case study hero: the live site on desktop and phone",
+    "html": "<section class=\"csx-hero csx-hero--blush\" aria-labelledby=\"page-title\">\n\t\t<div class=\"csx-hero__glow\" aria-hidden=\"true\"></div>\n\t\t<div class=\"container csx-hero__inner\">\n\t\t\t<div class=\"csx-hero__text\">\n\t\t\t\t<nav class=\"breadcrumb\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/\">Home</a></li><li><a href=\"/case-studies/\">Case studies</a></li><li aria-current=\"page\">La Belle Baguette</li></ol></nav>\n\t\t\t\t<ul class=\"post-tags post-tags--light\" role=\"list\"><li>Website</li><li>Restaurants and cafés</li><li>Bilingual</li></ul>\n\t\t\t\t<h1 class=\"csx-hero__title\" id=\"page-title\">La Belle Baguette: a bakery website <span class=\"accent accent--light\">you can almost smell</span></h1>\n\t\t\t\t<p class=\"csx-hero__lead\">We designed and built the website for a French bakery in the heart of Saint Boniface, Winnipeg: big pastry photography, a daily menu, every café that sells its croissants, and a French version for the city’s French Quarter.</p>\n\t\t\t\t<dl class=\"csx-meta\">\n\t\t\t\t\t<div><dt>Client</dt><dd>La Belle Baguette, Winnipeg</dd></div>\n\t\t\t\t\t<div><dt>Industry</dt><dd>French bakery and café</dd></div>\n\t\t\t\t\t<div><dt>Services</dt><dd>Web design, website build</dd></div>\n\t\t\t\t\t<div><dt>Platform</dt><dd>Squarespace, English and French</dd></div>\n\t\t\t\t</dl>\n\t\t\t</div>\n\n\t\t\t<figure class=\"csx-hero__visual csx-devices\" data-csx-media>\n\t\t\t\t<div class=\"csx-browser csx-browser--hero\">\n\t\t\t\t\t<div class=\"csx-browser__bar\" aria-hidden=\"true\"><span class=\"csx-browser__dots\"><i></i><i></i><i></i></span><span class=\"csx-browser__url\">labellebaguette.ca</span></div>\n\t\t\t\t\t<div class=\"csx-browser__screen\">\n\t\t\t\t\t\t<video class=\"csx-video\" data-csx-video autoplay muted loop playsinline preload=\"metadata\" poster=\"{{theme}}/assets/images/case-studies/la-belle-baguette/scroll-desktop-poster.jpg\" width=\"1280\" height=\"800\" aria-label=\"Scrolling through the La Belle Baguette home page: croissants, the tagline and the list of cafés\">\n\t\t\t\t\t\t\t<source src=\"{{theme}}/assets/images/case-studies/la-belle-baguette/scroll-desktop.mp4\" type=\"video/mp4\">\n\t\t\t\t\t\t</video>\n\t\t\t\t\t\t<button class=\"csx-video__toggle\" type=\"button\" data-csx-video-toggle aria-pressed=\"false\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-play\"/></svg><span data-csx-video-label>Pause video</span></button>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"csx-phone csx-devices__phone\">\n\t\t\t\t\t<video class=\"csx-video\" data-csx-video autoplay muted loop playsinline preload=\"metadata\" poster=\"{{theme}}/assets/images/case-studies/la-belle-baguette/scroll-mobile-poster.jpg\" width=\"780\" height=\"1688\" aria-label=\"The same page on a phone\">\n\t\t\t\t\t\t<source src=\"{{theme}}/assets/images/case-studies/la-belle-baguette/scroll-mobile.mp4\" type=\"video/mp4\">\n\t\t\t\t\t</video>\n\t\t\t\t</div>\n\t\t\t\t<p class=\"csx-chip csx-chip--rec csx-chip--plain\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><use href=\"#i-heart\"/></svg>Baked fresh daily</p>\n\t\t\t\t<p class=\"csx-chip csx-chip--live\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><use href=\"#i-check\"/></svg>Live at labellebaguette.ca</p>\n\t\t\t\t<figcaption class=\"visually-hidden\">Screen recordings of the live website on desktop and on a phone.</figcaption>\n\t\t\t</figure>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": [
+     "@intella/case-study"
+    ]
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "At a glance",
+    "html": "<section class=\"csx-results\" aria-label=\"The website at a glance\">\n\t\t<div class=\"container\">\n\t\t\t<ul class=\"csx-results__list csx-results__list--four\" role=\"list\">\n\t\t\t\t<li class=\"csx-result\">\n\t\t\t\t\t<p class=\"csx-result__num\"><span data-csx-count=\"17\">17</span></p>\n\t\t\t\t\t<p class=\"csx-result__label\">croissants, danishes and pastries on the daily menu</p>\n\t\t\t\t</li>\n\t\t\t\t<li class=\"csx-result\">\n\t\t\t\t\t<p class=\"csx-result__num\"><span data-csx-count=\"9\">9</span></p>\n\t\t\t\t\t<p class=\"csx-result__label\">partner cafés and venues that sell the pastries</p>\n\t\t\t\t</li>\n\t\t\t\t<li class=\"csx-result\">\n\t\t\t\t\t<p class=\"csx-result__num\"><span data-csx-count=\"20\">20</span></p>\n\t\t\t\t\t<p class=\"csx-result__label\">locations across Winnipeg listed on the site</p>\n\t\t\t\t</li>\n\t\t\t\t<li class=\"csx-result\">\n\t\t\t\t\t<p class=\"csx-result__num\"><span data-csx-count=\"2\">2</span></p>\n\t\t\t\t\t<p class=\"csx-result__label\">languages, English and French</p>\n\t\t\t\t</li>\n\t\t\t</ul>\n\t\t\t<p class=\"csx-results__source\">From the live website, 28 November 2026.</p>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": [
+     "@intella/case-study"
+    ]
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "The client",
+    "html": "<section class=\"section section--white\" aria-labelledby=\"client-title\">\n\t\t<div class=\"container csx-split\">\n\t\t\t<div>\n\t\t\t\t<span class=\"kicker\">The client</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"client-title\">“The bread and butter <span class=\"accent\">of Saint Boniface”</span></h2>\n\t\t\t</div>\n\t\t\t<div class=\"csx-prose\">\n\t\t\t\t<p>La Belle Baguette is a French bakery on Avenue de la Cathédrale in Saint Boniface, Winnipeg’s historic French Quarter. It bakes croissants, danishes and pastries fresh every day, and its pastries are sold in cafés across the city, from the Exchange District to St. Vital.</p>\n\t\t\t\t<p>The bakery is led by chef Alix Loiselle, a Le Cordon Bleu Ottawa graduate whose career runs through the Fairmont Chateau Lake Louise and The Ritz-Carlton in Quebec.</p>\n\t\t\t\t<p>The best pastries sell out fast, so the website has to do two jobs: make people hungry, and tell them exactly where and when to find them.</p>\n\t\t\t\t<ul class=\"csx-facts\" role=\"list\">\n\t\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-pin\"/></svg><span><b>Find it at</b>248 Avenue de la Cathédrale, Saint Boniface</span></li>\n\t\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-calendar\"/></svg><span><b>Open</b>Monday to Saturday 8 to 3, Sunday 9 to 1</span></li>\n\t\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-chat\"/></svg><span><b>Languages</b>English and French</span></li>\n\t\t\t\t</ul>\n\t\t\t</div>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "The challenge",
+    "html": "<section class=\"section section--cream\" aria-labelledby=\"challenge-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head\">\n\t\t\t\t<span class=\"kicker\">The challenge</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"challenge-title\">Small bakery, <span class=\"accent\">big appetite</span></h2>\n\t\t\t\t<p class=\"section-lead\">A neighbourhood bakery needs a website that’s beautiful, simple to update and useful on the way out the door.</p>\n\t\t\t</div>\n\t\t\t<ol class=\"csx-problems\" role=\"list\">\n\t\t\t\t<li class=\"csx-problem\"><span class=\"csx-problem__num\" aria-hidden=\"true\">01</span><h3>Taste through a screen</h3><p>Pastry is bought with the eyes. The site had to look as good as the display case.</p></li>\n\t\t\t\t<li class=\"csx-problem\"><span class=\"csx-problem__num\" aria-hidden=\"true\">02</span><h3>Where can I get one?</h3><p>The pastries are in cafés all over Winnipeg. People needed the full list, not just the bakery’s address.</p></li>\n\t\t\t\t<li class=\"csx-problem\"><span class=\"csx-problem__num\" aria-hidden=\"true\">03</span><h3>Two languages</h3><p>Saint Boniface is French-speaking at heart. French speakers deserved their own page.</p></li>\n\t\t\t\t<li class=\"csx-problem\"><span class=\"csx-problem__num\" aria-hidden=\"true\">04</span><h3>Easy to keep fresh</h3><p>The menu changes with the seasons. The team had to be able to update it themselves.</p></li>\n\t\t\t</ol>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "What we built 1: the storefront",
+    "html": "<section class=\"section section--white\" aria-labelledby=\"store-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head csx-head--center\">\n\t\t\t\t<span class=\"kicker\">What we built</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"store-title\">Soft colours, <span class=\"accent\">golden pastry</span></h2>\n\t\t\t\t<p class=\"section-lead\">A calm palette of dusty blue and blush pink lets the photography do the talking, with a hand-drawn pattern of baguettes, croissants and coffee cups as the bakery’s signature.</p>\n\t\t\t</div>\n\t\t\t<div class=\"csx-gallery\">\n\t\t\t\t<figure class=\"csx-gallery__item csx-gallery__item--wide\">\n\t\t\t\t\t<img src=\"{{theme}}/assets/images/case-studies/la-belle-baguette/home-hero.jpg\" width=\"1440\" height=\"900\" alt=\"The home page: a full-width photo of croissants with the round La Belle Baguette logo in the middle\" loading=\"lazy\">\n\t\t\t\t\t<figcaption>The home page opens on a full-width photo of the day’s croissants</figcaption>\n\t\t\t\t</figure>\n\t\t\t\t<figure class=\"csx-gallery__item\">\n\t\t\t\t\t<img src=\"{{theme}}/assets/images/case-studies/la-belle-baguette/tagline.jpg\" width=\"1440\" height=\"900\" alt=\"A blush pink section with the headline The Bread and Butter of Saint Boniface\" loading=\"lazy\">\n\t\t\t\t\t<figcaption>The welcome, in the bakery’s own voice</figcaption>\n\t\t\t\t</figure>\n\t\t\t\t<figure class=\"csx-gallery__item\">\n\t\t\t\t\t<img src=\"{{theme}}/assets/images/case-studies/la-belle-baguette/pastries.jpg\" width=\"1440\" height=\"900\" alt=\"Three pastry photos side by side: savoury danishes, cream-topped tarts and a cinnamon swirl\" loading=\"lazy\">\n\t\t\t\t\t<figcaption>A pastry photo strip</figcaption>\n\t\t\t\t</figure>\n\t\t\t</div>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "What we built 2: menu and where to find us",
+    "html": "<section class=\"section section--cream\" aria-labelledby=\"menu-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head\">\n\t\t\t\t<span class=\"kicker\">What we built</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"menu-title\">The menu, and <span class=\"accent\">where to find it</span></h2>\n\t\t\t\t<p class=\"section-lead\">A photo menu for every croissant and pastry, and a “Where to find us” section listing every café that sells them. A pre-order number sits right on the menu, because the best ones sell out.</p>\n\t\t\t</div>\n\t\t\t<div class=\"csx-gallery\">\n\t\t\t\t<figure class=\"csx-gallery__item\">\n\t\t\t\t\t<img src=\"{{theme}}/assets/images/case-studies/la-belle-baguette/menu-croissants.jpg\" width=\"1440\" height=\"900\" alt=\"The menu page: Daily Croissants and Danishes, with photos of butter, Gouda and Everything croissants\" loading=\"lazy\">\n\t\t\t\t\t<figcaption>Daily croissants and danishes</figcaption>\n\t\t\t\t</figure>\n\t\t\t\t<figure class=\"csx-gallery__item\">\n\t\t\t\t\t<img src=\"{{theme}}/assets/images/case-studies/la-belle-baguette/where-to-find-us.jpg\" width=\"1440\" height=\"900\" alt=\"Where To Find Us: a list of cafés including Empty Cup Collective, Colosimo Coffee Roaster, Scout and Sam’s Place, on the hand-drawn pattern\" loading=\"lazy\">\n\t\t\t\t\t<figcaption>Where to find us: every café, every neighbourhood</figcaption>\n\t\t\t\t</figure>\n\t\t\t\t<figure class=\"csx-gallery__item\">\n\t\t\t\t\t<img src=\"{{theme}}/assets/images/case-studies/la-belle-baguette/contact-hours.jpg\" width=\"1440\" height=\"900\" alt=\"Contact Us and Hours, with a map of the bakery’s location\" loading=\"lazy\">\n\t\t\t\t\t<figcaption>Address, map and opening hours</figcaption>\n\t\t\t\t</figure>\n\t\t\t\t<figure class=\"csx-gallery__item\">\n\t\t\t\t\t<img src=\"{{theme}}/assets/images/case-studies/la-belle-baguette/french.jpg\" width=\"1440\" height=\"900\" alt=\"The French page, opening with a photo of croissants\" loading=\"lazy\">\n\t\t\t\t\t<figcaption>The French page for the French Quarter</figcaption>\n\t\t\t\t</figure>\n\t\t\t</div>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "Mobile",
+    "html": "<section class=\"section csx-dark\" aria-labelledby=\"mobile-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head csx-head--center\">\n\t\t\t\t<span class=\"kicker kicker--light\">Mobile</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"mobile-title\">Made for <span class=\"accent accent--light\">“Where can I get one?”</span></h2>\n\t\t\t\t<p class=\"section-lead\">On a phone, the site turns into a quick reference: the menu, the cafés and buttons to call or find the bakery on a map.</p>\n\t\t\t</div>\n\t\t\t<ul class=\"csx-phones\" role=\"list\">\n\t\t\t\t<li class=\"csx-phone\"><img src=\"{{theme}}/assets/images/case-studies/la-belle-baguette/mobile-home.jpg\" width=\"780\" height=\"1688\" alt=\"The home page on a phone with Call and Map buttons at the bottom\" loading=\"lazy\"></li>\n\t\t\t\t<li class=\"csx-phone csx-phone--lift\"><img src=\"{{theme}}/assets/images/case-studies/la-belle-baguette/mobile-tagline.jpg\" width=\"780\" height=\"1688\" alt=\"The Bread and Butter of Saint Boniface welcome on a phone\" loading=\"lazy\"></li>\n\t\t\t\t<li class=\"csx-phone\"><img src=\"{{theme}}/assets/images/case-studies/la-belle-baguette/mobile-menu.jpg\" width=\"780\" height=\"1688\" alt=\"The Daily Croissants and Danishes menu on a phone\" loading=\"lazy\"></li>\n\t\t\t</ul>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "Results with charts",
+    "html": "<section class=\"section section--white\" aria-labelledby=\"results-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head\">\n\t\t\t\t<span class=\"kicker\">The results</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"results-title\">One bakery, <span class=\"accent\">twenty doors</span></h2>\n\t\t\t\t<p class=\"section-lead\">The site turns a single shop into a map of everywhere La Belle Baguette’s pastries are sold.</p>\n\t\t\t</div>\n\t\t\t<div class=\"csx-charts\" data-csx-charts>\n\t\t\t\t<figure class=\"csx-chart csx-chart--wide\">\n\t\t\t\t\t<figcaption><b>Where the pastries are sold</b><span>Locations per partner, as listed on the website</span></figcaption>\n\t\t\t\t\t<ul class=\"csx-blist csx-blist--xwide\" role=\"list\" aria-label=\"Locations per partner\">\n\t\t\t\t\t\t<li><span>Empty Cup Collective</span><i style=\"--to: 100%\"></i><b>7</b></li>\n\t\t\t\t\t\t<li><span>Colosimo Coffee Roaster</span><i style=\"--to: 86%\"></i><b>6</b></li>\n\t\t\t\t\t\t<li><span>Scout</span><i style=\"--to: 14%\"></i><b>1</b></li>\n\t\t\t\t\t\t<li><span>Sam’s Place</span><i style=\"--to: 14%\"></i><b>1</b></li>\n\t\t\t\t\t\t<li><span>Canadian Museum for Human Rights</span><i style=\"--to: 14%\"></i><b>1</b></li>\n\t\t\t\t\t\t<li><span>Saintuary</span><i style=\"--to: 14%\"></i><b>1</b></li>\n\t\t\t\t\t\t<li><span>Magpies International Cafe</span><i style=\"--to: 14%\"></i><b>1</b></li>\n\t\t\t\t\t\t<li><span>Aroma Alchemy</span><i style=\"--to: 14%\"></i><b>1</b></li>\n\t\t\t\t\t\t<li><span>Espresso Vibe</span><i style=\"--to: 14%\"></i><b>1</b></li>\n\t\t\t\t\t</ul>\n\t\t\t\t</figure>\n\t\t\t\t<figure class=\"csx-chart\">\n\t\t\t\t\t<figcaption><b>On the menu</b><span>Items with their own photo</span></figcaption>\n\t\t\t\t\t<div class=\"csx-rings\" role=\"img\" aria-label=\"8 croissants and danishes, 9 pastries\">\n\t\t\t\t\t\t<svg viewBox=\"0 0 120 120\" aria-hidden=\"true\"><circle class=\"csx-rings__track\" cx=\"60\" cy=\"60\" r=\"50\"/><circle class=\"csx-donut__a\" cx=\"60\" cy=\"60\" r=\"50\" pathLength=\"100\" style=\"--pct: 47\"/><circle class=\"csx-donut__b\" cx=\"60\" cy=\"60\" r=\"50\" pathLength=\"100\" style=\"--pct: 53; --start: 47\"/></svg>\n\t\t\t\t\t\t<p><b>17</b><span>items</span></p>\n\t\t\t\t\t</div>\n\t\t\t\t\t<ul class=\"csx-legend\" role=\"list\"><li class=\"csx-legend__after\">Croissants and danishes: 8</li><li class=\"csx-legend__pink\">Pastries: 9</li></ul>\n\t\t\t\t</figure>\n\t\t\t\t<figure class=\"csx-chart\">\n\t\t\t\t\t<figcaption><b>Opening hours</b><span>Hours per day, from the website</span></figcaption>\n\t\t\t\t\t<ul class=\"csx-blist\" role=\"list\" aria-label=\"Opening hours per day\">\n\t\t\t\t\t\t<li><span>Mon</span><i style=\"--to: 100%\"></i><b>7</b></li>\n\t\t\t\t\t\t<li><span>Tue</span><i style=\"--to: 100%\"></i><b>7</b></li>\n\t\t\t\t\t\t<li><span>Wed</span><i style=\"--to: 100%\"></i><b>7</b></li>\n\t\t\t\t\t\t<li><span>Thu</span><i style=\"--to: 100%\"></i><b>7</b></li>\n\t\t\t\t\t\t<li><span>Fri</span><i style=\"--to: 100%\"></i><b>7</b></li>\n\t\t\t\t\t\t<li><span>Sat</span><i style=\"--to: 100%\"></i><b>7</b></li>\n\t\t\t\t\t\t<li><span>Sun</span><i style=\"--to: 57%\"></i><b>4</b></li>\n\t\t\t\t\t</ul>\n\t\t\t\t</figure>\n\t\t\t</div>\n\t\t\t<p class=\"csx-results__source csx-results__source--dark\">Counted from labellebaguette.ca (home, menu and about pages), 28 November 2026.</p>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": [
+     "@intella/case-study"
+    ]
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "How we worked",
+    "html": "<section class=\"section section--cream\" aria-labelledby=\"process-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head\">\n\t\t\t\t<span class=\"kicker\">How we worked</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"process-title\">Simple to run, <span class=\"accent\">lovely to look at</span></h2>\n\t\t\t</div>\n\t\t\t<ol class=\"csx-process\" role=\"list\">\n\t\t\t\t<li><span class=\"csx-process__icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-heart\"/></svg></span><h3>Find the feeling</h3><p>We built the look around the bakery itself: soft blues and pinks, and a hand-drawn pattern of breads and coffee cups.</p></li>\n\t\t\t\t<li><span class=\"csx-process__icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-palette\"/></svg></span><h3>Let pastry lead</h3><p>Full-width photos and a photo for every menu item, because people choose pastries with their eyes.</p></li>\n\t\t\t\t<li><span class=\"csx-process__icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-pin\"/></svg></span><h3>Answer “where?”</h3><p>Every café that sells the pastries, the bakery’s address, a map and the hours, all one scroll away.</p></li>\n\t\t\t\t<li><span class=\"csx-process__icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-key\"/></svg></span><h3>Hand over the keys</h3><p>Built on Squarespace, so the team can change the menu, the cafés and the hours themselves.</p></li>\n\t\t\t</ol>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "Client",
+    "html": "<section class=\"section csx-dark csx-testimonial\" aria-labelledby=\"quote-title\">\n\t\t<div class=\"container csx-testimonial__inner\">\n\t\t\t<div class=\"csx-testimonial__photo csx-testimonial__photo--initials\" aria-hidden=\"true\"><span>AL</span></div>\n\t\t\t<figure class=\"csx-testimonial__quote\">\n\t\t\t\t<h2 class=\"csx-testimonial__lead\" id=\"quote-title\">We built the La Belle Baguette website for chef <span class=\"accent accent--light\">Alix Loiselle</span> and her team in Saint Boniface.</h2>\n\t\t\t\t<figcaption><a class=\"csx-person-link\" href=\"https://cordonbleu.edu/news/ottawa-alumni-alix-loiselle/en\" target=\"_blank\" rel=\"noopener\"><b>Alix Loiselle</b><span class=\"visually-hidden\"> (her story on Le Cordon Bleu, opens in a new tab)</span></a><span>Chef and Director of Operations, La Belle Baguette</span></figcaption>\n\t\t\t</figure>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "What we delivered",
+    "html": "<section class=\"section section--white\" aria-labelledby=\"delivered-title\">\n\t\t<div class=\"container csx-split\">\n\t\t\t<div>\n\t\t\t\t<span class=\"kicker\">What we delivered</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"delivered-title\">A website as <span class=\"accent\">fresh as the bread</span></h2>\n\t\t\t</div>\n\t\t\t<ul class=\"csx-delivered\" role=\"list\">\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-palette\"/></svg>Brand-led web design</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-browser\"/></svg>Squarespace website build</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-layers\"/></svg>Photo menu for every item</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-pin\"/></svg>Where to find us: 20 locations</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-chat\"/></svg>French version of the site</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-phone\"/></svg>Mobile layout with call and map</li>\n\t\t\t</ul>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "Next case study",
+    "html": "<section class=\"section section--cream\" aria-labelledby=\"next-title\">\n\t\t<div class=\"container\">\n\t\t\t<a class=\"next-case\" href=\"/case-studies/cupello-modernizing-football-coaching-technology/\">\n\t\t\t\t<span class=\"next-case__title\" id=\"next-title\">Cupello: from static diagrams to animated drills</span>\n\t\t\t\t<span class=\"next-case__more\">Read the case study <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-arrow-right\"/></svg></span>\n\t\t\t</a>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/get-in-touch",
+   "attrs": {
+    "title": "Let’s build something <em>like this for you</em>",
+    "lead": "Tell us about your project. We’ll reply with ideas and a proposal.",
+    "people": [
+     "post:testimonial:David Clarke",
+     "post:testimonial:Andra-Simina Mocanu"
+    ],
+    "messageHint": "What would you like to build or improve? *",
+    "service": "case-study-la-belle-baguette"
+   }
+  }
+ ]
+}

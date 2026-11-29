@@ -1,0 +1,141 @@
+{
+ "title": "The Other Glasses: a luxury eyewear online store",
+ "card": "assets/images/case-studies/the-other-glasses/store-scroll-desktop-poster.jpg",
+ "h1": "The Other Glasses: an online store as rare as the frames",
+ "client": "The Other Glasses",
+ "slug": "the-other-glasses-luxury-eyewear-e-commerce-experience-intella-digital",
+ "excerpt": "How Intella Digital designed and built the online store for The Other Glasses, a limited-edition luxury eyewear brand designed in Italy: an editorial storefront, story pages for every frame and a 93-product shop.",
+ "seo": {
+  "title": "The Other Glasses: a luxury eyewear online store | Case study | Intella Digital",
+  "description": "How Intella Digital designed and built the online store for The Other Glasses, a limited-edition luxury eyewear brand designed in Italy: an editorial storefront, story pages for every frame and a 93-product shop."
+ },
+ "blocks": [
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "Case study hero: the live store on desktop and phone",
+    "html": "<section class=\"csx-hero csx-hero--mono\" aria-labelledby=\"page-title\">\n\t\t<div class=\"csx-hero__glow\" aria-hidden=\"true\"></div>\n\t\t<div class=\"container csx-hero__inner\">\n\t\t\t<div class=\"csx-hero__text\">\n\t\t\t\t<nav class=\"breadcrumb\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/\">Home</a></li><li><a href=\"/case-studies/\">Case studies</a></li><li aria-current=\"page\">The Other Glasses</li></ol></nav>\n\t\t\t\t<ul class=\"post-tags post-tags--light\" role=\"list\"><li>eCommerce</li><li>UI/UX design</li><li>Luxury eyewear</li></ul>\n\t\t\t\t<h1 class=\"csx-hero__title\" id=\"page-title\">The Other Glasses: an online store as <span class=\"accent accent--light\">rare as the frames</span></h1>\n\t\t\t\t<p class=\"csx-hero__lead\">We designed and built the store for an independent eyewear brand designed in Italy: an editorial storefront, a story page for every frame, and a shop that sells titanium pieces in editions of 100.</p>\n\t\t\t\t<dl class=\"csx-meta\">\n\t\t\t\t\t<div><dt>Client</dt><dd>The Other Glasses SRL</dd></div>\n\t\t\t\t\t<div><dt>Market</dt><dd>Customers across Europe</dd></div>\n\t\t\t\t\t<div><dt>Services</dt><dd>Brand-led UI/UX design, e-commerce development</dd></div>\n\t\t\t\t\t<div><dt>Platform</dt><dd>WordPress with a custom theme</dd></div>\n\t\t\t\t</dl>\n\t\t\t</div>\n\n\t\t\t<figure class=\"csx-hero__visual csx-devices\" data-csx-media>\n\t\t\t\t<div class=\"csx-browser csx-browser--hero\">\n\t\t\t\t\t<div class=\"csx-browser__bar\" aria-hidden=\"true\"><span class=\"csx-browser__dots\"><i></i><i></i><i></i></span><span class=\"csx-browser__url\">theotherglasses.com</span></div>\n\t\t\t\t\t<div class=\"csx-browser__screen\">\n\t\t\t\t\t\t<video class=\"csx-video\" data-csx-video autoplay muted loop playsinline preload=\"metadata\" poster=\"{{theme}}/assets/images/case-studies/the-other-glasses/store-scroll-desktop-poster.jpg\" width=\"1280\" height=\"800\" aria-label=\"Scrolling through The Other Glasses home page on a desktop screen\">\n\t\t\t\t\t\t\t<source src=\"{{theme}}/assets/images/case-studies/the-other-glasses/store-scroll-desktop.mp4\" type=\"video/mp4\">\n\t\t\t\t\t\t</video>\n\t\t\t\t\t\t<button class=\"csx-video__toggle\" type=\"button\" data-csx-video-toggle aria-pressed=\"false\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-play\"/></svg><span data-csx-video-label>Pause video</span></button>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"csx-phone csx-devices__phone\">\n\t\t\t\t\t<video class=\"csx-video\" data-csx-video autoplay muted loop playsinline preload=\"metadata\" poster=\"{{theme}}/assets/images/case-studies/the-other-glasses/store-scroll-mobile-poster.jpg\" width=\"780\" height=\"1688\" aria-label=\"The same home page scrolling on a phone\">\n\t\t\t\t\t\t<source src=\"{{theme}}/assets/images/case-studies/the-other-glasses/store-scroll-mobile.mp4\" type=\"video/mp4\">\n\t\t\t\t\t</video>\n\t\t\t\t</div>\n\t\t\t\t<p class=\"csx-chip csx-chip--rec csx-chip--plain\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><use href=\"#i-sparkle\"/></svg>Limited edition · 100 pieces</p>\n\t\t\t\t<p class=\"csx-chip csx-chip--live\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><use href=\"#i-check\"/></svg>Live at theotherglasses.com</p>\n\t\t\t\t<figcaption class=\"visually-hidden\">Screen recordings of the live store on desktop and on a phone.</figcaption>\n\t\t\t</figure>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": [
+     "@intella/case-study"
+    ]
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "The store at a glance",
+    "html": "<section class=\"csx-results\" aria-label=\"The store at a glance\">\n\t\t<div class=\"container\">\n\t\t\t<ul class=\"csx-results__list\" role=\"list\">\n\t\t\t\t<li class=\"csx-result\">\n\t\t\t\t\t<p class=\"csx-result__num\"><span data-csx-count=\"93\">93</span></p>\n\t\t\t\t\t<p class=\"csx-result__label\">products in the shop, across sunglasses and eyeglasses</p>\n\t\t\t\t</li>\n\t\t\t\t<li class=\"csx-result\">\n\t\t\t\t\t<p class=\"csx-result__num\"><span data-csx-count=\"10\">10</span></p>\n\t\t\t\t\t<p class=\"csx-result__label\">frame families, most in 7 to 10 colourways</p>\n\t\t\t\t</li>\n\t\t\t\t<li class=\"csx-result\">\n\t\t\t\t\t<p class=\"csx-result__num\">€<span data-csx-count=\"850\">850</span></p>\n\t\t\t\t\t<p class=\"csx-result__label\">for a limited Essence frame, made in an edition of 100</p>\n\t\t\t\t</li>\n\t\t\t</ul>\n\t\t\t<p class=\"csx-results__source\">From the live store, 25 November 2026.</p>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": [
+     "@intella/case-study"
+    ]
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "The client",
+    "html": "<section class=\"section section--white\" aria-labelledby=\"client-title\">\n\t\t<div class=\"container csx-split\">\n\t\t\t<div>\n\t\t\t\t<span class=\"kicker\">The client</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"client-title\">Eyewear <span class=\"accent\">made for the few</span></h2>\n\t\t\t</div>\n\t\t\t<div class=\"csx-prose\">\n\t\t\t\t<p>The Other Glasses is an independent luxury eyewear brand. Every frame is designed in Italy, assembled in the European Union and released in limited editions, with materials sourced from around the world.</p>\n\t\t\t\t<p>The flagship Enforce frame is handcrafted in titanium, with a telescopic temple system and custom nose pads, and is made in an edition of 100 pieces. The brand puts it simply: “Focused on craft, not on social attention.”</p>\n\t\t\t\t<p>Selling frames like these online is hard. Customers can’t touch them, so the website has to do the work a boutique would.</p>\n\t\t\t\t<ul class=\"csx-facts\" role=\"list\">\n\t\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-pin\"/></svg><span><b>Designed in</b>Italy, assembled in the European Union</span></li>\n\t\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-sparkle\"/></svg><span><b>Positioning</b>Limited-edition luxury, numbered pieces</span></li>\n\t\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-cart\"/></svg><span><b>Sells to</b>Customers and partner retailers across Europe</span></li>\n\t\t\t\t</ul>\n\t\t\t</div>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "The challenge",
+    "html": "<section class=\"section section--cream\" aria-labelledby=\"challenge-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head\">\n\t\t\t\t<span class=\"kicker\">The challenge</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"challenge-title\">Luxury online, <span class=\"accent\">without the friction</span></h2>\n\t\t\t\t<p class=\"section-lead\">The brand needed a store that felt like walking into a boutique, and still made buying easy.</p>\n\t\t\t</div>\n\t\t\t<ol class=\"csx-problems\" role=\"list\">\n\t\t\t\t<li class=\"csx-problem\">\n\t\t\t\t\t<span class=\"csx-problem__num\" aria-hidden=\"true\">01</span>\n\t\t\t\t\t<h3>Look like a fashion house</h3>\n\t\t\t\t\t<p>A standard shop template would make €850 titanium frames look like any other glasses online.</p>\n\t\t\t\t</li>\n\t\t\t\t<li class=\"csx-problem\">\n\t\t\t\t\t<span class=\"csx-problem__num\" aria-hidden=\"true\">02</span>\n\t\t\t\t\t<h3>Show the craft up close</h3>\n\t\t\t\t\t<p>Hinges, bridges and temple mechanics are the selling point. Photos alone weren’t enough; each frame needed its story.</p>\n\t\t\t\t</li>\n\t\t\t\t<li class=\"csx-problem\">\n\t\t\t\t\t<span class=\"csx-problem__num\" aria-hidden=\"true\">03</span>\n\t\t\t\t\t<h3>Earn trust across Europe</h3>\n\t\t\t\t\t<p>Buyers in other countries had to feel safe paying a premium to a young, independent brand.</p>\n\t\t\t\t</li>\n\t\t\t\t<li class=\"csx-problem\">\n\t\t\t\t\t<span class=\"csx-problem__num\" aria-hidden=\"true\">04</span>\n\t\t\t\t\t<h3>Work perfectly on a phone</h3>\n\t\t\t\t\t<p>Most discovery happens on mobile, so the luxury feel had to survive a small screen.</p>\n\t\t\t\t</li>\n\t\t\t</ol>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "What we built 1: an editorial storefront",
+    "html": "<section class=\"section section--white\" aria-labelledby=\"store-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head csx-head--center\">\n\t\t\t\t<span class=\"kicker\">What we built</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"store-title\">A storefront that reads like <span class=\"accent\">a fashion magazine</span></h2>\n\t\t\t\t<p class=\"section-lead\">Full-screen photography, serif headlines and plenty of space. The products lead; the interface stays out of the way.</p>\n\t\t\t</div>\n\n\t\t\t<div class=\"csx-gallery\">\n\t\t\t\t<figure class=\"csx-gallery__item csx-gallery__item--wide\">\n\t\t\t\t\t<img src=\"{{theme}}/assets/images/case-studies/the-other-glasses/home-hero.jpg\" width=\"1440\" height=\"900\" alt=\"The Other Glasses home page: a titanium frame engraved with the brand name, under the headline The Art of the Frame\" loading=\"lazy\">\n\t\t\t\t\t<figcaption>Home: a full-screen film of the frames under “Made for the Few”</figcaption>\n\t\t\t\t</figure>\n\t\t\t\t<figure class=\"csx-gallery__item\">\n\t\t\t\t\t<img src=\"{{theme}}/assets/images/case-studies/the-other-glasses/essence-banner.jpg\" width=\"1440\" height=\"900\" alt=\"A burgundy banner for the Essence Collection: Fine mechanics, sculpted into a new icon\" loading=\"lazy\">\n\t\t\t\t\t<figcaption>Collection launch banners</figcaption>\n\t\t\t\t</figure>\n\t\t\t\t<figure class=\"csx-gallery__item\">\n\t\t\t\t\t<img src=\"{{theme}}/assets/images/case-studies/the-other-glasses/collection-grid.jpg\" width=\"1440\" height=\"1190\" alt=\"The Timeless Designs grid: eight tall product cards including Enforce Gold, Enfold Flat, Envision Gold and Elate Havana\" loading=\"lazy\">\n\t\t\t\t\t<figcaption>Product cards with a line of copy for each frame</figcaption>\n\t\t\t\t</figure>\n\t\t\t</div>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "What we built 2: a page for every frame",
+    "html": "<section class=\"section section--cream\" aria-labelledby=\"product-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head\">\n\t\t\t\t<span class=\"kicker\">What we built</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"product-title\">A story page <span class=\"accent\">for every frame</span></h2>\n\t\t\t\t<p class=\"section-lead\">Each model gets its own page: a cinematic opening, the story of the design, every colourway and the full technical details.</p>\n\t\t\t</div>\n\n\t\t\t<div class=\"csx-story\">\n\t\t\t\t<figure class=\"csx-story__main\">\n\t\t\t\t\t<div class=\"csx-browser\">\n\t\t\t\t\t\t<div class=\"csx-browser__bar\" aria-hidden=\"true\"><span class=\"csx-browser__dots\"><i></i><i></i><i></i></span><span class=\"csx-browser__url\">theotherglasses.com/collection/enforce-gold</span></div>\n\t\t\t\t\t\t<div class=\"csx-browser__screen\"><img src=\"{{theme}}/assets/images/case-studies/the-other-glasses/product-hero.jpg\" width=\"1440\" height=\"900\" alt=\"The Enforce Gold page opens with a full-width photo of gold titanium sunglasses and the headline Enforce Gold\" loading=\"lazy\"></div>\n\t\t\t\t\t</div>\n\t\t\t\t</figure>\n\t\t\t\t<ol class=\"csx-story__steps\" role=\"list\">\n\t\t\t\t\t<li>\n\t\t\t\t\t\t<img src=\"{{theme}}/assets/images/case-studies/the-other-glasses/product-story.jpg\" width=\"1440\" height=\"900\" alt=\"The Essence Collection heading above a photo of Enforce and a paragraph describing its champagne-gold titanium\" loading=\"lazy\">\n\t\t\t\t\t\t<div><b>The design story</b><span>Editorial copy and photography explain the materials and the mechanics.</span></div>\n\t\t\t\t\t</li>\n\t\t\t\t\t<li>\n\t\t\t\t\t\t<img src=\"{{theme}}/assets/images/case-studies/the-other-glasses/product-variants.jpg\" width=\"1120\" height=\"420\" alt=\"Three variants: Enforce Matte, Enforce Silver and Enforce Gold, each labelled Limited Edition, 850,00 €\" loading=\"lazy\">\n\t\t\t\t\t\t<div><b>Every colourway</b><span>Variants side by side, each marked Limited Edition, with the price in euros.</span></div>\n\t\t\t\t\t</li>\n\t\t\t\t\t<li>\n\t\t\t\t\t\t<img src=\"{{theme}}/assets/images/case-studies/the-other-glasses/product-specs.jpg\" width=\"840\" height=\"620\" alt=\"Technical details table: size 57-22-140/145/150, frame front 159.1 mm, titanium, Essence collection, assembled in the European Union, limited edition of 100 pieces\" loading=\"lazy\">\n\t\t\t\t\t\t<div><b>The technical details</b><span>Size, materials, edition size and SKU, the way a jeweller would list them.</span></div>\n\t\t\t\t\t</li>\n\t\t\t\t</ol>\n\t\t\t</div>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "Built for phones",
+    "html": "<section class=\"section csx-dark\" aria-labelledby=\"mobile-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head csx-head--center\">\n\t\t\t\t<span class=\"kicker kicker--light\">Mobile</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"mobile-title\">Just as striking <span class=\"accent accent--light\">on a phone</span></h2>\n\t\t\t\t<p class=\"section-lead\">Every section was designed for small screens too: stacked banners, tall product cards and big, easy buttons.</p>\n\t\t\t</div>\n\t\t\t<ul class=\"csx-phones\" role=\"list\">\n\t\t\t\t<li class=\"csx-phone\"><img src=\"{{theme}}/assets/images/case-studies/the-other-glasses/mobile-home.jpg\" width=\"780\" height=\"1688\" alt=\"The home page on a phone: a vertical titanium frame with the headline The Art of the Frame\" loading=\"lazy\"></li>\n\t\t\t\t<li class=\"csx-phone csx-phone--lift\"><img src=\"{{theme}}/assets/images/case-studies/the-other-glasses/mobile-essence.jpg\" width=\"780\" height=\"1688\" alt=\"The Essence Collection banner and the Timeless Designs heading on a phone\" loading=\"lazy\"></li>\n\t\t\t\t<li class=\"csx-phone\"><img src=\"{{theme}}/assets/images/case-studies/the-other-glasses/mobile-cards.jpg\" width=\"780\" height=\"1688\" alt=\"Tall product cards for Enforce Gold and Enfold Flat on a phone\" loading=\"lazy\"></li>\n\t\t\t</ul>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "The shop, with charts from the live catalogue",
+    "html": "<section class=\"section section--white\" aria-labelledby=\"shop-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head\">\n\t\t\t\t<span class=\"kicker\">The shop</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"shop-title\">A catalogue that <span class=\"accent\">keeps growing</span></h2>\n\t\t\t\t<p class=\"section-lead\">Behind the storefront sits a full shop with filters, sorting, categories and sold-out states. Here’s what it holds today.</p>\n\t\t\t</div>\n\n\t\t\t<figure class=\"csx-annotated csx-annotated--shop\">\n\t\t\t\t<div class=\"csx-browser\">\n\t\t\t\t\t<div class=\"csx-browser__bar\" aria-hidden=\"true\"><span class=\"csx-browser__dots\"><i></i><i></i><i></i></span><span class=\"csx-browser__url\">theotherglasses.com/shop</span></div>\n\t\t\t\t\t<div class=\"csx-browser__screen\"><img src=\"{{theme}}/assets/images/case-studies/the-other-glasses/shop.jpg\" width=\"1440\" height=\"900\" alt=\"The shop page: Show Filters, Showing 1–12 of 93 results, Default sorting, and product photos of Contour Burgundy at 590 euros, Aviator Platinum Mirror marked sold out, and Contour Black at 585 euros\" loading=\"lazy\"></div>\n\t\t\t\t</div>\n\t\t\t</figure>\n\n\t\t\t<div class=\"csx-charts csx-charts--three\" data-csx-charts>\n\t\t\t\t<figure class=\"csx-chart\">\n\t\t\t\t\t<figcaption><b>Catalogue mix</b><span>93 products in the shop</span></figcaption>\n\t\t\t\t\t<div class=\"csx-rings\" role=\"img\" aria-label=\"55 sunglasses and 38 eyeglasses\">\n\t\t\t\t\t\t<svg viewBox=\"0 0 120 120\" aria-hidden=\"true\"><circle class=\"csx-rings__track\" cx=\"60\" cy=\"60\" r=\"50\"/><circle class=\"csx-donut__a\" cx=\"60\" cy=\"60\" r=\"50\" pathLength=\"100\" style=\"--pct: 59\"/><circle class=\"csx-donut__b\" cx=\"60\" cy=\"60\" r=\"50\" pathLength=\"100\" style=\"--pct: 41; --start: 59\"/></svg>\n\t\t\t\t\t\t<p><b>93</b><span>products</span></p>\n\t\t\t\t\t</div>\n\t\t\t\t\t<ul class=\"csx-legend\" role=\"list\"><li class=\"csx-legend__after\">Sunglasses: 55</li><li class=\"csx-legend__pink\">Eyeglasses: 38</li></ul>\n\t\t\t\t</figure>\n\n\t\t\t\t<figure class=\"csx-chart\">\n\t\t\t\t\t<figcaption><b>Colourways per frame</b><span>Products in each frame family</span></figcaption>\n\t\t\t\t\t<ul class=\"csx-blist\" role=\"list\" aria-label=\"Products per frame family\">\n\t\t\t\t\t\t<li><span>Aviator</span><i style=\"--to: 100%\"></i><b>10</b></li>\n\t\t\t\t\t\t<li><span>Curve</span><i style=\"--to: 100%\"></i><b>10</b></li>\n\t\t\t\t\t\t<li><span>Edge</span><i style=\"--to: 100%\"></i><b>10</b></li>\n\t\t\t\t\t\t<li><span>Polygon</span><i style=\"--to: 100%\"></i><b>10</b></li>\n\t\t\t\t\t\t<li><span>Classic</span><i style=\"--to: 100%\"></i><b>10</b></li>\n\t\t\t\t\t\t<li><span>Angular</span><i style=\"--to: 100%\"></i><b>10</b></li>\n\t\t\t\t\t\t<li><span>Contour</span><i style=\"--to: 90%\"></i><b>9</b></li>\n\t\t\t\t\t\t<li><span>Border</span><i style=\"--to: 90%\"></i><b>9</b></li>\n\t\t\t\t\t\t<li><span>Essential</span><i style=\"--to: 80%\"></i><b>8</b></li>\n\t\t\t\t\t\t<li><span>Dual</span><i style=\"--to: 70%\"></i><b>7</b></li>\n\t\t\t\t\t</ul>\n\t\t\t\t</figure>\n\n\t\t\t\t<figure class=\"csx-chart\">\n\t\t\t\t\t<figcaption><b>Already sold out</b><span>Products marked sold out in the shop</span></figcaption>\n\t\t\t\t\t<div class=\"csx-rings\" role=\"img\" aria-label=\"28 of 93 products, 30 percent, are sold out\">\n\t\t\t\t\t\t<svg viewBox=\"0 0 120 120\" aria-hidden=\"true\"><circle class=\"csx-rings__track\" cx=\"60\" cy=\"60\" r=\"50\"/><circle class=\"csx-donut__a\" cx=\"60\" cy=\"60\" r=\"50\" pathLength=\"100\" style=\"--pct: 30\"/></svg>\n\t\t\t\t\t\t<p><b>30%</b><span>28 of 93</span></p>\n\t\t\t\t\t</div>\n\t\t\t\t\t<p class=\"csx-chart__note\">Limited editions sell through, so the shop shows sold-out pieces clearly instead of hiding them.</p>\n\t\t\t\t</figure>\n\t\t\t</div>\n\t\t\t<p class=\"csx-results__source csx-results__source--dark\">Counted from theotherglasses.com/shop on 25 November 2026.</p>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": [
+     "@intella/case-study"
+    ]
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "How we worked",
+    "html": "<section class=\"section section--cream\" aria-labelledby=\"process-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head\">\n\t\t\t\t<span class=\"kicker\">How we worked</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"process-title\">From the founder’s vision <span class=\"accent\">to a live store</span></h2>\n\t\t\t</div>\n\t\t\t<ol class=\"csx-process\" role=\"list\">\n\t\t\t\t<li><span class=\"csx-process__icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-heart\"/></svg></span><h3>Understand the brand</h3><p>We started with the founder’s vision and the products themselves: what makes each frame special, and who buys them.</p></li>\n\t\t\t\t<li><span class=\"csx-process__icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-palette\"/></svg></span><h3>Design the experience</h3><p>An editorial look for the storefront and story pages, and a calm, simple path from frame to checkout.</p></li>\n\t\t\t\t<li><span class=\"csx-process__icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-code\"/></svg></span><h3>Build the store</h3><p>A custom WordPress theme with the shop, collection pages, variants, sold-out states and payments for European buyers.</p></li>\n\t\t\t\t<li><span class=\"csx-process__icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-phone\"/></svg></span><h3>Polish every screen</h3><p>Responsive layouts and performance work, so the store feels as refined on a phone as on a desktop.</p></li>\n\t\t\t</ol>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "Client testimonial",
+    "html": "<section class=\"section csx-dark csx-testimonial\" aria-labelledby=\"quote-title\">\n\t\t<div class=\"container csx-testimonial__inner\">\n\t\t\t<div class=\"csx-testimonial__photo\">\n\t\t\t\t<img src=\"{{theme}}/assets/images/case-studies/the-other-glasses/andra-simina-mocanu.jpg\" width=\"400\" height=\"400\" alt=\"Andra-Simina Mocanu, founder of The Other Glasses\" loading=\"lazy\">\n\t\t\t\t<span class=\"csx-testimonial__badge\" aria-hidden=\"true\">“</span>\n\t\t\t</div>\n\t\t\t<figure class=\"csx-testimonial__quote\">\n\t\t\t\t<h2 class=\"visually-hidden\" id=\"quote-title\">What The Other Glasses says</h2>\n\t\t\t\t<blockquote><p>“Intella Digital delivered a website that <span class=\"accent accent--light\">perfectly captured our brand</span> and vision. Their attention to detail, responsiveness, and ability to turn ideas into reality made the entire process smooth and enjoyable.”</p></blockquote>\n\t\t\t\t<figcaption><b>Andra-Simina Mocanu</b><span>CEO &amp; Founder, The Other Glasses</span></figcaption>\n\t\t\t</figure>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "What we delivered",
+    "html": "<section class=\"section section--white\" aria-labelledby=\"delivered-title\">\n\t\t<div class=\"container csx-split\">\n\t\t\t<div>\n\t\t\t\t<span class=\"kicker\">What we delivered</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"delivered-title\">A complete store, <span class=\"accent\">built around the brand</span></h2>\n\t\t\t</div>\n\t\t\t<ul class=\"csx-delivered\" role=\"list\">\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-palette\"/></svg>Brand-led UI/UX design</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-browser\"/></svg>Custom WordPress theme</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-layers\"/></svg>Collection and story pages</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-cart\"/></svg>Shop with filters and sold-out states</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-key\"/></svg>Secure checkout for European buyers</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-phone\"/></svg>Responsive design and performance</li>\n\t\t\t</ul>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "Next case study",
+    "html": "<section class=\"section section--cream\" aria-labelledby=\"next-title\">\n\t\t<div class=\"container\">\n\t\t\t<a class=\"next-case\" href=\"/case-studies/incupoint/\">\n\t\t\t\t<span class=\"next-case__title\" id=\"next-title\">Incupoint: one website for Tokyo and New York</span>\n\t\t\t\t<span class=\"next-case__more\">Read the case study <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-arrow-right\"/></svg></span>\n\t\t\t</a>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/get-in-touch",
+   "attrs": {
+    "title": "Let’s build something <em>like this for you</em>",
+    "lead": "Tell us about your project. We’ll reply with ideas and a proposal.",
+    "people": [
+     "post:testimonial:Andra-Simina Mocanu",
+     "post:testimonial:David Clarke"
+    ],
+    "messageHint": "What would you like to build or improve? *",
+    "service": "case-study-the-other-glasses-luxury-eyewear-e-commerce-experience-intella-digital"
+   }
+  }
+ ]
+}
