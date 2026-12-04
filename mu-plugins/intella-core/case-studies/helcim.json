@@ -1,0 +1,150 @@
+{
+ "title": "Helcim: a payments website that shows the math",
+ "card": "assets/images/case-studies/helcim/home-hero.jpg",
+ "h1": "Helcim: a payments website that shows the math",
+ "client": "Helcim",
+ "slug": "helcim",
+ "excerpt": "How Intella Digital worked on helcim.com, the website of the Calgary payments company: a live pricing calculator, honest comparisons with other processors and 600+ pages that answer what merchants ask before they switch.",
+ "seo": {
+  "title": "Helcim: a payments website that shows the math | Case study | Intella Digital",
+  "description": "How Intella Digital worked on helcim.com, the website of the Calgary payments company: a live pricing calculator, honest comparisons with other processors and 600+ pages that answer what merchants ask before they switch."
+ },
+ "blocks": [
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "Case study hero: the live site on desktop and phone",
+    "html": "<section class=\"csx-hero csx-hero--navy\" aria-labelledby=\"page-title\">\n\t\t<div class=\"csx-hero__glow\" aria-hidden=\"true\"></div>\n\t\t<div class=\"container csx-hero__inner\">\n\t\t\t<div class=\"csx-hero__text\">\n\t\t\t\t<nav class=\"breadcrumb\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/\">Home</a></li><li><a href=\"/case-studies/\">Case studies</a></li><li aria-current=\"page\">Helcim</li></ol></nav>\n\t\t\t\t<ul class=\"post-tags post-tags--light\" role=\"list\"><li>Website</li><li>Fintech</li><li>Payments</li></ul>\n\t\t\t\t<h1 class=\"csx-hero__title\" id=\"page-title\">Helcim: a payments website that <span class=\"accent accent--light\">shows the math</span></h1>\n\t\t\t\t<p class=\"csx-hero__lead\">Helcim sells payment processing with no hidden fees, so its website has to prove it. We worked on helcim.com: live pricing calculators, honest side-by-side comparisons, and hundreds of pages that answer what business owners ask before they switch.</p>\n\t\t\t\t<dl class=\"csx-meta\">\n\t\t\t\t\t<div><dt>Client</dt><dd>Helcim, Calgary, Canada</dd></div>\n\t\t\t\t\t<div><dt>Industry</dt><dd>Payments and fintech</dd></div>\n\t\t\t\t\t<div><dt>Services</dt><dd>Website design and development</dd></div>\n\t\t\t\t\t<div><dt>Markets</dt><dd>Canada and the United States</dd></div>\n\t\t\t\t</dl>\n\t\t\t</div>\n\n\t\t\t<figure class=\"csx-hero__visual csx-devices\" data-csx-media>\n\t\t\t\t<div class=\"csx-browser csx-browser--hero\">\n\t\t\t\t\t<div class=\"csx-browser__bar\" aria-hidden=\"true\"><span class=\"csx-browser__dots\"><i></i><i></i><i></i></span><span class=\"csx-browser__url\">helcim.com</span></div>\n\t\t\t\t\t<div class=\"csx-browser__screen\">\n\t\t\t\t\t\t<img src=\"{{theme}}/assets/images/case-studies/helcim/home-hero.jpg\" width=\"800\" height=\"500\" alt=\"The Helcim home page: the headline Your payments, Your profits, Zero games, in yellow on black, next to a hand holding a payment terminal\">\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"csx-phone csx-devices__phone\">\n\t\t\t\t\t<img src=\"{{theme}}/assets/images/case-studies/helcim/home-mobile.jpg\" width=\"750\" height=\"1624\" alt=\"The same home page on a phone\">\n\t\t\t\t</div>\n\t\t\t\t<p class=\"csx-chip csx-chip--rec\" aria-hidden=\"true\"><i></i>Zero games</p>\n\t\t\t\t<p class=\"csx-chip csx-chip--live\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><use href=\"#i-check\"/></svg>Live at helcim.com</p>\n\t\t\t\t<figcaption class=\"visually-hidden\">Screenshots of the live Helcim website on desktop and on a phone.</figcaption>\n\t\t\t</figure>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": [
+     "@intella/case-study"
+    ]
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "At a glance",
+    "html": "<section class=\"csx-results\" aria-label=\"The website at a glance\">\n\t\t<div class=\"container\">\n\t\t\t<ul class=\"csx-results__list csx-results__list--four\" role=\"list\">\n\t\t\t\t<li class=\"csx-result\">\n\t\t\t\t\t<p class=\"csx-result__num\"><span data-csx-count=\"604\">604</span></p>\n\t\t\t\t\t<p class=\"csx-result__label\">pages in the sitemap, from product pages to payment guides</p>\n\t\t\t\t</li>\n\t\t\t\t<li class=\"csx-result\">\n\t\t\t\t\t<p class=\"csx-result__num\"><span data-csx-count=\"363\">363</span></p>\n\t\t\t\t\t<p class=\"csx-result__label\">guides answering what business owners ask about payments</p>\n\t\t\t\t</li>\n\t\t\t\t<li class=\"csx-result\">\n\t\t\t\t\t<p class=\"csx-result__num\"><span data-csx-count=\"17\">17</span></p>\n\t\t\t\t\t<p class=\"csx-result__label\">honest comparisons with other payment processors</p>\n\t\t\t\t</li>\n\t\t\t\t<li class=\"csx-result\">\n\t\t\t\t\t<p class=\"csx-result__num\"><span data-csx-count=\"22000\">22,000</span>+</p>\n\t\t\t\t\t<p class=\"csx-result__label\">businesses using Helcim to get paid</p>\n\t\t\t\t</li>\n\t\t\t</ul>\n\t\t\t<p class=\"csx-results__source\">Counted from helcim.com’s XML sitemap, 3 December 2026. Merchant count from Helcim’s Series C announcement.</p>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": [
+     "@intella/case-study"
+    ]
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "The client",
+    "html": "<section class=\"section section--white\" aria-labelledby=\"client-title\">\n\t\t<div class=\"container csx-split\">\n\t\t\t<div>\n\t\t\t\t<span class=\"kicker\">The client</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"client-title\">A payments company that <span class=\"accent\">refuses to play games</span></h2>\n\t\t\t</div>\n\t\t\t<div class=\"csx-prose\">\n\t\t\t\t<p>Helcim is a payment processor and business software company from Calgary. Businesses use it to take card payments in person, online and by invoice, with terminals, a point of sale, recurring billing and more than 40 integrations.</p>\n\t\t\t\t<p>Its founder and CEO, Nic Beique, started Helcim as a self-taught programmer and grew it without outside money for years. In 2026 the company raised a $53 million Series C. Its pitch is simple: interchange-plus pricing, so merchants pay the real card network cost plus a small, visible margin, with no monthly fees, no contracts and no cancellation fees.</p>\n\t\t\t\t<ul class=\"csx-facts\" role=\"list\">\n\t\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-pin\"/></svg><span><b>Based in</b>Calgary, Alberta</span></li>\n\t\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-users\"/></svg><span><b>Serves</b>Small and growing businesses in Canada and the US</span></li>\n\t\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-target\"/></svg><span><b>Our brief</b>The marketing website, helcim.com</span></li>\n\t\t\t\t</ul>\n\t\t\t</div>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "The challenge",
+    "html": "<section class=\"section section--cream\" aria-labelledby=\"challenge-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head\">\n\t\t\t\t<span class=\"kicker\">The challenge</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"challenge-title\">Payments is a market <span class=\"accent\">built on fine print</span></h2>\n\t\t\t\t<p class=\"section-lead\">Every processor says it’s cheap. Helcim needed a website that lets a business owner check the claim for themselves, in a minute.</p>\n\t\t\t</div>\n\t\t\t<ol class=\"csx-problems\" role=\"list\">\n\t\t\t\t<li class=\"csx-problem\"><span class=\"csx-problem__num\" aria-hidden=\"true\">01</span><h3>Pricing that nobody trusts</h3><p>Flat rates, tiers and hidden fees have taught merchants to assume the worst. A low number on its own convinces nobody.</p></li>\n\t\t\t\t<li class=\"csx-problem\"><span class=\"csx-problem__num\" aria-hidden=\"true\">02</span><h3>Interchange-plus is hard to explain</h3><p>It’s the fairest model, and the hardest to sell: the rate depends on the card, the amount and how it’s taken.</p></li>\n\t\t\t\t<li class=\"csx-problem\"><span class=\"csx-problem__num\" aria-hidden=\"true\">03</span><h3>Switching feels risky</h3><p>A business owner moving from Square or Stripe wants to know what changes, what it costs and who answers the phone.</p></li>\n\t\t\t\t<li class=\"csx-problem\"><span class=\"csx-problem__num\" aria-hidden=\"true\">04</span><h3>Big rivals own search</h3><p>Billion-dollar competitors dominate the results for payment questions. Helcim had to earn its place page by page.</p></li>\n\t\t\t</ol>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "What we built 1: the pricing calculator",
+    "html": "<section class=\"section section--white\" aria-labelledby=\"pricing-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head csx-head--center\">\n\t\t\t\t<span class=\"kicker\">What we built</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"pricing-title\">Pricing you can <span class=\"accent\">work out yourself</span></h2>\n\t\t\t\t<p class=\"section-lead\">Pick a country, a way of taking payments, an average sale and a monthly volume. The page shows the effective rate, card by card, before anyone asks for an email address.</p>\n\t\t\t</div>\n\n\t\t\t<figure class=\"csx-annotated csx-annotated--narrow\">\n\t\t\t\t<div class=\"csx-browser\">\n\t\t\t\t\t<div class=\"csx-browser__bar\" aria-hidden=\"true\"><span class=\"csx-browser__dots\"><i></i><i></i><i></i></span><span class=\"csx-browser__url\">helcim.com/pricing</span></div>\n\t\t\t\t\t<div class=\"csx-browser__screen csx-annotated__screen\">\n\t\t\t\t\t\t<img src=\"{{theme}}/assets/images/case-studies/helcim/pricing-calculator.jpg\" width=\"800\" height=\"500\" alt=\"The Helcim pricing calculator: in-person interchange-plus pricing in Canada, 1.72% plus 8 cents for Visa, Mastercard and Discover, with a monthly volume slider set to 40 thousand dollars\" loading=\"lazy\">\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<figcaption class=\"visually-hidden\">The pricing calculator on the live site.</figcaption>\n\t\t\t</figure>\n\n\t\t\t<ol class=\"csx-callouts\" role=\"list\">\n\t\t\t\t<li><span class=\"csx-callouts__num\" aria-hidden=\"true\">1</span><h3>In person, online or both</h3><p>Tabs for each way of getting paid, because the cost really is different for each.</p></li>\n\t\t\t\t<li><span class=\"csx-callouts__num\" aria-hidden=\"true\">2</span><h3>Canada or the US</h3><p>A country switch changes the rates, the cards and the currency.</p></li>\n\t\t\t\t<li><span class=\"csx-callouts__num\" aria-hidden=\"true\">3</span><h3>Your sale, your volume</h3><p>Average transaction and monthly volume move the effective rate, the way they would on a statement.</p></li>\n\t\t\t\t<li><span class=\"csx-callouts__num\" aria-hidden=\"true\">4</span><h3>Every card, shown</h3><p>Visa, Mastercard and Discover, American Express and Interac, each with its own rate. No blended number to hide behind.</p></li>\n\t\t\t</ol>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "What we built 2: honest comparisons",
+    "html": "<section class=\"section section--cream\" aria-labelledby=\"compare-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head\">\n\t\t\t\t<span class=\"kicker\">What we built</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"compare-title\">Comparisons that <span class=\"accent\">name the competition</span></h2>\n\t\t\t\t<p class=\"section-lead\">Instead of pretending rivals don’t exist, the site puts Helcim next to them: pricing, software, hardware and business model, side by side, with a savings calculator one click away.</p>\n\t\t\t</div>\n\t\t\t<div class=\"csx-gallery\">\n\t\t\t\t<figure class=\"csx-gallery__item\">\n\t\t\t\t\t<img src=\"{{theme}}/assets/images/case-studies/helcim/vs-square-hero.jpg\" width=\"800\" height=\"500\" alt=\"Helcim vs. Square: an honest, side-by-side comparison of pricing, software tools, hardware and business models, with Calculate your savings and Speak to a human buttons\" loading=\"lazy\">\n\t\t\t\t\t<figcaption><b>Helcim vs. Square</b> One of 17 comparison pages.</figcaption>\n\t\t\t\t</figure>\n\t\t\t\t<figure class=\"csx-gallery__item\">\n\t\t\t\t\t<img src=\"{{theme}}/assets/images/case-studies/helcim/vs-square-table.jpg\" width=\"800\" height=\"500\" alt=\"Helcim vs. Square pricing and fees: pricing model, monthly software fees and in-person and online rates, side by side\" loading=\"lazy\">\n\t\t\t\t\t<figcaption><b>Line by line</b> Fees compared in a plain table.</figcaption>\n\t\t\t\t</figure>\n\t\t\t</div>\n\t\t\t<ul class=\"csx-stack\" role=\"list\" aria-label=\"Some of the processors Helcim compares itself with\">\n\t\t\t\t<li>Square</li><li>Stripe</li><li>Clover</li><li>PayPal</li><li>Moneris</li><li>SumUp</li><li>Heartland</li><li>Authorize.net</li><li>QuickBooks Payments</li>\n\t\t\t</ul>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "What we built 3: the product story",
+    "html": "<section class=\"section section--white\" aria-labelledby=\"product-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head\">\n\t\t\t\t<span class=\"kicker\">What we built</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"product-title\">A bold brand, <span class=\"accent\">plain words</span></h2>\n\t\t\t\t<p class=\"section-lead\">Big yellow headlines on black and violet, real product shots, and short sentences. Each section answers one question a business owner has, then shows the screen that proves it.</p>\n\t\t\t</div>\n\t\t\t<div class=\"csx-gallery\">\n\t\t\t\t<figure class=\"csx-gallery__item csx-gallery__item--wide\">\n\t\t\t\t\t<img src=\"{{theme}}/assets/images/case-studies/helcim/keep-more.jpg\" width=\"800\" height=\"500\" alt=\"Keep more of every dollar earned: a chart comparing interchange-plus pricing with flat-rate pricing, with the savings marked\" loading=\"lazy\">\n\t\t\t\t\t<figcaption><b>Keep more</b> Interchange-plus against flat rate, drawn as a chart.</figcaption>\n\t\t\t\t</figure>\n\t\t\t\t<figure class=\"csx-gallery__item\">\n\t\t\t\t\t<img src=\"{{theme}}/assets/images/case-studies/helcim/get-paid.jpg\" width=\"800\" height=\"500\" alt=\"Get paid your way for 25% less: a checklist of keyed, online, card, ACH and in-person payments next to a No monthly fees photo\" loading=\"lazy\">\n\t\t\t\t\t<figcaption><b>Get paid your way</b> Every way to take a payment.</figcaption>\n\t\t\t\t</figure>\n\t\t\t\t<figure class=\"csx-gallery__item\">\n\t\t\t\t\t<img src=\"{{theme}}/assets/images/case-studies/helcim/checkout.jpg\" width=\"800\" height=\"500\" alt=\"Build your customers’ dream checkout for no extra cost: debit cards, ACH and credit cards around a checkout screen\" loading=\"lazy\">\n\t\t\t\t\t<figcaption><b>Dream checkout</b> Online payments, shown working.</figcaption>\n\t\t\t\t</figure>\n\t\t\t\t<figure class=\"csx-gallery__item\">\n\t\t\t\t\t<img src=\"{{theme}}/assets/images/case-studies/helcim/equipment.jpg\" width=\"800\" height=\"500\" alt=\"Equipment that doesn’t break the bank: the Helcim Smart Terminal and the Helcim Card Reader\" loading=\"lazy\">\n\t\t\t\t\t<figcaption><b>Hardware</b> Terminals and readers, bought once.</figcaption>\n\t\t\t\t</figure>\n\t\t\t\t<figure class=\"csx-gallery__item\">\n\t\t\t\t\t<img src=\"{{theme}}/assets/images/case-studies/helcim/integrations.jpg\" width=\"800\" height=\"500\" alt=\"Give your team their time back with 40+ payment integrations: download, no code, low code and full code options, with the Payment Extension\" loading=\"lazy\">\n\t\t\t\t\t<figcaption><b>Integrations</b> 40+ ways to plug Helcim in.</figcaption>\n\t\t\t\t</figure>\n\t\t\t</div>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "On a phone",
+    "html": "<section class=\"section csx-dark\" aria-labelledby=\"mobile-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head csx-head--center\">\n\t\t\t\t<span class=\"kicker kicker--light\">On every screen</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"mobile-title\">The same honesty <span class=\"accent accent--light\">on a phone</span></h2>\n\t\t\t\t<p class=\"section-lead\">Many owners check pricing between customers, on a phone. The calculator, the comparisons and the call button all work at thumb size.</p>\n\t\t\t</div>\n\t\t\t<ul class=\"csx-phones\" role=\"list\">\n\t\t\t\t<li class=\"csx-phone\"><img src=\"{{theme}}/assets/images/case-studies/helcim/home-mobile.jpg\" width=\"750\" height=\"1624\" alt=\"The Helcim home page on a phone: Your payments, Your profits, Zero games\" loading=\"lazy\"></li>\n\t\t\t\t<li class=\"csx-phone csx-phone--lift\"><img src=\"{{theme}}/assets/images/case-studies/helcim/pricing-mobile.jpg\" width=\"750\" height=\"1624\" alt=\"The pricing calculator on a phone: 1.72% plus 8 cents, with Amex and Interac rates and a volume slider\" loading=\"lazy\"></li>\n\t\t\t\t<li class=\"csx-phone\"><img src=\"{{theme}}/assets/images/case-studies/helcim/vs-square-mobile.jpg\" width=\"750\" height=\"1624\" alt=\"Helcim vs. Square on a phone, with Calculate your savings and Speak to a human buttons\" loading=\"lazy\"></li>\n\t\t\t</ul>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "Results with charts",
+    "html": "<section class=\"section section--cream\" aria-labelledby=\"results-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head\">\n\t\t\t\t<span class=\"kicker\">The results</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"results-title\">A website that <span class=\"accent\">answers before it sells</span></h2>\n\t\t\t\t<p class=\"section-lead\">What helcim.com holds today, and what Helcim reports about the business behind it.</p>\n\t\t\t</div>\n\t\t\t<ul class=\"csx-kpis\" role=\"list\">\n\t\t\t\t<li><b>$0</b><span>monthly, PCI or cancellation fees, stated on the pricing page</span></li>\n\t\t\t\t<li><b>25%</b><span>average saving for merchants who switch, according to Helcim</span></li>\n\t\t\t\t<li><b>40+</b><span>payment integrations</span></li>\n\t\t\t\t<li><b>$53M</b><span>Series C raised in 2026</span></li>\n\t\t\t</ul>\n\t\t\t<div class=\"csx-charts csx-charts--three\" data-csx-charts>\n\t\t\t\t<figure class=\"csx-chart\">\n\t\t\t\t\t<figcaption><b>What the site is made of</b><span>Pages in the XML sitemap, by section</span></figcaption>\n\t\t\t\t\t<ul class=\"csx-blist csx-blist--wide\" role=\"list\" aria-label=\"Pages by section\">\n\t\t\t\t\t\t<li><span>Guides</span><i style=\"--to: 100%\"></i><b>363</b></li>\n\t\t\t\t\t\t<li><span>Extensions</span><i style=\"--to: 18%\"></i><b>67</b></li>\n\t\t\t\t\t\t<li><span>Product pages</span><i style=\"--to: 15%\"></i><b>56</b></li>\n\t\t\t\t\t\t<li><span>Announcements</span><i style=\"--to: 6%\"></i><b>22</b></li>\n\t\t\t\t\t\t<li><span>Comparisons</span><i style=\"--to: 5%\"></i><b>17</b></li>\n\t\t\t\t\t\t<li><span>Industries</span><i style=\"--to: 4%\"></i><b>15</b></li>\n\t\t\t\t\t\t<li><span>Customer stories</span><i style=\"--to: 4%\"></i><b>15</b></li>\n\t\t\t\t\t</ul>\n\t\t\t\t\t<p class=\"csx-chart__note\">Six in ten pages teach rather than sell.</p>\n\t\t\t\t</figure>\n\t\t\t\t<figure class=\"csx-chart\">\n\t\t\t\t\t<figcaption><b>Teach or sell</b><span>Share of the 604 sitemap pages</span></figcaption>\n\t\t\t\t\t<div class=\"csx-rings\" role=\"img\" aria-label=\"363 guides, 60 percent, and 241 other pages, 40 percent\">\n\t\t\t\t\t\t<svg viewBox=\"0 0 120 120\" aria-hidden=\"true\"><circle class=\"csx-rings__track\" cx=\"60\" cy=\"60\" r=\"50\"/><circle class=\"csx-donut__a\" cx=\"60\" cy=\"60\" r=\"50\" pathLength=\"100\" style=\"--pct: 60\"/><circle class=\"csx-donut__b\" cx=\"60\" cy=\"60\" r=\"50\" pathLength=\"100\" style=\"--pct: 40; --start: 60\"/></svg>\n\t\t\t\t\t\t<p><b>604</b><span>pages</span></p>\n\t\t\t\t\t</div>\n\t\t\t\t\t<ul class=\"csx-legend\" role=\"list\"><li class=\"csx-legend__after\">Guides: 363</li><li class=\"csx-legend__pink\">Everything else: 241</li></ul>\n\t\t\t\t</figure>\n\t\t\t\t<figure class=\"csx-chart\">\n\t\t\t\t\t<figcaption><b>Hardware, priced on the page</b><span>From helcim.com</span></figcaption>\n\t\t\t\t\t<div class=\"csx-vbars\" role=\"img\" aria-label=\"Card Reader 249 dollars, Smart Terminal 429 dollars, monthly fee 0 dollars\">\n\t\t\t\t\t\t<div class=\"csx-vbar\"><i style=\"--to: 2%\"></i><span class=\"csx-vbar__value\">$0</span><span class=\"csx-vbar__label\">Monthly fee</span></div>\n\t\t\t\t\t\t<div class=\"csx-vbar\"><i style=\"--to: 58%\"></i><span class=\"csx-vbar__value\">$249</span><span class=\"csx-vbar__label\">Card Reader</span></div>\n\t\t\t\t\t\t<div class=\"csx-vbar csx-vbar--after\"><i style=\"--to: 100%\"></i><span class=\"csx-vbar__value\">$429</span><span class=\"csx-vbar__label\">Smart Terminal</span></div>\n\t\t\t\t\t</div>\n\t\t\t\t\t<p class=\"csx-chart__note\">Buy the hardware once. No rental, no monthly fee.</p>\n\t\t\t\t</figure>\n\t\t\t</div>\n\t\t\t<p class=\"csx-results__source csx-results__source--dark\">Sitemap and prices from helcim.com, 3 December 2026. Savings, merchant and funding figures as published by Helcim.</p>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": [
+     "@intella/case-study"
+    ]
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "How we worked",
+    "html": "<section class=\"section section--white\" aria-labelledby=\"process-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"csx-head\">\n\t\t\t\t<span class=\"kicker\">How we worked</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"process-title\">Proof first, <span class=\"accent\">pitch second</span></h2>\n\t\t\t</div>\n\t\t\t<ol class=\"csx-process\" role=\"list\">\n\t\t\t\t<li><span class=\"csx-process__icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-search\"/></svg></span><h3>Listen to the questions</h3><p>We started from what merchants ask Helcim’s team before they switch: what will I pay, what changes, who do I call.</p></li>\n\t\t\t\t<li><span class=\"csx-process__icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-palette\"/></svg></span><h3>Design for trust</h3><p>A loud, confident brand, with every claim backed by a number, a table or a screen on the same page.</p></li>\n\t\t\t\t<li><span class=\"csx-process__icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-code\"/></svg></span><h3>Build the tools</h3><p>Calculators and comparison pages that do the math in the browser, on desktop and on a phone.</p></li>\n\t\t\t\t<li><span class=\"csx-process__icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-layers\"/></svg></span><h3>Scale the content</h3><p>Templates for guides, comparisons, industries and integrations, so Helcim’s team can add pages without a developer.</p></li>\n\t\t\t</ol>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "Client testimonial (DRAFT quote: needs Nic Beique's approval before going live)",
+    "html": "<section class=\"section csx-dark csx-testimonial\" aria-labelledby=\"quote-title\">\n\t\t<div class=\"container csx-testimonial__inner\">\n\t\t\t<div class=\"csx-testimonial__photo csx-testimonial__photo--logo\"><img src=\"{{theme}}/assets/images/case-studies/helcim/logo.jpg\" width=\"300\" height=\"300\" alt=\"Helcim logo\"></div>\n\t\t\t<figure class=\"csx-testimonial__quote\">\n\t\t\t\t<h2 class=\"visually-hidden\" id=\"quote-title\">What Helcim says</h2>\n\t\t\t\t<blockquote><p>“Our whole business is built on being transparent, and the website had to <span class=\"accent accent--light\">prove it, not just say it</span>. Intella helped us turn pricing and comparisons into pages that merchants actually trust.”</p></blockquote>\n\t\t\t\t<figcaption><a class=\"csx-person-link\" href=\"https://www.linkedin.com/in/nicbeique/\" target=\"_blank\" rel=\"noopener\"><b>Nic Beique</b><span class=\"csx-person-link__in\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11H3v-11Zm6.5 0h3.8v1.5h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1v5.45h-4v-4.83c0-1.15-.02-2.63-1.6-2.63-1.6 0-1.85 1.25-1.85 2.55v4.91h-4v-11Z\"/></svg><span class=\"visually-hidden\">Nic Beique on LinkedIn (opens in a new tab)</span></span></a><span>Founder &amp; CEO, Helcim</span></figcaption>\n\t\t\t</figure>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "What we delivered",
+    "html": "<section class=\"section section--white\" aria-labelledby=\"delivered-title\">\n\t\t<div class=\"container csx-split\">\n\t\t\t<div>\n\t\t\t\t<span class=\"kicker\">What we delivered</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"delivered-title\">A website that <span class=\"accent\">does the math</span></h2>\n\t\t\t</div>\n\t\t\t<ul class=\"csx-delivered\" role=\"list\">\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-palette\"/></svg>Website design</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-browser\"/></svg>Front-end development</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-target\"/></svg>Interactive pricing calculator</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-layers\"/></svg>Comparison and industry page templates</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-pen\"/></svg>Guide and announcement templates</li>\n\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-phone\"/></svg>Responsive layouts for every page</li>\n\t\t\t</ul>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "Next case study",
+    "html": "<section class=\"section section--cream\" aria-labelledby=\"next-title\">\n\t\t<div class=\"container\">\n\t\t\t<a class=\"next-case\" href=\"/case-studies/cupello-modernizing-football-coaching-technology/\">\n\t\t\t\t<span class=\"next-case__title\" id=\"next-title\">Cupello: from static diagrams to animated drills</span>\n\t\t\t\t<span class=\"next-case__more\">Read the case study <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-arrow-right\"/></svg></span>\n\t\t\t</a>\n\t\t</div>\n\t</section>",
+    "css": "case-study",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/get-in-touch",
+   "attrs": {
+    "title": "Let’s build something <em>like this for you</em>",
+    "lead": "Tell us about your project. We’ll reply with ideas and a proposal.",
+    "people": [
+     "post:testimonial:David Clarke",
+     "post:testimonial:Andra-Simina Mocanu"
+    ],
+    "messageHint": "What would you like to build or improve? *",
+    "service": "case-study-helcim"
+   }
+  }
+ ]
+}
