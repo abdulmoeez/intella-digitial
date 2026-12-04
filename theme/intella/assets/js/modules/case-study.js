@@ -18,7 +18,7 @@
 		const duration = 1400;
 		const tick = (now) => {
 			const t = Math.min((now - start) / duration, 1);
-			el.textContent = String(Math.round(target * (1 - Math.pow(1 - t, 3))));
+			el.textContent = Math.round(target * (1 - Math.pow(1 - t, 3))).toLocaleString('en-US');
 			if (t < 1) {
 				requestAnimationFrame(tick);
 			}

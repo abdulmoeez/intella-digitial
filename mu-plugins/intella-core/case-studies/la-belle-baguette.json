@@ -119,7 +119,7 @@
    "name": "intella/custom-section",
    "attrs": {
     "label": "Next case study",
-    "html": "<section class=\"section section--cream\" aria-labelledby=\"next-title\">\n\t\t<div class=\"container\">\n\t\t\t<a class=\"next-case\" href=\"/case-studies/cupello-modernizing-football-coaching-technology/\">\n\t\t\t\t<span class=\"next-case__title\" id=\"next-title\">Cupello: from static diagrams to animated drills</span>\n\t\t\t\t<span class=\"next-case__more\">Read the case study <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-arrow-right\"/></svg></span>\n\t\t\t</a>\n\t\t</div>\n\t</section>",
+    "html": "<section class=\"section section--cream\" aria-labelledby=\"next-title\">\n\t\t<div class=\"container\">\n\t\t\t<a class=\"next-case\" href=\"/case-studies/easycoach/\">\n\t\t\t\t<span class=\"next-case__title\" id=\"next-title\">EasyCoach: the platform national federations run on</span>\n\t\t\t\t<span class=\"next-case__more\">Read the case study <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-arrow-right\"/></svg></span>\n\t\t\t</a>\n\t\t</div>\n\t</section>",
     "css": "case-study",
     "modules": []
    }

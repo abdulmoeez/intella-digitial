@@ -2045,6 +2045,22 @@
 	background: linear-gradient(160deg, #0f3b45 0%, #0a2228 100%);
 }
 
+/* Story steps with text only (no thumbnail) */
+.csx-story__steps--text {
+	margin-block-start: var(--space-lg);
+
+	& li {
+		grid-template-columns: 1fr;
+		padding: var(--space-md) var(--space-lg);
+	}
+}
+
+/* A smaller framed screen, centred */
+.csx-annotated--narrow {
+	max-inline-size: 48rem;
+	margin-inline: auto;
+}
+
 /* ---- Shared prototype rules used by the case studies (from Code/frontend/assets/css) ---- */
 .csx-hero .breadcrumb { margin-block-end: var(--space-lg); font-size: var(--text-sm); contain: inline-size; }
 .csx-hero .breadcrumb ol { display: flex; flex-wrap: nowrap; align-items: baseline; min-width: 0; margin: 0; padding: 0; list-style: none; white-space: nowrap; }

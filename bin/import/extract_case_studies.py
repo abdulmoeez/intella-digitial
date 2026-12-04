@@ -29,6 +29,7 @@ CASES = {
     'case-study-compliancequest.html': 'compliancequest',
     'case-study-orca-towing.html': 'orca-towing',
     'case-study-la-belle-baguette.html': 'la-belle-baguette',
+    'case-study-easycoach.html': 'easycoach',
 }
 # The client named in each case study's quote, if it has one (a Testimonial post with this title).
 QUOTES = {
