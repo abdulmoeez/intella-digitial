@@ -9,6 +9,7 @@ export function initAutoplayVideos() {
 	const observer = new IntersectionObserver( ( entries ) => {
 		entries.forEach( ( { target, isIntersecting } ) => {
 			if ( isIntersecting ) {
+				if ( ! target.hasAttribute( 'data-autoplay' ) ) return; // paused by the visitor
 				if ( target.preload === 'none' ) target.preload = 'auto';
 				target.play().catch( () => {} );
 			} else {

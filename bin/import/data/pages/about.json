@@ -2,188 +2,86 @@
  "title": "About us",
  "path": "/about/",
  "seo": {
-  "title": "About Intella Digital | Marketing and development, one team",
-  "description": "Intella Digital is a digital agency for growing businesses. Our marketing and development teams work to one plan: SEO, AI search, paid ads, websites and apps."
+  "title": "About Intella Digital | One team for marketing, websites and apps",
+  "description": "Meet Intella Digital: a full-service digital agency with offices in Canada and India. One team for SEO, AI search, paid ads, websites and apps."
  },
  "blocks": [
   {
-   "name": "intella/page-hero",
+   "name": "intella/custom-section",
    "attrs": {
-    "layout": "split",
-    "title": "We simplify marketing, development and <em>everything in between</em>",
-    "lead": "Intella Digital is a digital agency for growing businesses. We bring marketing and development together under one roof, so the people who bring in your visitors and the people who build your website work to the same plan.",
-    "buttons": [
-     {
-      "text": "Talk to an expert",
-      "url": "/contact/",
-      "style": "primary"
-     },
-     {
-      "text": "See our work",
-      "url": "/portfolio/",
-      "style": "outline"
-     }
-    ],
-    "chipsLabel": "",
-    "chips": [],
-    "cards": [
-     {
-      "icon": "search",
-      "title": "SEO & content",
-      "url": "/services/digital-marketing/seo/",
-      "text": "Rankings and articles that bring in steady enquiries.",
-      "dark": true
-     },
-     {
-      "icon": "sparkle",
-      "title": "AI search (GEO)",
-      "url": "/services/digital-marketing/geo/",
-      "text": "Get named in ChatGPT, Gemini and AI Overviews.",
-      "dark": false
-     },
-     {
-      "icon": "megaphone",
-      "title": "Paid ads",
-      "url": "/services/#ads",
-      "text": "Google, Meta and LinkedIn campaigns tied to real leads.",
-      "dark": false
-     },
-     {
-      "icon": "code",
-      "title": "Websites & apps",
-      "url": "/services/website-development/",
-      "text": "Fast WordPress sites, Laravel web apps and mobile apps.",
-      "dark": true
-     }
+    "label": "Marketing and websites that grow businesses",
+    "html": "<section class=\"ab-hero\" aria-labelledby=\"about-title\">\n\t\t<div class=\"ab-hero__bg\" aria-hidden=\"true\">\n\t\t\t<video id=\"ab-hero-video\" data-autoplay muted loop playsinline preload=\"auto\" poster=\"{{media:assets/video/about/office-poster.webp}}\">\n\t\t\t\t<source src=\"{{media:assets/video/about/office-1920.mp4}}\" type=\"video/mp4\" media=\"(min-width: 1280px)\">\n\t\t\t\t<source src=\"{{media:assets/video/about/office-1280.mp4}}\" type=\"video/mp4\">\n\t\t\t</video>\n\t\t</div>\n\n\t\t<div class=\"container ab-hero__inner\">\n\t\t\t<div class=\"ab-hero__text\">\n\t\t\t\t<nav class=\"breadcrumb\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/\">Home</a></li><li aria-current=\"page\">About us</li></ol></nav>\n\t\t\t\t<p class=\"ab-hero__eyebrow\">About Intella Digital</p>\n\t\t\t\t<h1 class=\"ab-hero__title\" id=\"about-title\">Marketing and websites that <span class=\"accent accent--light\">grow businesses</span></h1>\n\t\t\t\t<p class=\"ab-hero__lead\">Intella Digital is a full-service digital agency. We rank businesses on Google and in AI answers, run ads that bring in qualified leads, and design and build the websites and apps that turn those visitors into customers. One team owns the whole result, from the first click to the enquiry.</p>\n\t\t\t\t<div class=\"ab-hero__actions\">\n\t\t\t\t\t<a class=\"button button--light button--lg\" href=\"#work\">See our work <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-arrow-right\"/></svg></a>\n\t\t\t\t\t<a class=\"button button--ghost button--lg\" href=\"#team\">Meet the team</a>\n\t\t\t\t</div>\n\t\t\t</div>\n\n\t\t\t<a class=\"ab-hero__reel\" href=\"/case-studies/\">\n\t\t\t\t<span class=\"ab-hero__shots\" aria-hidden=\"true\">\n\t\t\t\t\t<img src=\"{{media:assets/images/case-studies/orca-towing/home-hero.jpg}}\" width=\"1440\" height=\"900\" alt=\"\">\n\t\t\t\t\t<img src=\"{{media:assets/images/case-studies/the-other-glasses/home-hero.jpg}}\" width=\"1440\" height=\"900\" alt=\"\">\n\t\t\t\t\t<img src=\"{{media:assets/images/case-studies/helcim/home-hero.jpg}}\" width=\"800\" height=\"500\" alt=\"\">\n\t\t\t\t</span>\n\t\t\t\t<span class=\"ab-hero__reel-label\"><span>Recent work<small>Real projects, shown in full</small></span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-arrow-right\"/></svg></span>\n\t\t\t</a>\n\t\t</div>\n\n\t\t<button class=\"ab-hero__pause\" type=\"button\" aria-pressed=\"false\" aria-label=\"Pause background video\" onclick=\"var v=document.getElementById('ab-hero-video'),p=this.getAttribute('aria-pressed')!=='true';p?(v.pause(),v.removeAttribute('data-autoplay')):(v.setAttribute('data-autoplay',''),v.play());this.setAttribute('aria-pressed',p);this.setAttribute('aria-label',p?'Play background video':'Pause background video')\"><svg class=\"ab-hero__paused\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M7 5h3.5v14H7zM13.5 5H17v14h-3.5z\"/></svg><svg class=\"ab-hero__play\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M8 5.5v13l10.5-6.5z\"/></svg></button>\n\t</section>",
+    "css": "about",
+    "modules": [
+     "@intella/autoplay-videos"
     ]
    }
   },
   {
-   "name": "intella/story",
+   "name": "intella/custom-section",
    "attrs": {
-    "background": "white",
-    "anchor": "",
-    "title": "Why we bring marketing and development <em>together</em>",
-    "body": "Most growing businesses end up working with several suppliers: an SEO agency, someone for ads, a developer for the website. Each one does its part, but nobody owns the result. Ads send visitors to slow pages. Content never gets published because the site is hard to update. Reports go out every month, yet nobody can say which work brought in customers.\n\nWe started Intella Digital to fix that. Our marketing and development teams plan together, share the same goals and measure the same thing: the enquiries your business gets. When marketing needs a new landing page or a faster site, the people building it are in the same conversation.\n\nIt keeps things simple for you. One team to talk to, one plan to follow, and honest advice about what will actually move the needle.",
-    "mission": "To help growing businesses get found, earn trust and turn visitors into customers, with marketing and technology that <em>work as one.</em>"
-   }
-  },
-  {
-   "name": "intella/tilt-cards",
-   "attrs": {
-    "background": "cream",
-    "anchor": "",
-    "title": "Experience has shaped how we <em>think and build</em>",
-    "lead": "Every business is different, but the problems behind slow growth are often the same. These ideas guide every project we take on.",
-    "numbered": false,
-    "columns": "",
-    "items": [
-     {
-      "icon": "trend",
-      "time": "",
-      "title": "Strategy needs execution",
-      "text": "Great ideas only create value when they turn into practical, measurable actions."
-     },
-     {
-      "icon": "layers",
-      "time": "",
-      "title": "Marketing needs strong foundations",
-      "text": "Campaigns perform better when the website, user experience and technical SEO work together."
-     },
-     {
-      "icon": "code",
-      "time": "",
-      "title": "Technology should solve problems",
-      "text": "Every platform, framework and tool we choose has to earn its place with a business result."
-     },
-     {
-      "icon": "chart",
-      "time": "",
-      "title": "Growth begins with measurement",
-      "text": "Better decisions come from clean data, clear reporting and steady improvement."
-     }
+    "label": "Intella Digital in numbers",
+    "html": "<section class=\"ab-glance\" aria-label=\"Intella Digital in numbers\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"ab-glance__panel\">\n\t\t\t\t<ul class=\"ab-glance__list\" role=\"list\">\n\t\t\t\t\t<li><p class=\"ab-stat__value\"><span data-count=\"100\">100</span>+</p><p class=\"ab-stat__label\">Happy clients worldwide</p><p class=\"ab-stat__note\">Businesses that trust us with their growth</p></li>\n\t\t\t\t\t<li><p class=\"ab-stat__value\"><span data-count=\"150\">150</span>+</p><p class=\"ab-stat__label\">Projects delivered</p><p class=\"ab-stat__note\">Websites, apps, campaigns and audits</p></li>\n\t\t\t\t\t<li><p class=\"ab-stat__value\"><span data-count=\"10\">10</span>+</p><p class=\"ab-stat__label\">Countries served</p><p class=\"ab-stat__note\">From the Gulf to Europe, the US and Australia</p></li>\n\t\t\t\t\t<li><p class=\"ab-stat__value\"><span data-count=\"4.9\">4.9</span>/5</p><p class=\"ab-stat__label\">Average client rating</p><p class=\"ab-stat__note\">From reviews after every project</p></li>\n\t\t\t\t</ul>\n\t\t\t</div>\n\t\t</div>\n\t</section>",
+    "css": "about",
+    "modules": [
+     "@intella/count-up"
     ]
    }
   },
   {
-   "name": "intella/home-why",
+   "name": "intella/custom-section",
    "attrs": {
-    "background": "cream",
-    "anchor": "",
-    "title": "An agency that works like <em>your own team</em>",
-    "lead": "Senior people, honest advice and work that is measured by the enquiries it brings in. No lock-in, no jargon, no surprises on the invoice.",
-    "buttonText": "Talk to an expert",
-    "buttonUrl": "/contact/",
-    "photos": [],
-    "cards": [
-     {
-      "icon": "user",
-      "title": "One team, both skills",
-      "text": "Marketing and development under one roof, so nothing gets lost between agencies.",
-      "dark": true
-     },
-     {
-      "icon": "users",
-      "title": "Senior people on your account",
-      "text": "You talk to the people who plan and do the work, not a chain of account managers.",
-      "dark": false
-     },
-     {
-      "icon": "chart",
-      "title": "Reporting you can read",
-      "text": "Clear monthly reports that tie the work to enquiries, not vanity metrics.",
-      "dark": false
-     },
-     {
-      "icon": "key",
-      "title": "You own everything",
-      "text": "Your website, ad accounts, data and content always stay in your name.",
-      "dark": true
-     }
+    "label": "Why we bring marketing and development together",
+    "html": "<section class=\"section section--white ab-story\" aria-labelledby=\"story-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"ab-story__grid\">\n\t\t\t\t<div class=\"ab-story__head\">\n\t\t\t\t\t<p class=\"ab-story__kicker\">Our story</p>\n\t\t\t\t\t<h2 class=\"section-title\" id=\"story-title\">Why we bring marketing and development <span class=\"accent\">together</span></h2>\n\t\t\t\t\t<blockquote class=\"ab-story__mission\">\n\t\t\t\t\t\t<p>Our mission is to help growing businesses get found, earn trust and turn visitors into customers.</p>\n\t\t\t\t\t</blockquote>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"ab-story__body\">\n\t\t\t\t\t<p class=\"ab-story__lead\">Most growing businesses end up working with several suppliers: an SEO agency, someone for ads, a developer for the website. Each one does its part, but nobody owns the result. Ads send visitors to slow pages. Content never gets published because the site is hard to update. Reports go out every month, yet nobody can say which work brought in customers.</p>\n\t\t\t\t\t<p>We started Intella Digital to fix that. Our marketing and development teams plan together, share the same goals and measure the same thing: the enquiries your business gets. When marketing needs a new landing page or a faster site, the people building it are in the same conversation.</p>\n\t\t\t\t\t<p>As our clients grew, so did we. A second office in India means more hands on every project and work that keeps moving after Winnipeg signs off for the day. You still get one team to talk to, one plan to follow, and honest advice about what will actually move the needle.</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\n\t\t\t<div class=\"ab-compare\">\n\t\t\t\t<div class=\"ab-compare__col ab-compare__col--old\">\n\t\t\t\t\t<p class=\"ab-compare__title\">The usual way</p>\n\t\t\t\t\t<ul class=\"ab-compare__split\" role=\"list\"><li>SEO agency</li><li>Ads agency</li><li>Web developer</li></ul>\n\t\t\t\t\t<p class=\"ab-compare__note\">Three plans, three reports, and nobody owns the result.</p>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"ab-compare__col ab-compare__col--new\">\n\t\t\t\t\t<p class=\"ab-compare__title\">With Intella Digital</p>\n\t\t\t\t\t<p class=\"ab-compare__one\"><span>SEO</span><span>Ads</span><span>Website</span><span>Apps</span></p>\n\t\t\t\t\t<p class=\"ab-compare__note\">One team, one plan, and one number to watch: the enquiries you get.</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t</div>\n\t</section>",
+    "css": "about",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "How every project runs",
+    "html": "<section class=\"section ab-steps\" aria-labelledby=\"steps-title\" data-pin-steps>\n\t\t<div class=\"container ab-steps__grid\">\n\t\t\t<div class=\"ab-steps__aside\">\n\t\t\t\t<p class=\"ab-steps__kicker\">How we work</p>\n\t\t\t\t<h2 class=\"section-title\" id=\"steps-title\">How every project <span class=\"accent accent--light\">runs</span></h2>\n\t\t\t\t<p class=\"ab-steps__lead\">A new website, an SEO programme or a paid ads launch: the work follows the same four steps, so you always know what’s happening and what comes next.</p>\n\n\t\t\t\t<div class=\"ab-steps__stage\" aria-hidden=\"true\">\n\t\t\t\t\t<svg class=\"ab-steps__ring\" viewBox=\"0 0 120 120\"><defs><linearGradient id=\"ab-steps-grad\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#c58bff\"/><stop offset=\"1\" stop-color=\"#f28ac6\"/></linearGradient></defs><circle cx=\"60\" cy=\"60\" r=\"54\" pathLength=\"100\"/><circle class=\"ab-steps__ring-fill\" cx=\"60\" cy=\"60\" r=\"54\" pathLength=\"100\" stroke=\"url(#ab-steps-grad)\"/></svg>\n\t\t\t\t\t<p class=\"ab-steps__big\"><span data-pin-num>01</span><span data-pin-num>02</span><span data-pin-num>03</span><span data-pin-num>04</span></p>\n\t\t\t\t\t<p class=\"ab-steps__now\"><span data-pin-label>Audit</span><span data-pin-label>Plan</span><span data-pin-label>Build and launch</span><span data-pin-label>Measure and improve</span></p>\n\t\t\t\t</div>\n\t\t\t</div>\n\n\t\t\t<div class=\"ab-steps__track\">\n\t\t\t\t<ol class=\"ab-steps__list\" role=\"list\">\n\t\t\t\t\t<li class=\"ab-steps__item\" data-pin-item>\n\t\t\t\t\t\t<p class=\"ab-steps__num\" aria-hidden=\"true\">01</p>\n\t\t\t\t\t\t<h3 class=\"ab-steps__title\">Audit</h3>\n\t\t\t\t\t\t<p class=\"ab-steps__text\">We start with what you already have: your website, rankings, ads, tracking and competitors.</p>\n\t\t\t\t\t\t<ul class=\"ab-steps__tags\" role=\"list\"><li>Website</li><li>Rankings</li><li>Ads</li><li>Tracking</li><li>Competitors</li></ul>\n\t\t\t\t\t\t<p class=\"ab-steps__get\"><span>You get</span>A clear list of what’s holding growth back, in priority order.</p>\n\t\t\t\t\t</li>\n\t\t\t\t\t<li class=\"ab-steps__item\" data-pin-item>\n\t\t\t\t\t\t<p class=\"ab-steps__num\" aria-hidden=\"true\">02</p>\n\t\t\t\t\t\t<h3 class=\"ab-steps__title\">Plan</h3>\n\t\t\t\t\t\t<p class=\"ab-steps__text\">We agree on goals together and turn the audit into one plan across marketing and development.</p>\n\t\t\t\t\t\t<ul class=\"ab-steps__tags\" role=\"list\"><li>Goals</li><li>Priorities</li><li>Roadmap</li><li>Budget</li></ul>\n\t\t\t\t\t\t<p class=\"ab-steps__get\"><span>You get</span>One roadmap with timings, costs and the numbers we’ll be judged on.</p>\n\t\t\t\t\t</li>\n\t\t\t\t\t<li class=\"ab-steps__item\" data-pin-item>\n\t\t\t\t\t\t<p class=\"ab-steps__num\" aria-hidden=\"true\">03</p>\n\t\t\t\t\t\t<h3 class=\"ab-steps__title\">Build and launch</h3>\n\t\t\t\t\t\t<p class=\"ab-steps__text\">Designers, developers and marketers deliver the work side by side, from site fixes and landing pages to campaigns.</p>\n\t\t\t\t\t\t<ul class=\"ab-steps__tags\" role=\"list\"><li>Design</li><li>Development</li><li>Content</li><li>Campaigns</li></ul>\n\t\t\t\t\t\t<p class=\"ab-steps__get\"><span>You get</span>Work shipped in short cycles, with a weekly update.</p>\n\t\t\t\t\t</li>\n\t\t\t\t\t<li class=\"ab-steps__item\" data-pin-item>\n\t\t\t\t\t\t<p class=\"ab-steps__num\" aria-hidden=\"true\">04</p>\n\t\t\t\t\t\t<h3 class=\"ab-steps__title\">Measure and improve</h3>\n\t\t\t\t\t\t<p class=\"ab-steps__text\">We track enquiries and sales, test what works and put more behind the things that do.</p>\n\t\t\t\t\t\t<ul class=\"ab-steps__tags\" role=\"list\"><li>Enquiries</li><li>Sales</li><li>Tests</li><li>Next steps</li></ul>\n\t\t\t\t\t\t<p class=\"ab-steps__get\"><span>You get</span>A monthly report tied to enquiries, and a clear next step.</p>\n\t\t\t\t\t</li>\n\t\t\t\t</ol>\n\t\t\t</div>\n\t\t</div>\n\t</section>",
+    "css": "about",
+    "modules": [
+     "@intella/scroll-steps"
     ]
    }
   },
   {
-   "name": "intella/industry-tags",
+   "name": "intella/custom-section",
    "attrs": {
-    "background": "white",
-    "anchor": "",
-    "title": "Small, ambitious teams across <em>many industries</em>",
-    "lead": "Most of our clients are growing businesses that want expert help without hiring a whole department.",
-    "items": [
-     {
-      "name": "Clinics & healthcare",
-      "filled": true
-     },
-     {
-      "name": "Professional services",
-      "filled": false
-     },
-     {
-      "name": "E-commerce & retail",
-      "filled": true
-     },
-     {
-      "name": "Real estate",
-      "filled": false
-     },
-     {
-      "name": "SaaS & startups",
-      "filled": true
-     },
-     {
-      "name": "Education & training",
-      "filled": false
-     },
-     {
-      "name": "Hospitality & travel",
-      "filled": true
-     },
-     {
-      "name": "Local services",
-      "filled": false
-     }
-    ]
+    "label": "The people behind the work",
+    "html": "<section class=\"section section--cream ab-culture\" aria-labelledby=\"culture-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"section-head section-head--center\">\n\t\t\t\t<h2 class=\"section-title\" id=\"culture-title\">The people behind <span class=\"accent\">the work</span></h2>\n\t\t\t\t<p class=\"section-lead\">Marketers, designers and developers who like solving problems together, and who celebrate when a client’s numbers go up.</p>\n\t\t\t</div>\n\n\t\t\t<figure class=\"ab-culture__media\">\n\t\t\t\t<img src=\"{{media:assets/images/about/cover.webp}}\"  sizes=\"(min-width: 80rem) 78rem, 100vw\" width=\"2400\" height=\"1350\" alt=\"Intella Digital team members smiling together at an event, wearing Intella T-shirts\" loading=\"lazy\">\n\t\t\t</figure>\n\n\t\t\t<ul class=\"ab-culture__points\" role=\"list\">\n\t\t\t\t<li><h3>One team, one plan</h3><p>Strategy, design, development and marketing sit in the same conversation, so nothing gets lost between suppliers.</p></li>\n\t\t\t\t<li><h3>Curious by default</h3><p>Search, ads and AI change every month. We test, measure and keep learning so your marketing doesn’t fall behind.</p></li>\n\t\t\t\t<li><h3>Your wins are our wins</h3><p>We judge our work by the enquiries and sales your business gets, not by hours logged or reports sent.</p></li>\n\t\t\t</ul>\n\t\t</div>\n\t</section>",
+    "css": "about",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "The founders who answer your emails",
+    "html": "<section class=\"section section--white ab-leaders\" id=\"team\" aria-labelledby=\"leaders-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"section-head section-head--center\">\n\t\t\t\t<span class=\"kicker\">Meet the team</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"leaders-title\">The founders who <span class=\"accent\">answer your emails</span></h2>\n\t\t\t\t<p class=\"section-lead\">No layers of account managers. The people who run Intella are the people you talk to.</p>\n\t\t\t</div>\n\t\t\t<ul class=\"ab-leaders__list\" role=\"list\">\n\t\t\t\t<li class=\"ab-leader\">\n\t\t\t\t\t<div class=\"ab-leader__photo\"><img src=\"{{media:assets/images/about/team/abdul-moeez.jpg}}\" width=\"400\" height=\"400\" alt=\"Abdul Moeez, CEO of Intella Digital\" loading=\"lazy\"></div>\n\t\t\t\t\t<div class=\"ab-leader__body\">\n\t\t\t\t\t\t<p class=\"ab-leader__role\">Chief Executive Officer</p>\n\t\t\t\t\t\t<h3 class=\"ab-leader__name\">Abdul Moeez</h3>\n\t\t\t\t\t\t<p class=\"ab-leader__bio\">Abdul leads Intella’s strategy and delivery across both offices. He works with clients from the first call to launch day and makes sure marketing and development pull in the same direction, on every project.</p>\n\t\t\t\t\t\t<ul class=\"ab-leader__tags\" role=\"list\"><li>Strategy</li><li>Delivery</li><li>Web and app development</li></ul>\n\t\t\t\t\t\t<a class=\"ab-leader__in\" href=\"https://www.linkedin.com/in/abdul-moeez/\" target=\"_blank\" rel=\"noopener\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11H3v-11Zm6.5 0h3.8v1.5h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1v5.45h-4v-4.83c0-1.15-.02-2.63-1.6-2.63-1.6 0-1.85 1.25-1.85 2.55v4.91h-4v-11Z\"/></svg>Connect on LinkedIn<span class=\"visually-hidden\"> with Abdul Moeez (opens in a new tab)</span></a>\n\t\t\t\t\t</div>\n\t\t\t\t</li>\n\t\t\t\t<li class=\"ab-leader\">\n\t\t\t\t\t<div class=\"ab-leader__photo\"><img src=\"{{media:assets/images/about/team/amit-banerjee.jpg}}\" width=\"389\" height=\"389\" alt=\"Amit Banerjee, co-founder of Intella Digital\" loading=\"lazy\"></div>\n\t\t\t\t\t<div class=\"ab-leader__body\">\n\t\t\t\t\t\t<p class=\"ab-leader__role\">Co-founder</p>\n\t\t\t\t\t\t<h3 class=\"ab-leader__name\">Amit Banerjee</h3>\n\t\t\t\t\t\t<p class=\"ab-leader__bio\">Amit set up Intella Digital after more than a decade in digital marketing. He shapes how we approach SEO, AI search and paid campaigns, and keeps every plan tied to the one number that matters: enquiries.</p>\n\t\t\t\t\t\t<ul class=\"ab-leader__tags\" role=\"list\"><li>SEO and AI search</li><li>Performance marketing</li><li>Growth strategy</li></ul>\n\t\t\t\t\t\t<a class=\"ab-leader__in\" href=\"https://www.linkedin.com/in/amit890/\" target=\"_blank\" rel=\"noopener\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11H3v-11Zm6.5 0h3.8v1.5h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1v5.45h-4v-4.83c0-1.15-.02-2.63-1.6-2.63-1.6 0-1.85 1.25-1.85 2.55v4.91h-4v-11Z\"/></svg>Connect on LinkedIn<span class=\"visually-hidden\"> with Amit Banerjee (opens in a new tab)</span></a>\n\t\t\t\t\t</div>\n\t\t\t\t</li>\n\t\t\t</ul>\n\t\t</div>\n\t</section>",
+    "css": "about",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "Specialists in every part of growth",
+    "html": "<section class=\"section section--cream ab-team\" aria-labelledby=\"team-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"section-head section-head--split\">\n\t\t\t\t<div>\n\t\t\t\t\t<h2 class=\"section-title\" id=\"team-title\">Specialists in every <span class=\"accent\">part of growth</span></h2>\n\t\t\t\t\t<p class=\"section-lead\">SEO, ads, content, design, development and QA, sitting in the same team and the same meetings.</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t<ul class=\"ab-team__grid\" role=\"list\">\n\t\t\t\t<li class=\"ab-member\"><div class=\"ab-member__photo\"><img src=\"{{media:assets/images/about/team/liam-tremblay-portrait.jpg}}\" width=\"640\" height=\"640\" alt=\"Liam Tremblay\" loading=\"lazy\"></div><h3 class=\"ab-member__name\">Liam Tremblay</h3><p class=\"ab-member__role\">Head of SEO &amp; AI Search</p></li>\n\t\t\t\t<li class=\"ab-member\"><div class=\"ab-member__photo\"><img src=\"{{media:assets/images/about/team/olivia-macdonald-portrait.jpg}}\" width=\"640\" height=\"640\" alt=\"Olivia MacDonald\" loading=\"lazy\"></div><h3 class=\"ab-member__name\">Olivia MacDonald</h3><p class=\"ab-member__role\">Performance Marketing Lead</p></li>\n\t\t\t\t<li class=\"ab-member\"><div class=\"ab-member__photo\"><img src=\"{{media:assets/images/about/team/noah-gagnon-portrait.jpg}}\" width=\"640\" height=\"640\" alt=\"Noah Gagnon\" loading=\"lazy\"></div><h3 class=\"ab-member__name\">Noah Gagnon</h3><p class=\"ab-member__role\">Lead Laravel Developer</p></li>\n\t\t\t\t<li class=\"ab-member\"><div class=\"ab-member__photo\"><img src=\"{{media:assets/images/about/team/chloe-bouchard-portrait.jpg}}\" width=\"640\" height=\"640\" alt=\"Chloé Bouchard\" loading=\"lazy\"></div><h3 class=\"ab-member__name\">Chloé Bouchard</h3><p class=\"ab-member__role\">UI/UX Designer</p></li>\n\t\t\t\t<li class=\"ab-member\"><div class=\"ab-member__photo\"><img src=\"{{media:assets/images/about/team/ethan-campbell-portrait.jpg}}\" width=\"640\" height=\"640\" alt=\"Ethan Campbell\" loading=\"lazy\"></div><h3 class=\"ab-member__name\">Ethan Campbell</h3><p class=\"ab-member__role\">WordPress Developer</p></li>\n\t\t\t\t<li class=\"ab-member\"><div class=\"ab-member__photo\"><img src=\"{{media:assets/images/about/team/maya-lavoie-portrait.jpg}}\" width=\"640\" height=\"640\" alt=\"Maya Lavoie\" loading=\"lazy\"></div><h3 class=\"ab-member__name\">Maya Lavoie</h3><p class=\"ab-member__role\">Content Strategist</p></li>\n\t\t\t\t<li class=\"ab-member\"><div class=\"ab-member__photo\"><img src=\"{{media:assets/images/about/team/owen-fraser-portrait.jpg}}\" width=\"640\" height=\"640\" alt=\"Owen Fraser\" loading=\"lazy\"></div><h3 class=\"ab-member__name\">Owen Fraser</h3><p class=\"ab-member__role\">Project Manager</p></li>\n\t\t\t\t<li class=\"ab-member\"><div class=\"ab-member__photo\"><img src=\"{{media:assets/images/about/team/ava-cote-portrait.jpg}}\" width=\"640\" height=\"640\" alt=\"Ava Côté\" loading=\"lazy\"></div><h3 class=\"ab-member__name\">Ava Côté</h3><p class=\"ab-member__role\">QA &amp; Analytics Specialist</p></li>\n\t\t\t</ul>\n\t\t\t<div class=\"ab-join\">\n\t\t\t\t<div><h3 class=\"ab-join__title\">Want to work with us?</h3><p>We’re always happy to hear from good marketers, designers and developers, in Winnipeg or in India.</p></div>\n\t\t\t\t<a class=\"button button--primary\" href=\"mailto:contact@intelladigital.com?subject=Working%20at%20Intella%20Digital\">Get in touch <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-arrow-right\"/></svg></a>\n\t\t\t</div>\n\t\t</div>\n\t</section>",
+    "css": "about",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "Built for businesses from Winnipeg to Riyadh",
+    "html": "<section class=\"section section--white ab-work\" id=\"work\" aria-labelledby=\"work-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"section-head section-head--split\">\n\t\t\t\t<div>\n\t\t\t\t\t<h2 class=\"section-title\" id=\"work-title\">Built for businesses from Winnipeg <span class=\"accent\">to Riyadh</span></h2>\n\t\t\t\t\t<p class=\"section-lead\">A few of the websites, apps and platforms our team has designed and built.</p>\n\t\t\t\t</div>\n\t\t\t\t<a class=\"button button--outline\" href=\"/case-studies/\">All case studies</a>\n\t\t\t</div>\n\t\t\t<ul class=\"ab-work__grid\" role=\"list\">\n\t\t\t\t<li class=\"ab-shot ab-shot--big\"><a href=\"/case-studies/cupello-modernizing-football-coaching-technology/\"><img src=\"{{media:assets/images/case-studies/cupello/tactics-board.png}}\" width=\"1000\" height=\"751\" alt=\"\" loading=\"lazy\"><span class=\"ab-shot__label\"><b>Cupello</b>Football coaching app · United Kingdom</span></a></li>\n\t\t\t\t<li class=\"ab-shot\"><a href=\"/case-studies/helcim/\"><img src=\"{{media:assets/images/case-studies/helcim/home-hero.jpg}}\" width=\"800\" height=\"500\" alt=\"\" loading=\"lazy\"><span class=\"ab-shot__label\"><b>Helcim</b>Payments website · Calgary</span></a></li>\n\t\t\t\t<li class=\"ab-shot\"><a href=\"/case-studies/orca-towing/\"><img src=\"{{media:assets/images/case-studies/orca-towing/home-hero.jpg}}\" width=\"1440\" height=\"900\" alt=\"\" loading=\"lazy\"><span class=\"ab-shot__label\"><b>Orca Towing</b>Towing website · Winnipeg</span></a></li>\n\t\t\t\t<li class=\"ab-shot\"><a href=\"/case-studies/easycoach/\"><img src=\"{{media:assets/images/case-studies/easycoach/drill-web.jpg}}\" width=\"1440\" height=\"1380\" alt=\"\" loading=\"lazy\"><span class=\"ab-shot__label\"><b>EasyCoach</b>Football platform · Israel</span></a></li>\n\t\t\t\t<li class=\"ab-shot\"><a href=\"/case-studies/the-other-glasses-luxury-eyewear-e-commerce-experience-intella-digital/\"><img src=\"{{media:assets/images/case-studies/the-other-glasses/home-hero.jpg}}\" width=\"1440\" height=\"900\" alt=\"\" loading=\"lazy\"><span class=\"ab-shot__label\"><b>The Other Glasses</b>Luxury eyewear store</span></a></li>\n\t\t\t\t<li class=\"ab-shot ab-shot--wide\"><a href=\"/case-studies/bizticle/\"><img src=\"{{media:assets/images/case-studies/bizticle/homepage.jpg}}\" width=\"1440\" height=\"5561\" alt=\"\" loading=\"lazy\"><span class=\"ab-shot__label\"><b>Bizticle</b>Business directory · Saudi Arabia</span></a></li>\n\t\t\t\t<li class=\"ab-shot\"><a href=\"/case-studies/la-belle-baguette/\"><img src=\"{{media:assets/images/case-studies/la-belle-baguette/home-hero.jpg}}\" width=\"1440\" height=\"900\" alt=\"\" loading=\"lazy\"><span class=\"ab-shot__label\"><b>La Belle Baguette</b>Bakery website · Winnipeg</span></a></li>\n\t\t\t\t<li class=\"ab-shot\"><a href=\"/case-studies/incupoint/\"><img src=\"{{media:assets/images/case-studies/incupoint/home-hero.jpg}}\" width=\"1440\" height=\"900\" alt=\"\" loading=\"lazy\"><span class=\"ab-shot__label\"><b>Incupoint</b>Bilingual website · Tokyo and New York</span></a></li>\n\t\t\t</ul>\n\t\t</div>\n\t</section>",
+    "css": "about",
+    "modules": []
    }
   },
   {
@@ -215,6 +113,35 @@
       "url": "/case-studies/the-other-glasses-luxury-eyewear-e-commerce-experience-intella-digital/"
      }
     ]
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "Small, ambitious teams across many industries",
+    "html": "<section class=\"ab-ind\" aria-labelledby=\"industries-title\" data-rail>\n\t\t<div class=\"ab-ind__pin\">\n\t\t\t<div class=\"container ab-ind__top\">\n\t\t\t\t<div>\n\t\t\t\t\t<p class=\"ab-ind__kicker\">Industries we serve</p>\n\t\t\t\t\t<h2 class=\"section-title\" id=\"industries-title\">Small, ambitious teams across <span class=\"accent\">many industries</span></h2>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"ab-ind__nav\">\n\t\t\t\t\t<p class=\"ab-ind__count\" aria-hidden=\"true\"><b data-rail-current>01</b> / 08</p>\n\t\t\t\t\t<span class=\"ab-ind__bar\" aria-hidden=\"true\"><i data-rail-bar></i></span>\n\t\t\t\t\t<button class=\"ab-ind__btn\" type=\"button\" data-rail-prev aria-label=\"Previous industry\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-arrow-left\"/></svg></button>\n\t\t\t\t\t<button class=\"ab-ind__btn\" type=\"button\" data-rail-next aria-label=\"Next industry\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-arrow-right\"/></svg></button>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t<div class=\"ab-ind__viewport\" data-rail-viewport>\n\t\t\t\t<ol class=\"ab-ind__track\" role=\"list\" data-rail-track>\n\t\t\t\t\t<li class=\"ab-ind__panel\" data-rail-panel>\n\t\t\t\t\t\t<div class=\"ab-ind__media\">\n\t\t\t\t\t\t\t<img class=\"ab-ind__main\" src=\"{{media:assets/images/industries/about/health-1.webp}}\" width=\"1400\" height=\"788\" alt=\"A doctor talking with a patient across a desk\" loading=\"lazy\">\n\t\t\t\t\t\t\t<img class=\"ab-ind__float ab-ind__float--a\" src=\"{{media:assets/images/industries/about/health-2.webp}}\" width=\"800\" height=\"535\" alt=\"A modern dental treatment room\" loading=\"lazy\">\n\t\t\t\t\t\t\t<img class=\"ab-ind__float ab-ind__float--b\" src=\"{{media:assets/images/industries/about/health-3.webp}}\" width=\"800\" height=\"545\" alt=\"A bright clinic reception desk\" loading=\"lazy\">\n\t\t\t\t\t\t</div>\n\t\t\t\t\t\t<div class=\"ab-ind__body\">\n\t\t\t\t\t\t\t<p class=\"ab-ind__label\"><span>01</span>Clinics &amp; healthcare</p>\n\t\t\t\t\t\t\t<h3 class=\"ab-ind__title\">Fill the appointment book</h3>\n\t\t\t\t\t\t\t<p class=\"ab-ind__text\">Patients search, compare reviews and book online. We make sure your clinic shows up first, looks trustworthy and makes booking easy.</p>\n\t\t\t\t\t\t\t<ul class=\"ab-ind__tags\" role=\"list\"><li>Local SEO</li><li>Google Ads</li><li>Booking-ready websites</li><li>Reviews</li></ul>\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t</div>\n\t\t\t\t\t</li>\n\t\t\t\t\t<li class=\"ab-ind__panel\" data-rail-panel>\n\t\t\t\t\t\t<div class=\"ab-ind__media\">\n\t\t\t\t\t\t\t<img class=\"ab-ind__main\" src=\"{{media:assets/images/industries/about/pro-1.webp}}\" width=\"1400\" height=\"935\" alt=\"A team meeting around a long boardroom table\" loading=\"lazy\">\n\t\t\t\t\t\t\t<img class=\"ab-ind__float ab-ind__float--a\" src=\"{{media:assets/images/industries/about/pro-2.webp}}\" width=\"800\" height=\"534\" alt=\"Colleagues taking notes at a meeting\" loading=\"lazy\">\n\t\t\t\t\t\t\t<img class=\"ab-ind__float ab-ind__float--b\" src=\"{{media:assets/images/industries/about/pro-3.webp}}\" width=\"800\" height=\"534\" alt=\"A presenter speaking to a full meeting room\" loading=\"lazy\">\n\t\t\t\t\t\t</div>\n\t\t\t\t\t\t<div class=\"ab-ind__body\">\n\t\t\t\t\t\t\t<p class=\"ab-ind__label\"><span>02</span>Professional services</p>\n\t\t\t\t\t\t\t<h3 class=\"ab-ind__title\">Turn expertise into enquiries</h3>\n\t\t\t\t\t\t\t<p class=\"ab-ind__text\">Law firms, accountants and consultants win work on trust. We build the content, search visibility and websites that make you the obvious choice.</p>\n\t\t\t\t\t\t\t<ul class=\"ab-ind__tags\" role=\"list\"><li>SEO and content</li><li>LinkedIn Ads</li><li>Websites</li><li>Thought leadership</li></ul>\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t</div>\n\t\t\t\t\t</li>\n\t\t\t\t\t<li class=\"ab-ind__panel\" data-rail-panel>\n\t\t\t\t\t\t<div class=\"ab-ind__media\">\n\t\t\t\t\t\t\t<img class=\"ab-ind__main\" src=\"{{media:assets/images/industries/about/ecom-1.webp}}\" width=\"1400\" height=\"934\" alt=\"A shop owner checking an order on her phone among parcels\" loading=\"lazy\">\n\t\t\t\t\t\t\t<img class=\"ab-ind__float ab-ind__float--a\" src=\"{{media:assets/images/industries/about/ecom-2.webp}}\" width=\"800\" height=\"532\" alt=\"A Buy key on a computer keyboard\" loading=\"lazy\">\n\t\t\t\t\t\t\t<img class=\"ab-ind__float ab-ind__float--b\" src=\"{{media:assets/images/industries/about/ecom-3.webp}}\" width=\"800\" height=\"600\" alt=\"A gloved hand lifting a new phone out of its box\" loading=\"lazy\">\n\t\t\t\t\t\t</div>\n\t\t\t\t\t\t<div class=\"ab-ind__body\">\n\t\t\t\t\t\t\t<p class=\"ab-ind__label\"><span>03</span>E-commerce &amp; retail</p>\n\t\t\t\t\t\t\t<h3 class=\"ab-ind__title\">More sales from every visit</h3>\n\t\t\t\t\t\t\t<p class=\"ab-ind__text\">From product pages to shopping ads and email flows, we grow revenue across the whole store, not just the traffic.</p>\n\t\t\t\t\t\t\t<ul class=\"ab-ind__tags\" role=\"list\"><li>Shopify and WooCommerce</li><li>Google Shopping</li><li>Meta Ads</li><li>Email flows</li></ul>\n\t\t\t\t\t\t\t<a class=\"ab-ind__work\" href=\"/case-studies/the-other-glasses-luxury-eyewear-e-commerce-experience-intella-digital/\">See our work for The Other Glasses <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-arrow-right\"/></svg></a>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t</li>\n\t\t\t\t\t<li class=\"ab-ind__panel\" data-rail-panel>\n\t\t\t\t\t\t<div class=\"ab-ind__media\">\n\t\t\t\t\t\t\t<img class=\"ab-ind__main\" src=\"{{media:assets/images/industries/about/re-1.webp}}\" width=\"1400\" height=\"875\" alt=\"A bright, modern living room with floor-to-ceiling windows\" loading=\"lazy\">\n\t\t\t\t\t\t\t<img class=\"ab-ind__float ab-ind__float--a\" src=\"{{media:assets/images/industries/about/re-2.webp}}\" width=\"800\" height=\"491\" alt=\"An open-plan kitchen and dining area\" loading=\"lazy\">\n\t\t\t\t\t\t\t<img class=\"ab-ind__float ab-ind__float--b\" src=\"{{media:assets/images/industries/about/re-3.webp}}\" width=\"800\" height=\"534\" alt=\"A dining table and sofa in an open-plan home\" loading=\"lazy\">\n\t\t\t\t\t\t</div>\n\t\t\t\t\t\t<div class=\"ab-ind__body\">\n\t\t\t\t\t\t\t<p class=\"ab-ind__label\"><span>04</span>Real estate</p>\n\t\t\t\t\t\t\t<h3 class=\"ab-ind__title\">Listings that sell themselves</h3>\n\t\t\t\t\t\t\t<p class=\"ab-ind__text\">Buyers and tenants start online. We build fast property websites and run campaigns that bring in serious, qualified leads.</p>\n\t\t\t\t\t\t\t<ul class=\"ab-ind__tags\" role=\"list\"><li>Property websites</li><li>Local SEO</li><li>Lead generation ads</li><li>CRM</li></ul>\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t</div>\n\t\t\t\t\t</li>\n\t\t\t\t\t<li class=\"ab-ind__panel\" data-rail-panel>\n\t\t\t\t\t\t<div class=\"ab-ind__media\">\n\t\t\t\t\t\t\t<img class=\"ab-ind__main\" src=\"{{media:assets/images/industries/about/saas-1.webp}}\" width=\"1400\" height=\"934\" alt=\"A startup team working on laptops around a table\" loading=\"lazy\">\n\t\t\t\t\t\t\t<img class=\"ab-ind__float ab-ind__float--a\" src=\"{{media:assets/images/industries/about/saas-2.webp}}\" width=\"800\" height=\"534\" alt=\"Laptops and notes spread across a shared desk\" loading=\"lazy\">\n\t\t\t\t\t\t\t<img class=\"ab-ind__float ab-ind__float--b\" src=\"{{media:assets/images/industries/about/saas-3.webp}}\" width=\"800\" height=\"600\" alt=\"Two people pointing at a laptop screen\" loading=\"lazy\">\n\t\t\t\t\t\t</div>\n\t\t\t\t\t\t<div class=\"ab-ind__body\">\n\t\t\t\t\t\t\t<p class=\"ab-ind__label\"><span>05</span>SaaS &amp; startups</p>\n\t\t\t\t\t\t\t<h3 class=\"ab-ind__title\">Grow from launch to scale</h3>\n\t\t\t\t\t\t\t<p class=\"ab-ind__text\">We help software companies ship marketing sites, rank for the searches buyers make and turn trials into paying customers.</p>\n\t\t\t\t\t\t\t<ul class=\"ab-ind__tags\" role=\"list\"><li>Web apps and Laravel</li><li>SEO and AI search</li><li>Paid acquisition</li><li>Conversion rate optimisation</li></ul>\n\t\t\t\t\t\t\t<a class=\"ab-ind__work\" href=\"/case-studies/helcim/\">See our work for Helcim <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-arrow-right\"/></svg></a>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t</li>\n\t\t\t\t\t<li class=\"ab-ind__panel\" data-rail-panel>\n\t\t\t\t\t\t<div class=\"ab-ind__media\">\n\t\t\t\t\t\t\t<img class=\"ab-ind__main\" src=\"{{media:assets/images/industries/about/edu-1.webp}}\" width=\"1400\" height=\"872\" alt=\"A teacher presenting to a class of students\" loading=\"lazy\">\n\t\t\t\t\t\t\t<img class=\"ab-ind__float ab-ind__float--a\" src=\"{{media:assets/images/industries/about/edu-2.webp}}\" width=\"800\" height=\"534\" alt=\"A smiling teacher at a whiteboard\" loading=\"lazy\">\n\t\t\t\t\t\t\t<img class=\"ab-ind__float ab-ind__float--b\" src=\"{{media:assets/images/industries/about/edu-3.webp}}\" width=\"800\" height=\"450\" alt=\"A lecturer speaking to students in a seminar room\" loading=\"lazy\">\n\t\t\t\t\t\t</div>\n\t\t\t\t\t\t<div class=\"ab-ind__body\">\n\t\t\t\t\t\t\t<p class=\"ab-ind__label\"><span>06</span>Education &amp; training</p>\n\t\t\t\t\t\t\t<h3 class=\"ab-ind__title\">Fill every intake</h3>\n\t\t\t\t\t\t\t<p class=\"ab-ind__text\">Schools, academies and course creators need steady enrolments. We make your courses easy to find, compare and sign up for.</p>\n\t\t\t\t\t\t\t<ul class=\"ab-ind__tags\" role=\"list\"><li>SEO</li><li>Paid search</li><li>Landing pages</li><li>Email nurture</li></ul>\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t</div>\n\t\t\t\t\t</li>\n\t\t\t\t\t<li class=\"ab-ind__panel\" data-rail-panel>\n\t\t\t\t\t\t<div class=\"ab-ind__media\">\n\t\t\t\t\t\t\t<img class=\"ab-ind__main\" src=\"{{media:assets/images/industries/about/hosp-1.webp}}\" width=\"1400\" height=\"934\" alt=\"A hotel pool lined with palm trees at sunset\" loading=\"lazy\">\n\t\t\t\t\t\t\t<img class=\"ab-ind__float ab-ind__float--a\" src=\"{{media:assets/images/industries/about/hosp-2.webp}}\" width=\"800\" height=\"551\" alt=\"A warm, wood-panelled hotel lounge\" loading=\"lazy\">\n\t\t\t\t\t\t\t<img class=\"ab-ind__float ab-ind__float--b\" src=\"{{media:assets/images/industries/about/hosp-3.webp}}\" width=\"800\" height=\"534\" alt=\"A barista pouring coffee in a busy café\" loading=\"lazy\">\n\t\t\t\t\t\t</div>\n\t\t\t\t\t\t<div class=\"ab-ind__body\">\n\t\t\t\t\t\t\t<p class=\"ab-ind__label\"><span>07</span>Hospitality &amp; travel</p>\n\t\t\t\t\t\t\t<h3 class=\"ab-ind__title\">More direct bookings</h3>\n\t\t\t\t\t\t\t<p class=\"ab-ind__text\">Hotels, restaurants and cafés compete on photos, reviews and search. We help guests find you and book direct.</p>\n\t\t\t\t\t\t\t<ul class=\"ab-ind__tags\" role=\"list\"><li>Websites</li><li>Local SEO</li><li>Social media</li><li>Meta Ads</li></ul>\n\t\t\t\t\t\t\t<a class=\"ab-ind__work\" href=\"/case-studies/la-belle-baguette/\">See our work for La Belle Baguette <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-arrow-right\"/></svg></a>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t</li>\n\t\t\t\t\t<li class=\"ab-ind__panel\" data-rail-panel>\n\t\t\t\t\t\t<div class=\"ab-ind__media\">\n\t\t\t\t\t\t\t<img class=\"ab-ind__main\" src=\"{{media:assets/images/industries/about/local-1.webp}}\" width=\"1400\" height=\"934\" alt=\"A plumber at work in a bathroom\" loading=\"lazy\">\n\t\t\t\t\t\t\t<img class=\"ab-ind__float ab-ind__float--a\" src=\"{{media:assets/images/industries/about/local-2.webp}}\" width=\"800\" height=\"600\" alt=\"Hands fixing pipes under a sink\" loading=\"lazy\">\n\t\t\t\t\t\t\t<img class=\"ab-ind__float ab-ind__float--b\" src=\"{{media:assets/images/industries/about/local-3.webp}}\" width=\"800\" height=\"720\" alt=\"A wrench tightening a water heater valve\" loading=\"lazy\">\n\t\t\t\t\t\t</div>\n\t\t\t\t\t\t<div class=\"ab-ind__body\">\n\t\t\t\t\t\t\t<p class=\"ab-ind__label\"><span>08</span>Local services</p>\n\t\t\t\t\t\t\t<h3 class=\"ab-ind__title\">Be the first call</h3>\n\t\t\t\t\t\t\t<p class=\"ab-ind__text\">When a pipe bursts or a car breaks down, people call whoever shows up first. We put you there: on Google, on Maps and in AI answers.</p>\n\t\t\t\t\t\t\t<ul class=\"ab-ind__tags\" role=\"list\"><li>Local SEO</li><li>Google Business Profile</li><li>Google Ads</li><li>Websites</li></ul>\n\t\t\t\t\t\t\t<a class=\"ab-ind__work\" href=\"/case-studies/orca-towing/\">See our work for Orca Towing <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-arrow-right\"/></svg></a>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t</li>\n\t\t\t\t</ol>\n\t\t\t</div>\n\t\t</div>\n\t</section>",
+    "css": "about",
+    "modules": [
+     "@intella/pin-rail"
+    ]
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "When Winnipeg logs off, India logs on",
+    "html": "<section class=\"section ab-clock\" aria-labelledby=\"clock-title\">\n\t\t<div class=\"container ab-clock__inner\">\n\t\t\t<div class=\"ab-clock__text\">\n\t\t\t\t<span class=\"kicker kicker--light\">Two offices, one team</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"clock-title\">When Winnipeg logs off, <span class=\"accent accent--light\">India logs on</span></h2>\n\t\t\t\t<p class=\"section-lead\">Our offices are about eleven hours apart. A request you send at the end of your day is picked up overnight, and you wake up to progress instead of a queue.</p>\n\t\t\t\t<ol class=\"ab-handoff\" role=\"list\">\n\t\t\t\t\t<li><span class=\"ab-handoff__dot ab-handoff__dot--wpg\" aria-hidden=\"true\"></span><div><b>Winnipeg, 9 a.m. to 5 p.m.</b><span>Strategy, client calls, design reviews and campaign planning, in your time zone if you’re in North America.</span></div></li>\n\t\t\t\t\t<li><span class=\"ab-handoff__dot ab-handoff__dot--ind\" aria-hidden=\"true\"></span><div><b>India, 9:30 a.m. to 6:30 p.m.</b><span>Development, content production, testing and reporting, ready for the next morning in Canada and the afternoon in Europe and the Gulf.</span></div></li>\n\t\t\t\t\t<li><span class=\"ab-handoff__dot\" aria-hidden=\"true\"></span><div><b>One shared board</b><span>Both offices work from the same plan, tickets and reports, so nothing gets lost at the handover.</span></div></li>\n\t\t\t\t</ol>\n\t\t\t</div>\n\t\t\t<figure class=\"ab-dial\" role=\"img\" aria-label=\"A 24-hour dial: the Winnipeg office covers 8 hours and the India office covers 9 hours, 17 working hours a day in total\">\n\t\t\t\t<svg viewBox=\"0 0 240 240\" aria-hidden=\"true\">\n\t\t\t\t\t<circle class=\"ab-dial__track\" cx=\"120\" cy=\"120\" r=\"96\"/>\n\t\t\t\t\t<circle class=\"ab-dial__arc ab-dial__arc--ind\" cx=\"120\" cy=\"120\" r=\"96\" pathLength=\"24\" style=\"--len: 9; --start: 4\"/>\n\t\t\t\t\t<circle class=\"ab-dial__arc ab-dial__arc--wpg\" cx=\"120\" cy=\"120\" r=\"96\" pathLength=\"24\" style=\"--len: 8; --start: 15\"/>\n\t\t\t\t\t<g class=\"ab-dial__ticks\"><line x1=\"120\" y1=\"10\" x2=\"120\" y2=\"20\"/><line x1=\"230\" y1=\"120\" x2=\"220\" y2=\"120\"/><line x1=\"120\" y1=\"230\" x2=\"120\" y2=\"220\"/><line x1=\"10\" y1=\"120\" x2=\"20\" y2=\"120\"/></g>\n\t\t\t\t</svg>\n\t\t\t\t<p class=\"ab-dial__center\"><b>17h</b><span>a day, every weekday</span></p>\n\t\t\t\t<ul class=\"ab-dial__legend\" role=\"list\"><li class=\"ab-dial__legend--wpg\">Winnipeg · 8h</li><li class=\"ab-dial__legend--ind\">India · 9h</li></ul>\n\t\t\t\t<figcaption class=\"visually-hidden\">Working hours of the two offices on a 24-hour clock.</figcaption>\n\t\t\t</figure>\n\t\t</div>\n\t</section>",
+    "css": "about",
+    "modules": []
+   }
+  },
+  {
+   "name": "intella/custom-section",
+   "attrs": {
+    "label": "Two offices, working worldwide",
+    "html": "<section class=\"section section--white ab-offices\" aria-labelledby=\"offices-title\">\n\t\t<div class=\"container\">\n\t\t\t<div class=\"section-head section-head--center\">\n\t\t\t\t<span class=\"kicker\">Where to find us</span>\n\t\t\t\t<h2 class=\"section-title\" id=\"offices-title\">Two offices, <span class=\"accent\">working worldwide</span></h2>\n\t\t\t\t<p class=\"section-lead\">Most of our clients never visit an office. They get a shared plan, a weekly update and a team that answers. If you’re nearby, come and say hello.</p>\n\t\t\t</div>\n\t\t\t<ul class=\"ab-offices__list\" role=\"list\">\n\t\t\t\t<li class=\"ab-office ab-office--hq\">\n\t\t\t\t\t<p class=\"ab-office__tag\">Headquarters</p>\n\t\t\t\t\t<h3 class=\"ab-office__city\">Winnipeg</h3>\n\t\t\t\t\t<p class=\"ab-office__region\">Manitoba, Canada</p>\n\t\t\t\t\t<p class=\"ab-office__text\">Where Intella Digital started, and where strategy, client calls and design happen, on Central Time.</p>\n\t\t\t\t\t<ul class=\"ab-office__lines\" role=\"list\">\n\t\t\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-phone\"/></svg><a href=\"tel:+14312932026\">+1 (431) 293-2026</a></li>\n\t\t\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-mail\"/></svg><a href=\"mailto:contact@intelladigital.com\">contact@intelladigital.com</a></li>\n\t\t\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-calendar\"/></svg><span>Monday to Friday, 9 a.m. to 5 p.m. CT</span></li>\n\t\t\t\t\t</ul>\n\t\t\t\t</li>\n\t\t\t\t<li class=\"ab-office ab-office--in\">\n\t\t\t\t\t<p class=\"ab-office__tag\">Delivery office</p>\n\t\t\t\t\t<h3 class=\"ab-office__city\">India</h3>\n\t\t\t\t\t<p class=\"ab-office__region\">Development and production</p>\n\t\t\t\t\t<p class=\"ab-office__text\">Our second home: developers, content writers and QA, working while North America sleeps.</p>\n\t\t\t\t\t<ul class=\"ab-office__lines\" role=\"list\">\n\t\t\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-mail\"/></svg><a href=\"mailto:contact@intelladigital.com\">contact@intelladigital.com</a></li>\n\t\t\t\t\t\t<li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><use href=\"#i-calendar\"/></svg><span>Monday to Friday, 9:30 a.m. to 6:30 p.m. IST</span></li>\n\t\t\t\t\t</ul>\n\t\t\t\t</li>\n\t\t\t</ul>\n\t\t</div>\n\t</section>",
+    "css": "about",
+    "modules": []
    }
   },
   {

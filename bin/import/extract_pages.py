@@ -730,7 +730,7 @@ PAGES = {
                             'home-contact']),
     'thank-you.html': ('Thank you', ['thanks-hero', 'tilt-cards', 'trust-grid', 'logo-strip', 'quote-strip', 'latest-articles']),
     'contact.html': ('Contact', ['contact-hero', 'tilt-cards', 'quote-strip', 'faq']),
-    'about.html': ('About us', ['page-hero', 'story', 'tilt-cards', 'home-why', 'industry-tags', 'quote-strip', 'talk']),
+    'about.html': ('About us', ['custom-section', 'custom-section', 'custom-section', 'custom-section', 'custom-section', 'custom-section', 'custom-section', 'custom-section', 'quote-strip', 'custom-section', 'custom-section', 'custom-section', 'talk']),
     'services.html': ('Services', ['page-hero', 'stats', 'goals', 'service-lines', 'packages', 'compare', 'home-process',
                                    'home-industries', 'tools', 'quote-strip', 'faq', 'talk']),
     '404.html': ('Page not found', ['not-found', 'link-list']),

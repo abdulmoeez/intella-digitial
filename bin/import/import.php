@@ -277,9 +277,17 @@ function intella_import_page_for_path( string $path, string $title ): int {
 
 /**
  * Pages from data/pages/*.json (made by extract_pages.py). Content is rebuilt from the data each time.
+ * Name pages after 'pages' to import only those, e.g. `import.php pages about` (file names without .json).
  */
 function intella_import_pages(): void {
 	$files = glob( INTELLA_IMPORT_DATA . '/pages/*.json' );
+	$only  = $GLOBALS['intella_only_pages'] ?? array();
+	if ( $only ) {
+		$files = array_values( array_filter( $files, static fn( string $file ): bool => in_array( basename( $file, '.json' ), $only, true ) ) );
+		if ( count( $files ) !== count( $only ) ) {
+			WP_CLI::warning( 'Some named pages have no data file: ' . implode( ', ', $only ) );
+		}
+	}
 	foreach ( $files as $file ) {
 		$page   = json_decode( (string) file_get_contents( $file ), true );
 		$id     = intella_import_page_for_path( $page['path'], $page['title'] );
@@ -322,6 +330,7 @@ function intella_import_pages(): void {
 
 $intella_parts = $args ? $args : array( 'all' );
 $intella_steps = array( 'settings', 'shared', 'menus', 'pages' );
+$GLOBALS['intella_only_pages'] = array_values( array_diff( $intella_parts, $intella_steps, array( 'all' ) ) );
 foreach ( $intella_steps as $intella_step ) {
 	if ( in_array( 'all', $intella_parts, true ) || in_array( $intella_step, $intella_parts, true ) ) {
 		$intella_fn = "intella_import_{$intella_step}";
